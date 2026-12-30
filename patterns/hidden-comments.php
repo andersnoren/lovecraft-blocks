@@ -43,8 +43,8 @@
 
 				<!-- wp:comment-content /-->
 
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40","margin":{"top":"var:preset|spacing|30"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-				<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--30)">
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40","margin":{"top":"var:preset|spacing|40"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--40)">
 					<!-- wp:comment-reply-link /-->
 
 					<!-- wp:comment-edit-link /-->
