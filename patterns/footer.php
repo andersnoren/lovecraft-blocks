@@ -20,7 +20,7 @@
 			<div class="wp-block-column" style="flex-basis:50%">
 				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Site title and tagline', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|60"},"dimensions":{"minHeight":"100%"},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between"}} -->
 				<div class="wp-block-group" style="min-height:100%">
-					<!-- wp:site-tagline {"textColor":"contrast-3","fontSize":"x-large"} /-->
+					<!-- wp:site-tagline {"style":{"typography":{"fontWeight":"400"}},"textColor":"contrast-3","fontSize":"heading-4"} /-->
 
 					<!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"clamp(46px, 5vw, 72px)","letterSpacing":"-0.03em","lineHeight":"1"},"css":"max-width: 6.5em;"}} /-->
 				</div>
