@@ -12,7 +12,7 @@
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
 	background-color: var(--wp--preset--color--base);
 	border: 1px solid color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base));
-	border-radius: var(--wp--preset--border-radius--small);
+	border-radius: var(--wp--preset--border-radius--medium);
 	padding: 4px;
 }
 
@@ -42,7 +42,7 @@
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button {
 	background: transparent;
-	border-radius: calc( var(--wp--preset--border-radius--small) - 2px );
+	border-radius: calc( var(--wp--preset--border-radius--medium) - 4px );
 	color: var(--wp--preset--color--contrast-3);
 	margin-inline-start: 0;
 	padding: 0 calc( 1em - 4px );
