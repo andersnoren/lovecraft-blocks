@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Buttons",
+	"slug": "lovecraft-blocks-pagination-buttons",
+	"blockTypes": [
+		"core/query-pagination"
+	],
+	"styles": {
+		"elements": {
+			"link": {
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					},
+					"typography": {
+						"textDecoration": "none"
+					}
+				},
+				"border": {
+					"radius": {
+						"ref": "styles.elements.button.border.radius"
+					}
+				},
+				"color": {
+					"background": "var(--wp--preset--color--contrast)",
+					"text": "var(--wp--preset--color--base)"
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "0.75em",
+						"left": "1em",
+						"right": "1em",
+						"top": "0.75em"
+					}
+				}
+			}
+		},
+		"typography": {
+			"fontFamily": {
+				"ref": "styles.elements.button.typography.fontFamily"
+			},
+			"fontSize": {
+				"ref": "styles.elements.button.typography.fontSize"
+			},
+			"fontWeight": {
+				"ref": "styles.elements.button.typography.fontWeight"
+			},
+			"letterSpacing": "inherit",
+			"lineHeight": {
+				"ref": "styles.elements.button.typography.lineHeight"
+			},
+			"textTransform": "none"
+		}
+	}
+}
