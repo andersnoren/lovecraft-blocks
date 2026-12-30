@@ -32,8 +32,8 @@
 			<div class="wp-block-column" style="flex-basis:25%">
 				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Topics', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
-					<!-- wp:heading {"fontSize":"heading-4"} -->
-					<h2 class="wp-block-heading has-heading-4-font-size"><?php echo esc_html_x( 'Topics', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
+					<!-- wp:heading {"style":{"typography":{"fontStyle":"italic","fontWeight":"400"}},"fontSize":"heading-4"} -->
+					<h2 class="wp-block-heading has-heading-4-font-size" style="font-style:italic;font-weight:400"><?php echo esc_html_x( 'Topics', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 					<!-- /wp:heading -->
 
 					<!-- wp:terms-query {"termQuery":{"perPage":6,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false}} -->
@@ -57,8 +57,8 @@
 			<div class="wp-block-column" style="flex-basis:25%">
 				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Pages', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
-					<!-- wp:heading {"fontSize":"heading-4"} -->
-					<h2 class="wp-block-heading has-heading-4-font-size"><?php echo esc_html_x( 'Pages', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
+					<!-- wp:heading {"style":{"typography":{"fontStyle":"italic","fontWeight":"400"}},"fontSize":"heading-4"} -->
+					<h2 class="wp-block-heading has-heading-4-font-size" style="font-style:italic;font-weight:400"><?php echo esc_html_x( 'Pages', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 					<!-- /wp:heading -->
 
 					<!-- wp:query {"query":{"perPage":6,"pages":0,"offset":0,"postType":"page","order":"asc","orderBy":"menu_order","author":"","search":"","exclude":[],"sticky":"","inherit":false,"parents":[0]}} -->
