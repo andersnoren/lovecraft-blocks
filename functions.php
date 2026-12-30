@@ -302,7 +302,6 @@ if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 			'bookmark'    => __( 'Bookmark', 'lovecraft-blocks' ),
 			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
 			'folder'      => __( 'Folder', 'lovecraft-blocks' ),
-			'person'      => __( 'Person', 'lovecraft-blocks' ),
 			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
 			'slash'       => __( 'Slash', 'lovecraft-blocks' ),
 		);
@@ -491,8 +490,39 @@ function lovecraft_blocks_get_sticky_post_icon( $source_args, $block_instance ) 
 
 
 /**
+ * Get the label for the post author's own comments.
+ *
+ * @since Lovecraft Blocks 1.0
+ * @return string
+ */
+function lovecraft_blocks_get_comment_author_label_text() {
+	return _x( 'Author', 'Label by the name on comments by the author of the post', 'lovecraft-blocks' );
+}
+
+
+/**
+ * Get the label for a comment, or an empty string if it isn't by the author of the post.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param array    $source_args    The arguments of the binding.
+ * @param WP_Block $block_instance The block instance.
+ * @return string The label.
+ */
+function lovecraft_blocks_get_comment_author_label( $source_args, $block_instance ) {
+	$comment = get_comment( $block_instance->context['commentId'] ?? 0 );
+
+	if ( ! $comment || ! $comment->user_id ) {
+		return '';
+	}
+
+	return (int) get_post_field( 'post_author', $comment->comment_post_ID ) === (int) $comment->user_id ? lovecraft_blocks_get_comment_author_label_text() : '';
+}
+
+
+/**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
- * is edited, and the bookmark icon on sticky posts.
+ * is edited, the bookmark icon on sticky posts, and the label on the post author's comments.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -512,6 +542,15 @@ function lovecraft_blocks_register_block_bindings() {
 			'label'              => __( 'Bookmark on sticky posts', 'lovecraft-blocks' ),
 			'get_value_callback' => 'lovecraft_blocks_get_sticky_post_icon',
 			'uses_context'       => array( 'postId' ),
+		)
+	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/comment-author-label',
+		array(
+			'label'              => __( 'Label on the post author’s comments', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_comment_author_label',
+			'uses_context'       => array( 'commentId' ),
 		)
 	);
 }
@@ -555,7 +594,12 @@ add_filter( 'render_block_core/icon', 'lovecraft_blocks_link_sticky_post_icon', 
  */
 function lovecraft_blocks_enqueue_block_bindings_script() {
 	wp_enqueue_script( 'lovecraft-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( get_template() )->get( 'Version' ), true );
-	wp_add_inline_script( 'lovecraft-blocks-block-bindings', 'window.lovecraftBlocksBindings = ' . wp_json_encode( array( 'copyright' => lovecraft_blocks_get_copyright() ) ) . ';', 'before' );
+	$values = array(
+		'copyright'          => lovecraft_blocks_get_copyright(),
+		'commentAuthorLabel' => lovecraft_blocks_get_comment_author_label_text(),
+	);
+
+	wp_add_inline_script( 'lovecraft-blocks-block-bindings', 'window.lovecraftBlocksBindings = ' . wp_json_encode( $values ) . ';', 'before' );
 }
 add_action( 'enqueue_block_editor_assets', 'lovecraft_blocks_enqueue_block_bindings_script' );
 

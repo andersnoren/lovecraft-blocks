@@ -28,4 +28,16 @@
 			return values;
 		},
 	} );
+
+	// Shown on all comments in the editor, for the same reason.
+	wp.blocks.registerBlockBindingsSource( {
+		name: 'lovecraft-blocks/comment-author-label',
+		getValues: function ( args ) {
+			var values = {};
+			Object.keys( args.bindings ).forEach( function ( attribute ) {
+				values[ attribute ] = window.lovecraftBlocksBindings ? window.lovecraftBlocksBindings.commentAuthorLabel : '';
+			} );
+			return values;
+		},
+	} );
 } )();

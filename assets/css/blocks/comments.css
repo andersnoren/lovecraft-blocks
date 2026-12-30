@@ -32,39 +32,7 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) 
 	padding-bottom: 0 !important;
 }
 
-/* POST AUTHOR */
-
-/* A badge on the avatar. */
-.bypostauthor > :first-child .wp-block-avatar {
-	position: relative;
-}
-
-.bypostauthor > :first-child .wp-block-avatar::before,
-.bypostauthor > :first-child .wp-block-avatar::after {
-	background-color: var(--wp--preset--color--accent-1);
-	border-radius: 50%;
-	content: "";
-	height: 22px;
-	inset-block-start: -4px;
-	inset-inline-start: -4px;
-	position: absolute;
-	width: 22px;
-}
-
-.bypostauthor > :first-child .wp-block-avatar::after {
-	background-color: var(--wp--preset--color--base);
-	border-radius: 0;
-	mask: url(../../icons/person.svg) center / 12px no-repeat;
-}
-
-@media (max-width: 599px) {
-	.bypostauthor > :first-child .wp-block-avatar::before,
-	.bypostauthor > :first-child .wp-block-avatar::after {
-		height: 18px;
-		width: 18px;
-	}
-
-	.bypostauthor > :first-child .wp-block-avatar::after {
-		mask-size: 10px;
-	}
+/* The label is empty for other commenters (see functions.php). */
+.lovecraft-blocks-comment-author-label:empty {
+	display: none;
 }
