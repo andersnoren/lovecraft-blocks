@@ -31,7 +31,7 @@
 					"slug": "base"
 				},
 				{
-					"color": "#f2f2f2",
+					"color": "#fafafa",
 					"name": "Base 2",
 					"slug": "base-2"
 				},
@@ -82,7 +82,7 @@
 		},
 		"layout": {
 			"contentSize": "676px",
-			"wideSize": "1040px"
+			"wideSize": "1140px"
 		},
 		"spacing": {
 			"defaultSpacingSizes": false,
@@ -1206,7 +1206,7 @@
 			}
 		},
 		"color": {
-			"background": "var(--wp--preset--color--base)",
+			"background": "var(--wp--preset--color--base-2)",
 			"text": "var(--wp--preset--color--contrast-2)"
 		},
 		"elements": {
@@ -1493,6 +1493,16 @@
 			"area": "footer",
 			"name": "footer",
 			"title": "Footer"
+		},
+		{
+			"area": "uncategorized",
+			"name": "header-image",
+			"title": "Header Image"
+		},
+		{
+			"area": "post-header-image",
+			"name": "post-header-image",
+			"title": "Post Header Image"
 		},
 		{
 			"area": "uncategorized",

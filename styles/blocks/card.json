@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Card",
+	"slug": "lovecraft-blocks-card",
+	"blockTypes": [
+		"core/group"
+	],
+	"styles": {
+		"border": {
+			"color": "var(--wp--preset--color--contrast-5)",
+			"style": "solid",
+			"width": "1px"
+		},
+		"color": {
+			"background": "var(--wp--preset--color--base)"
+		}
+	}
+}

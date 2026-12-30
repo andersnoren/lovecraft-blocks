@@ -120,6 +120,14 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/post-featured-image',
+			array(
+				'name'  => 'lovecraft-blocks-featured-image-header-image',
+				'label' => __( 'Header image when empty', 'lovecraft-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/post-template',
 			array(
 				'name'  => 'lovecraft-blocks-posts-separated',
@@ -184,7 +192,14 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 
 			$output = call_user_func( $render_callback, $attributes, $content, $block );
 
-			if ( $output || ! isset( $block->context['postId'] ) || ! str_contains( $attributes['className'] ?? '', 'is-style-lovecraft-blocks-featured-image-placeholder' ) ) {
+			$class_name = $attributes['className'] ?? '';
+
+			// Show the site's header image instead, from the template part, so it only has to be changed in one place.
+			if ( ! $output && str_contains( $class_name, 'is-style-lovecraft-blocks-featured-image-header-image' ) ) {
+				return do_blocks( '<!-- wp:template-part {"slug":"header-image"} /-->' );
+			}
+
+			if ( $output || ! isset( $block->context['postId'] ) || ! str_contains( $class_name, 'is-style-lovecraft-blocks-featured-image-placeholder' ) ) {
 				return $output;
 			}
 
@@ -230,6 +245,35 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 endif;
 
 add_filter( 'register_block_type_args', 'lovecraft_blocks_featured_image_placeholder', 10, 2 );
+
+
+/**
+ * Register the template part area for the header image on posts and pages.
+ */
+if ( ! function_exists( 'lovecraft_blocks_template_part_areas' ) ) :
+	/**
+	 * Add an area for the image on posts and pages, so the Site Editor shows the choices for it under Design.
+	 *
+	 * @since Lovecraft Blocks 1.0
+	 *
+	 * @param array $areas The template part areas.
+	 * @return array The filtered template part areas.
+	 */
+	function lovecraft_blocks_template_part_areas( $areas ) {
+
+		$areas[] = array(
+			'area'        => 'post-header-image',
+			'area_tag'    => 'div',
+			'label'       => _x( 'Post header image', 'Template part area', 'lovecraft-blocks' ),
+			'description' => __( 'The image below the header on posts and pages, with the content lying over it.', 'lovecraft-blocks' ),
+			'icon'        => 'header',
+		);
+
+		return $areas;
+	}
+endif;
+
+add_filter( 'default_wp_template_part_areas', 'lovecraft_blocks_template_part_areas' );
 
 
 /**
