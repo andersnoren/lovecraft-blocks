@@ -28,7 +28,7 @@
 			"step": "setSiteOptions",
 			"options": {
 				"blogname": "Lovecraft Blocks",
-				"blogdescription": "Short sentences. Plain words.",
+				"blogdescription": "A beautiful theme for bloggers",
 				"permalink_structure": "/%year%/%monthnum%/%day%/%postname%/"
 			}
 		},

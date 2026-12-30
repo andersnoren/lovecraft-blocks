@@ -1,7 +1,7 @@
 /*
  * POST FORMATS
  *
- * Aside, quote and video posts in post lists, like in Lovecraft. Loaded by functions.php only when the page lists one.
+ * Aside, quote and video posts in post lists. Loaded by functions.php only when the page lists one.
  */
 
 .wp-block-post:is(.format-aside, .format-quote, .format-video) .lovecraft-blocks-post-meta {

@@ -17,7 +17,7 @@
 function lovecraft_blocks_setup() {
 	add_editor_style( array( 'style.css' ) );
 
-	// The formats from Lovecraft, so posts that use them keep their format.
+	// Aside is from Lovecraft, so posts that use it keep their format.
 	add_theme_support( 'post-formats', array( 'aside', 'quote', 'video' ) );
 }
 add_action( 'after_setup_theme', 'lovecraft_blocks_setup' );
@@ -317,7 +317,7 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 	/**
 	 * Enqueue custom block stylesheets
 	 *
-	 * @since Lovecraft 1.0
+	 * @since Lovecraft Blocks 1.0
 	 * @return void
 	 */
 	function lovecraft_blocks_block_stylesheets() {
@@ -660,7 +660,7 @@ add_filter( 'the_content_more_link', 'lovecraft_blocks_more_link', 10, 2 );
 /**
  * Keep track of whether blocks are rendered inside the Post List Item template part.
  *
- * The part holds each post on the blog, archives and search results. Like in Lovecraft, posts with the aside, quote
+ * The part holds each post on the blog, archives and search results. Posts with the aside, quote
  * and video formats show their content there without a featured image or a visible title.
  *
  * @since Lovecraft Blocks 1.0
