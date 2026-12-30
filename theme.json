@@ -36,37 +36,37 @@
 					"slug": "base-2"
 				},
 				{
-					"color": "#1d1d1d",
+					"color": "#111111",
 					"name": "Contrast",
 					"slug": "contrast"
 				},
 				{
-					"color": "#444444",
+					"color": "#2b2b2b",
 					"name": "Contrast 2",
 					"slug": "contrast-2"
 				},
 				{
-					"color": "#6e6e6e",
+					"color": "#666666",
 					"name": "Contrast 3",
 					"slug": "contrast-3"
 				},
 				{
-					"color": "#b2b2b2",
+					"color": "#bbbbbb",
 					"name": "Contrast 4",
 					"slug": "contrast-4"
 				},
 				{
-					"color": "#e1e1e1",
+					"color": "#dddddd",
 					"name": "Contrast 5",
 					"slug": "contrast-5"
 				},
 				{
-					"color": "#117d68",
+					"color": "#ca2017",
 					"name": "Accent 1",
 					"slug": "accent-1"
 				},
 				{
-					"color": "#1abc9c",
+					"color": "#f4695f",
 					"name": "Accent 2",
 					"slug": "accent-2"
 				}
