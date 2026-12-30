@@ -964,7 +964,7 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--body)",
 					"fontSize": "var(--wp--preset--font-size--x-large)",
-					"fontStyle": "normal",
+					"fontStyle": "italic",
 					"fontWeight": "400",
 					"letterSpacing": "-0.015em",
 					"lineHeight": "1.3"
