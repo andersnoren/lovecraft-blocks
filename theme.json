@@ -81,7 +81,7 @@
 		},
 		"layout": {
 			"contentSize": "680px",
-			"wideSize": "1872px"
+			"wideSize": "1600px"
 		},
 		"spacing": {
 			"defaultSpacingSizes": false,
@@ -156,7 +156,7 @@
 				},
 				{
 					"name": "Page Frame",
-					"size": "max(24px, 50% - 960px)",
+					"size": "max(24px, 50% - 824px)",
 					"slug": "page-frame"
 				}
 			],
