@@ -111,13 +111,21 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	text-wrap: balance;
 }
 
-/* :where() keeps these below line heights set on blocks. */
+/* Tighter lines and letters for text in the larger sizes. The values are in theme.json, so font pairings can change them.
+   :where() keeps these below values set on blocks. */
 :where(.has-large-font-size) {
-	line-height: 1.4;
+	letter-spacing: var(--wp--custom--typography--letter-spacing--large);
+	line-height: var(--wp--custom--typography--line-height--large);
 }
 
-:where(.has-x-large-font-size, .has-xx-large-font-size) {
-	line-height: 1.3;
+:where(.has-x-large-font-size) {
+	letter-spacing: var(--wp--custom--typography--letter-spacing--x-large);
+	line-height: var(--wp--custom--typography--line-height--x-large);
+}
+
+:where(.has-xx-large-font-size) {
+	letter-spacing: var(--wp--custom--typography--letter-spacing--xx-large);
+	line-height: var(--wp--custom--typography--line-height--xx-large);
 }
 
 /* Post Template is a list, so lists in Query Loop posts would otherwise start at the nested marker. */

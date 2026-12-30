@@ -3,6 +3,15 @@
 	"version": 3,
 	"title": "Lovecraft",
 	"settings": {
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"large": "0",
+					"x-large": "-0.005em",
+					"xx-large": "-0.01em"
+				}
+			}
+		},
 		"typography": {
 			"fontFamilies": [
 				{
