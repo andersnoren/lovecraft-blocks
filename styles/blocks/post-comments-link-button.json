@@ -29,7 +29,7 @@
 				},
 				"border": {
 					"color": "var(--wp--preset--color--contrast-5)",
-					"radius": "var(--wp--preset--border-radius--medium)",
+					"radius": "var(--wp--preset--border-radius--large)",
 					"style": "solid",
 					"width": "1px"
 				},
@@ -38,10 +38,10 @@
 				},
 				"spacing": {
 					"padding": {
-						"bottom": "0.25em",
-						"left": "0.75em",
-						"right": "0.75em",
-						"top": "0.25em"
+						"bottom": "calc(0.125em - 1px)",
+						"left": "calc(0.875em - 1px)",
+						"right": "calc(0.875em - 1px)",
+						"top": "calc(0.125em - 1px)"
 					}
 				},
 				"typography": {
