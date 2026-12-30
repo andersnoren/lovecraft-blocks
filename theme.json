@@ -368,6 +368,10 @@
 					}
 				},
 				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					},
 					"blockGap": "0"
 				}
 			},
@@ -481,6 +485,10 @@
 					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					},
 					"padding": {
 						"bottom": "calc(var(--wp--preset--spacing--30) + 0.75rem)",
 						"left": "calc(var(--wp--preset--spacing--30) + 0.75rem)",
@@ -813,6 +821,7 @@
 				}
 			},
 			"core/post-content": {
+				"css": "& :is(.wp-block-list, ul:not([class]), ol:not([class])) > li + li { margin-top: var(--wp--preset--spacing--20); } & li > :is(ul, ol) { margin-top: var(--wp--preset--spacing--20); }",
 				"elements": {
 					"h1": {
 						"spacing": {
@@ -955,6 +964,12 @@
 				}
 			},
 			"core/preformatted": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					}
+				},
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--x-small)"
 				}
@@ -1257,6 +1272,14 @@
 					"fontSize": "var(--wp--preset--font-size--medium)"
 				}
 			},
+			"core/verse": {
+				"spacing": {
+					"margin": {
+						"bottom": "var(--wp--preset--spacing--60)",
+						"top": "var(--wp--preset--spacing--60)"
+					}
+				}
+			},
 			"core/video": {
 				"spacing": {
 					"margin": {
@@ -1358,7 +1381,7 @@
 			"h2": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
+						"bottom": "var(--wp--preset--spacing--50)",
 						"top": "var(--wp--preset--spacing--80)"
 					}
 				},
@@ -1370,8 +1393,8 @@
 			"h3": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--60)",
-						"top": "var(--wp--preset--spacing--80)"
+						"bottom": "var(--wp--preset--spacing--40)",
+						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
 				"typography": {
@@ -1381,7 +1404,7 @@
 			"h4": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--50)",
+						"bottom": "var(--wp--preset--spacing--40)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
@@ -1392,7 +1415,7 @@
 			"h5": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--50)",
+						"bottom": "var(--wp--preset--spacing--40)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
@@ -1403,7 +1426,7 @@
 			"h6": {
 				"spacing": {
 					"margin": {
-						"bottom": "var(--wp--preset--spacing--50)",
+						"bottom": "var(--wp--preset--spacing--40)",
 						"top": "var(--wp--preset--spacing--70)"
 					}
 				},
