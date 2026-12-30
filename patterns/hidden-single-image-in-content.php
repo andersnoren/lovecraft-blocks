@@ -19,8 +19,8 @@
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|80","left":"5%"},"margin":{"top":"0","bottom":"0"}}}} -->
 	<div class="wp-block-columns alignwide" style="margin-top:0;margin-bottom:0"><!-- wp:column {"width":""} -->
 		<div class="wp-block-column">
-			<!-- wp:group {"tagName":"main","className":"is-style-lovecraft-blocks-card","style":{"spacing":{"blockGap":"0","margin":{"top":"-60px"}},"@mobile":{"spacing":{"margin":{"top":"0"}}}},"layout":{"type":"default"}} -->
-			<main class="wp-block-group is-style-lovecraft-blocks-card" style="margin-top:-60px">
+			<!-- wp:group {"tagName":"main","className":"is-style-lovecraft-blocks-card","style":{"spacing":{"blockGap":"0","margin":{"top":"-120px"}},"@tablet":{"spacing":{"margin":{"top":"-60px"}}},"@mobile":{"spacing":{"margin":{"top":"0"}}}},"layout":{"type":"default"}} -->
+			<main class="wp-block-group is-style-lovecraft-blocks-card" style="margin-top:-120px">
 				<!-- wp:post-featured-image {"style":{"border":{"radius":"0"},"@mobile":{"spacing":{"margin":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"}}}}} /-->
 
 				<!-- wp:pattern {"slug":"lovecraft-blocks/hidden-post-card"} /-->
