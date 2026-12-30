@@ -41,11 +41,34 @@
 	width: .9em;
 }
 
-/* Sub menus */
+/* Sub menus: a card below the header bar, with its text in line with the item above it. */
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
-	border: 1px solid var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
-	inset-inline-start: var(--wp--preset--spacing--40);
+	--lovecraft-blocks-submenu-padding: 20px;
+	border: 0;
+	border-radius: var(--wp--preset--border-radius--medium);
+	box-shadow: 0 4px 24px color-mix( in srgb, var(--wp--preset--color--contrast) 14%, transparent );
+	inset-inline-start: calc( -1 * var(--lovecraft-blocks-submenu-padding) );
+	padding: var(--wp--preset--spacing--30) 0;
+	top: calc( 100% + var(--wp--preset--spacing--40) );
+}
+
+/* All items but the first start with a slash. */
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item > .wp-block-navigation__submenu-container {
+	inset-inline-start: calc( 2 * var(--wp--preset--spacing--40) + .5em - var(--lovecraft-blocks-submenu-padding) );
+}
+
+/* The last item's sub menu lines up with its end, to stay on screen. */
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item:last-child:not( :first-child ) > .wp-block-navigation__submenu-container {
+	inset-inline: auto calc( -1 * var(--lovecraft-blocks-submenu-padding) );
+}
+
+/* Bridges the gap, so the sub menu stays open on the way to it. */
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container::before {
+	content: "";
+	height: var(--wp--preset--spacing--40);
+	inset: auto 0 100%;
+	position: absolute;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-icon {
@@ -54,37 +77,34 @@
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
 	inset-inline-start: 100%;
-	top: 0;
+	top: calc( -1 * var(--wp--preset--spacing--30) );
 }
 
-/* Nested sub menus of the last item open toward the start, to stay on screen. */
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container::before {
+	content: none;
+}
 
-.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
-	inset-inline-end: 100%;
-	inset-inline-start: auto;
+/* Nested sub menus of the last two items open toward the start, to stay on screen. */
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .has-child:nth-last-child( -n + 2 ) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+	inset-inline: auto 100%;
 }
 
 /* Core sets min-width on open sub menus with more specific selectors. */
-
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item {
 	box-sizing: border-box;
-	min-width: 240px;
-	padding: 0 var(--wp--preset--spacing--40);
+	min-width: 200px;
+	padding: 0 var(--lovecraft-blocks-submenu-padding);
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content {
-	padding: var(--wp--preset--spacing--40) 0;
+	padding: var(--wp--preset--spacing--20) 0;
 	position: relative;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item > .wp-block-navigation-item__content::before {
 	content: "";
-	inset: 0 calc( var(--wp--preset--spacing--40) * -1 );
+	inset: 0 calc( -1 * var(--lovecraft-blocks-submenu-padding) );
 	position: absolute;
-}
-
-.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container > .wp-block-navigation-item + .wp-block-navigation-item > .wp-block-navigation-item__content {
-	border-top: 1px solid var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
 }
 
 /* MOBILE */
@@ -127,11 +147,7 @@
 	--lovecraft-blocks-menu-parent-indent: var(--lovecraft-blocks-menu-indent);
 }
 
-/* The line and hover colors of the bar don't fit the sub menus and the overlay, which have a background of their own. */
-.is-style-lovecraft-blocks-navigation-slash-separator :is( .wp-block-navigation__submenu-container, .is-menu-open ) {
+/* The line color of the bar doesn't fit the overlay, which has a background of its own. */
+.is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open {
 	--lovecraft-blocks-line-color: color-mix( in srgb, currentColor 15%, transparent );
-}
-
-.is-style-lovecraft-blocks-navigation-slash-separator :is( .wp-block-navigation__submenu-container, .is-menu-open ) .wp-block-navigation-item__content:hover {
-	color: inherit;
 }
