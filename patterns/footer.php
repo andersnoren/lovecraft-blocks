@@ -22,7 +22,7 @@
 				<div class="wp-block-group" style="min-height:100%">
 					<!-- wp:site-tagline {"style":{"typography":{"fontWeight":"400"}},"textColor":"contrast-3","fontSize":"heading-4"} /-->
 
-					<!-- wp:site-title {"level":0,"style":{"css":"max-width: 6.5em;"},"fontSize":"heading-1"} /-->
+					<!-- wp:site-title {"level":0,"fitText":true,"style":{"typography":{"letterSpacing":"-0.025em","lineHeight":"1.1"}}} /-->
 				</div>
 				<!-- /wp:group -->
 			</div>
