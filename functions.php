@@ -808,7 +808,7 @@ add_filter( 'comment_form_defaults', 'lovecraft_blocks_comment_form_title' );
  * Show only the number in the Comments Link block with the "Icon and count" style.
  *
  * The block's own text, like "2 comments on Post title", moves into screen reader text, so screen readers still hear
- * the full link text. The icon is drawn by the block style's stylesheet.
+ * the full link text. The icon is drawn by the block style's stylesheet. Posts without comments get no link.
  *
  * @since Lovecraft Blocks 1.0
  *
@@ -827,7 +827,11 @@ function lovecraft_blocks_comments_link_count( $block_content, $block, $instance
 		return $block_content;
 	}
 
-	$count = number_format_i18n( get_comments_number( $instance->context['postId'] ) );
+	$count = (int) get_comments_number( $instance->context['postId'] );
+	if ( ! $count ) {
+		return '';
+	}
+	$count = number_format_i18n( $count );
 
 	return preg_replace_callback(
 		'/(<a\b[^>]*>)(.*?)(<\/a>)/s',

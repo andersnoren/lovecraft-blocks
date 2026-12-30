@@ -4,8 +4,11 @@
  * Aside, quote and video posts in post lists. Loaded by functions.php only when the page lists one.
  */
 
+/* They have no title, so there's nothing for the line above the meta to separate. It's set on the block. */
 .wp-block-post:is(.format-aside, .format-quote, .format-video) .lovecraft-blocks-post-meta {
-	justify-content: center;
+	border-top: 0 !important;
+	margin-top: 0 !important;
+	padding-top: 0 !important;
 }
 
 .wp-block-post.format-aside .wp-block-post-content {
