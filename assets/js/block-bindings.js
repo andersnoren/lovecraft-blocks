@@ -17,19 +17,7 @@
 		},
 	} );
 
-	// Shown for all posts in the editor, so the block can be selected and styled. On the site, only sticky posts have it.
-	wp.blocks.registerBlockBindingsSource( {
-		name: 'lovecraft-blocks/sticky-post',
-		getValues: function ( args ) {
-			var values = {};
-			Object.keys( args.bindings ).forEach( function ( attribute ) {
-				values[ attribute ] = 'lovecraft-blocks/bookmark';
-			} );
-			return values;
-		},
-	} );
-
-	// Shown on all comments in the editor, for the same reason.
+	// Shown on all comments in the editor, so the block can be selected and styled. On the site, only the post author's have it.
 	wp.blocks.registerBlockBindingsSource( {
 		name: 'lovecraft-blocks/comment-author-label',
 		getValues: function ( args ) {

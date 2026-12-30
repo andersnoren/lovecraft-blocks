@@ -64,14 +64,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/icon',
-			array(
-				'name'  => 'lovecraft-blocks-icon-corner',
-				'label' => __( 'Top corner', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/query-title',
 			array(
 				'name'  => 'lovecraft-blocks-line-below',
@@ -437,7 +429,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 			'core/comments-pagination'  => 'comments-pagination',
 			'core/details'              => 'details',
 			'core/file'                 => 'file',
-			'core/icon'                 => 'icon',
 			'core/latest-comments'      => 'latest-comments',
 			'core/latest-posts'         => 'latest-posts',
 			'core/navigation'           => 'navigation',
@@ -531,22 +522,6 @@ function lovecraft_blocks_get_copyright() {
 
 
 /**
- * Get the icon for sticky posts, or an empty string for other posts. The Icon block outputs nothing without an icon.
- *
- * @since Lovecraft Blocks 1.0
- *
- * @param array    $source_args    The arguments of the binding.
- * @param WP_Block $block_instance The block instance.
- * @return string The name of the icon.
- */
-function lovecraft_blocks_get_sticky_post_icon( $source_args, $block_instance ) {
-	$post_id = $block_instance->context['postId'] ?? 0;
-
-	return $post_id && is_sticky( $post_id ) ? 'lovecraft-blocks/bookmark' : '';
-}
-
-
-/**
  * Get the label for the post author's own comments, with the name of the post type.
  *
  * @since Lovecraft Blocks 1.0
@@ -588,7 +563,7 @@ function lovecraft_blocks_get_comment_author_label( $source_args, $block_instanc
 
 /**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
- * is edited, the bookmark icon on sticky posts, and the label on the post author's comments.
+ * is edited, and the label on the post author's comments.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -603,15 +578,6 @@ function lovecraft_blocks_register_block_bindings() {
 	);
 
 	register_block_bindings_source(
-		'lovecraft-blocks/sticky-post',
-		array(
-			'label'              => __( 'Bookmark on sticky posts', 'lovecraft-blocks' ),
-			'get_value_callback' => 'lovecraft_blocks_get_sticky_post_icon',
-			'uses_context'       => array( 'postId' ),
-		)
-	);
-
-	register_block_bindings_source(
 		'lovecraft-blocks/comment-author-label',
 		array(
 			'label'              => __( 'Label on the post author’s comments', 'lovecraft-blocks' ),
@@ -621,35 +587,6 @@ function lovecraft_blocks_register_block_bindings() {
 	);
 }
 add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
-
-
-/**
- * Link the bookmark on sticky posts to the post, since the Icon block has no link setting.
- *
- * The link isn't in the tab order, because the title of the post links to the same place.
- *
- * @since Lovecraft Blocks 1.0
- *
- * @param string   $block_content The block content.
- * @param array    $block         The full block, including name and attributes.
- * @param WP_Block $instance      The block instance.
- * @return string The block content, with a link around the icon if it's a bookmark.
- */
-function lovecraft_blocks_link_sticky_post_icon( $block_content, $block, $instance ) {
-	$source  = $block['attrs']['metadata']['bindings']['icon']['source'] ?? '';
-	$post_id = $instance->context['postId'] ?? 0;
-
-	if ( 'lovecraft-blocks/sticky-post' !== $source || ! $post_id ) {
-		return $block_content;
-	}
-
-	return str_replace(
-		array( '<svg', '</svg>' ),
-		array( '<a href="' . esc_url( get_permalink( $post_id ) ) . '" tabindex="-1"><svg', '</svg></a>' ),
-		$block_content
-	);
-}
-add_filter( 'render_block_core/icon', 'lovecraft_blocks_link_sticky_post_icon', 10, 3 );
 
 
 /**
@@ -924,6 +861,26 @@ function lovecraft_blocks_post_list_item_end( $block_content, $block ) {
 	return $block_content;
 }
 add_filter( 'render_block_core/template-part', 'lovecraft_blocks_post_list_item_end', 10, 2 );
+
+/**
+ * Show the "Featured" label in the post meta only on sticky posts in post lists.
+ *
+ * The label is always visible in the Site Editor, so it can be selected and edited.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The block content, or an empty string.
+ */
+function lovecraft_blocks_featured_label( $block_content, $block ) {
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-meta-featured' ) ) {
+		return $block_content;
+	}
+
+	return lovecraft_blocks_post_list_item_depth() && is_sticky( get_the_ID() ) ? $block_content : '';
+}
+add_filter( 'render_block_core/group', 'lovecraft_blocks_featured_label', 10, 2 );
 
 /**
  * Whether a post in a Post List Item part has one of the formats that are shown without a title and image. If so,

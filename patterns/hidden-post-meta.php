@@ -12,6 +12,22 @@
 <div class="wp-block-group lovecraft-blocks-post-meta has-contrast-3-color has-text-color has-link-color has-small-font-size has-accent-font-family" style="border-top-color:var(--wp--preset--color--contrast-5);border-top-style:solid;border-top-width:1px;margin-top:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--50);font-style:normal;font-weight:500">
 	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Author and date', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex"}} -->
 	<div class="wp-block-group">
+		<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Featured label (only on sticky posts)', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-meta-featured","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+		<div class="wp-block-group lovecraft-blocks-meta-featured">
+			<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"textColor":"accent-1","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+			<div class="wp-block-group has-accent-1-color has-text-color">
+				<!-- wp:icon {"icon":"lovecraft-blocks/bookmark","style":{"dimensions":{"width":"0.75em"}}} /-->
+
+				<!-- wp:paragraph -->
+				<p><?php echo esc_html_x( 'Featured', 'Label on sticky posts', 'lovecraft-blocks' ); ?></p>
+				<!-- /wp:paragraph -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-4","style":{"dimensions":{"width":"0.5em"}}} /-->
+		</div>
+		<!-- /wp:group -->
+
 		<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Author', 'Block name in the editor', 'lovecraft-blocks' ); ?>","blockVisibility":{"viewport":{"mobile":false}}},"style":{"spacing":{"blockGap":"0.3em"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 		<div class="wp-block-group">
 			<!-- wp:paragraph {"textColor":"contrast-2"} -->
