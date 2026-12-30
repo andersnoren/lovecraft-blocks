@@ -8,8 +8,8 @@
  */
 
 ?>
-<!-- wp:group {"className":"lovecraft-blocks-post-meta","style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"top":"var:preset|spacing|50"}},"@mobile":{"spacing":{"margin":{"top":"var:preset|spacing|40"}}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontStyle":"normal","fontWeight":"500"}},"textColor":"contrast-3","fontSize":"small","fontFamily":"accent","layout":{"type":"flex"}} -->
-<div class="wp-block-group lovecraft-blocks-post-meta has-contrast-3-color has-text-color has-link-color has-small-font-size has-accent-font-family" style="margin-top:var(--wp--preset--spacing--50);font-style:normal;font-weight:500">
+<!-- wp:group {"className":"lovecraft-blocks-post-meta","style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"top":"var:preset|spacing|40"}},"@mobile":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontStyle":"normal","fontWeight":"500"}},"textColor":"contrast-3","fontSize":"small","fontFamily":"accent","layout":{"type":"flex"}} -->
+<div class="wp-block-group lovecraft-blocks-post-meta has-contrast-3-color has-text-color has-link-color has-small-font-size has-accent-font-family" style="margin-top:var(--wp--preset--spacing--40);font-style:normal;font-weight:500">
 	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Featured label (only on sticky posts)', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-meta-featured","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 	<div class="wp-block-group lovecraft-blocks-meta-featured">
 		<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"textColor":"accent-1","layout":{"type":"flex","flexWrap":"nowrap"}} -->
