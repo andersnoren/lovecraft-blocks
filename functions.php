@@ -56,6 +56,14 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/icon',
+			array(
+				'name'  => 'lovecraft-blocks-icon-corner',
+				'label' => __( 'Top corner', 'lovecraft-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/query-title',
 			array(
 				'name'  => 'lovecraft-blocks-line-below',
@@ -291,6 +299,7 @@ if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 			'arrow-left'  => __( 'Arrow left', 'lovecraft-blocks' ),
 			'arrow-right' => __( 'Arrow right', 'lovecraft-blocks' ),
 			'arrow-up'    => __( 'Arrow up', 'lovecraft-blocks' ),
+			'bookmark'    => __( 'Bookmark', 'lovecraft-blocks' ),
 			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
 			'folder'      => __( 'Folder', 'lovecraft-blocks' ),
 			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
@@ -371,6 +380,7 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 			'core/comments-pagination'  => 'comments-pagination',
 			'core/details'              => 'details',
 			'core/file'                 => 'file',
+			'core/icon'                 => 'icon',
 			'core/latest-comments'      => 'latest-comments',
 			'core/latest-posts'         => 'latest-posts',
 			'core/navigation'           => 'navigation',
@@ -464,7 +474,24 @@ function lovecraft_blocks_get_copyright() {
 
 
 /**
- * Register a block bindings source for the copyright text, so the year in the footer stays current after the footer is edited.
+ * Get the icon for sticky posts, or an empty string for other posts. The Icon block outputs nothing without an icon.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param array    $source_args    The arguments of the binding.
+ * @param WP_Block $block_instance The block instance.
+ * @return string The name of the icon.
+ */
+function lovecraft_blocks_get_sticky_post_icon( $source_args, $block_instance ) {
+	$post_id = $block_instance->context['postId'] ?? 0;
+
+	return $post_id && is_sticky( $post_id ) ? 'lovecraft-blocks/bookmark' : '';
+}
+
+
+/**
+ * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
+ * is edited, and the bookmark icon on sticky posts.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -475,6 +502,15 @@ function lovecraft_blocks_register_block_bindings() {
 		array(
 			'label'              => __( 'Copyright', 'lovecraft-blocks' ),
 			'get_value_callback' => 'lovecraft_blocks_get_copyright',
+		)
+	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/sticky-post',
+		array(
+			'label'              => __( 'Bookmark on sticky posts', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_sticky_post_icon',
+			'uses_context'       => array( 'postId' ),
 		)
 	);
 }
