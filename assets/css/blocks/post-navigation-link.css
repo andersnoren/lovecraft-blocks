@@ -88,7 +88,7 @@
 	position: absolute;
 }
 
-@container (min-width: 860px) {
+@container (min-width: 780px) {
 	.is-style-lovecraft-blocks-image-arrow > a:has(> .post-navigation-link__title)::before {
 		background-color: currentColor;
 		content: "";
