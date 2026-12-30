@@ -39,8 +39,8 @@
 				"spacing": {
 					"padding": {
 						"bottom": "calc(0.125em - 1px)",
-						"left": "calc(0.875em - 1px)",
-						"right": "calc(0.875em - 1px)",
+						"left": "calc(0.625em - 1px)",
+						"right": "calc(0.625em - 1px)",
 						"top": "calc(0.125em - 1px)"
 					}
 				},

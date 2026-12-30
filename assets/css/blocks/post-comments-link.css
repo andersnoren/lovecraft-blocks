@@ -19,3 +19,7 @@
 .is-style-lovecraft-blocks-comments-link-button a {
 	display: block;
 }
+
+.is-style-lovecraft-blocks-comments-link-button a::before {
+	margin-inline-end: .35em;
+}
