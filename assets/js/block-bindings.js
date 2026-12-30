@@ -28,4 +28,36 @@
 			return values;
 		},
 	} );
+
+	// Shows the author and date of the post. In templates without a post to show, it has the words "Author" and "Date" instead.
+	wp.blocks.registerBlockBindingsSource( {
+		name: 'lovecraft-blocks/post-byline',
+		getValues: function ( args ) {
+			var values = {};
+			var strings = window.lovecraftBlocksBindings ? window.lovecraftBlocksBindings.postByline : null;
+			var context = args.context || {};
+			var post = context.postId && context.postType ? args.select( 'core' ).getEditedEntityRecord( 'postType', context.postType, context.postId ) : null;
+			var user = post && post.author ? args.select( 'core' ).getUser( post.author, { context: 'view' } ) : null;
+
+			function link( text ) {
+				return '<a href="#">' + wp.escapeHtml.escapeHTML( text ) + '</a>';
+			}
+
+			Object.keys( args.bindings ).forEach( function ( attribute ) {
+				if ( ! strings ) {
+					values[ attribute ] = '';
+					return;
+				}
+
+				var bindingArgs = args.bindings[ attribute ].args || {};
+				var date = link( post && post.date ? wp.date.dateI18n( window.lovecraftBlocksBindings.dateFormat, post.date ) : strings.datePlaceholder );
+				var author = link( user && user.name ? user.name : strings.authorPlaceholder );
+
+				values[ attribute ] = false === bindingArgs.showAuthor
+					? strings.date.replace( '%s', function () { return date; } )
+					: strings.authorAndDate.replace( '%1$s', function () { return author; } ).replace( '%2$s', function () { return date; } );
+			} );
+			return values;
+		},
+	} );
 } )();

@@ -543,8 +543,61 @@ function lovecraft_blocks_get_comment_author_label( $source_args, $block_instanc
 
 
 /**
+ * Get the text formats for the post byline, with and without the author.
+ *
+ * @since Lovecraft Blocks 1.0
+ * @return array The formats.
+ */
+function lovecraft_blocks_get_post_byline_formats() {
+	return array(
+		/* translators: 1: Name of the post author, 2: Publish date. */
+		'authorAndDate' => _x( 'Posted by %1$s on %2$s', 'Post author and date', 'lovecraft-blocks' ),
+		/* translators: %s: Publish date. */
+		'date'          => _x( 'Posted on %s', 'Post date', 'lovecraft-blocks' ),
+	);
+}
+
+
+/**
+ * Get the byline for a post: "Posted by [author] on [date]", with links to the author's posts and the post.
+ *
+ * Without an author, or with "showAuthor" set to false in the binding, it's "Posted on [date]".
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param array    $source_args    The arguments of the binding.
+ * @param WP_Block $block_instance The block instance.
+ * @return string The byline.
+ */
+function lovecraft_blocks_get_post_byline( $source_args, $block_instance ) {
+	$post = get_post( $block_instance->context['postId'] ?? 0 );
+
+	if ( ! $post ) {
+		return '';
+	}
+
+	$formats = lovecraft_blocks_get_post_byline_formats();
+	$author  = post_type_supports( $post->post_type, 'author' ) ? get_the_author_meta( 'display_name', (int) $post->post_author ) : '';
+	$date    = sprintf(
+		'<a href="%1$s"><time datetime="%2$s">%3$s</time></a>',
+		esc_url( get_permalink( $post ) ),
+		esc_attr( get_the_date( 'c', $post ) ),
+		esc_html( get_the_date( '', $post ) )
+	);
+
+	if ( ! $author || false === ( $source_args['showAuthor'] ?? true ) ) {
+		return sprintf( esc_html( $formats['date'] ), $date );
+	}
+
+	$author = sprintf( '<a href="%1$s">%2$s</a>', esc_url( get_author_posts_url( (int) $post->post_author ) ), esc_html( $author ) );
+
+	return sprintf( esc_html( $formats['authorAndDate'] ), $author, $date );
+}
+
+
+/**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
- * is edited, and the label on the post author's comments.
+ * is edited, the label on the post author's comments, and the author and date of a post as one sentence.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -566,6 +619,15 @@ function lovecraft_blocks_register_block_bindings() {
 			'uses_context'       => array( 'commentId' ),
 		)
 	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/post-byline',
+		array(
+			'label'              => __( 'Post author and date', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_post_byline',
+			'uses_context'       => array( 'postId', 'postType' ),
+		)
+	);
 }
 add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
 
@@ -577,10 +639,18 @@ add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
  * @return void
  */
 function lovecraft_blocks_enqueue_block_bindings_script() {
-	wp_enqueue_script( 'lovecraft-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( get_template() )->get( 'Version' ), true );
+	wp_enqueue_script( 'lovecraft-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks', 'wp-date', 'wp-escape-html' ), wp_get_theme( get_template() )->get( 'Version' ), true );
 	$values = array(
 		'copyright'          => lovecraft_blocks_get_copyright(),
 		'commentAuthorLabel' => lovecraft_blocks_get_comment_author_label_text(),
+		'dateFormat'         => get_option( 'date_format' ),
+		'postByline'         => array_merge(
+			lovecraft_blocks_get_post_byline_formats(),
+			array(
+				'authorPlaceholder' => _x( 'Author', 'Placeholder in the editor', 'lovecraft-blocks' ),
+				'datePlaceholder'   => _x( 'Date', 'Placeholder in the editor', 'lovecraft-blocks' ),
+			)
+		),
 	);
 
 	wp_add_inline_script( 'lovecraft-blocks-block-bindings', 'window.lovecraftBlocksBindings = ' . wp_json_encode( $values ) . ';', 'before' );
