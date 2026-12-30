@@ -1,0 +1,46 @@
+.wp-block-comment-template li > ol {
+	padding-inline-start: min( 2.75rem, 7.2vw );
+}
+
+/* Core's comment template ol rule also hits ordered lists in comments. */
+
+.wp-block-comment-template .wp-block-comment-content ol {
+	list-style-type: decimal;
+	padding-inline-start: 1.5em;
+}
+
+/* WordPress sets these margins inline. */
+
+.wp-block-comment-template .comment-respond {
+	margin-bottom: var(--wp--preset--spacing--70) !important;
+	margin-top: var(--wp--preset--spacing--70) !important;
+}
+
+.wp-block-comment-content > *:first-child { margin-top: 0; }
+.wp-block-comment-content > *:last-child { margin-bottom: 0; }
+
+/* BLOCK STYLE: Separate each comment with a border */
+
+/* Indented with padding, so the line between comments stays full width. */
+
+/* Canceled by a negative margin in styles/blocks/comments-separated.json. */
+
+.is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) {
+	--hemingway-blocks-comment-parent-indent: var(--hemingway-blocks-comment-indent, 0px);
+}
+
+.is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > ol {
+	--hemingway-blocks-comment-indent: calc( var(--hemingway-blocks-comment-parent-indent) + min( 2.75rem, 7.2vw ) );
+	padding-inline-start: 0;
+}
+
+.is-style-hemingway-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > :first-child {
+	border-top: 1px solid var(--wp--preset--color--contrast-5);
+	padding-inline-start: var(--hemingway-blocks-comment-indent, 0px);
+	padding-top: var(--wp--preset--spacing--60);
+}
+
+.is-style-hemingway-blocks-comments-separated > li:first-child > :first-child {
+	border-top: none;
+	padding-top: 0;
+}

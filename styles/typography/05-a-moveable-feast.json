@@ -1,0 +1,221 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "A Moveable Feast",
+	"settings": {
+		"typography": {
+			"fontSizes": [
+				{
+					"fluid": false,
+					"name": "XX-Small",
+					"size": "13px",
+					"slug": "xx-small"
+				},
+				{
+					"fluid": false,
+					"name": "X-Small",
+					"size": "14px",
+					"slug": "x-small"
+				},
+				{
+					"fluid": false,
+					"name": "Small",
+					"size": "16px",
+					"slug": "small"
+				},
+				{
+					"fluid": false,
+					"name": "Medium",
+					"size": "19px",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"min": "20px",
+						"max": "23px"
+					},
+					"name": "Large",
+					"size": "23px",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"min": "23px",
+						"max": "27px"
+					},
+					"name": "Extra Large",
+					"size": "27px",
+					"slug": "x-large"
+				},
+				{
+					"fluid": {
+						"min": "27px",
+						"max": "32px"
+					},
+					"name": "Extra Extra Large",
+					"size": "32px",
+					"slug": "xx-large"
+				},
+				{
+					"fluid": {
+						"min": "34px",
+						"max": "42px"
+					},
+					"name": "Heading 1",
+					"size": "42px",
+					"slug": "heading-1"
+				},
+				{
+					"fluid": {
+						"min": "30px",
+						"max": "36px"
+					},
+					"name": "Heading 2",
+					"size": "36px",
+					"slug": "heading-2"
+				},
+				{
+					"fluid": {
+						"min": "27px",
+						"max": "32px"
+					},
+					"name": "Heading 3",
+					"size": "32px",
+					"slug": "heading-3"
+				},
+				{
+					"fluid": {
+						"min": "24px",
+						"max": "28px"
+					},
+					"name": "Heading 4",
+					"size": "28px",
+					"slug": "heading-4"
+				},
+				{
+					"fluid": {
+						"min": "21px",
+						"max": "24px"
+					},
+					"name": "Heading 5",
+					"size": "24px",
+					"slug": "heading-5"
+				},
+				{
+					"fluid": false,
+					"name": "Heading 6",
+					"size": "16px",
+					"slug": "heading-6"
+				}
+			],
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist/geist.woff2"
+							]
+						},
+						{
+							"fontFamily": "Geist",
+							"fontStyle": "italic",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist/geist-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Geist",
+					"slug": "body"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist Serif",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"src": [
+								"file:./assets/fonts/geist-serif/geist-serif.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Geist Serif\", Georgia, serif",
+					"name": "Geist Serif",
+					"slug": "heading"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist/geist.woff2"
+							]
+						},
+						{
+							"fontFamily": "Geist",
+							"fontStyle": "italic",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist/geist-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Geist",
+					"slug": "accent"
+				}
+			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"uppercase": "0.05em"
+				}
+			}
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/term-count": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			},
+			"core/post-terms": {
+				"variations": {
+					"hemingway-blocks-post-terms-category-icon": {
+						"typography": {
+							"fontWeight": "600"
+						}
+					}
+				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)"
+				}
+			}
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "400"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontWeight": "500",
+					"letterSpacing": "0",
+					"textTransform": "none"
+				}
+			}
+		}
+	}
+}

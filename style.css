@@ -1,0 +1,192 @@
+/*
+Theme Name: Hemingway Blocks
+Text Domain: hemingway-blocks
+Version: 1.0.1
+Description: Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind. All that’s left is to write one true sentence. Demo: https://hemingway-blocks.andersnoren.se
+Tags: blog, one-column, two-columns, right-sidebar, block-patterns, custom-colors, custom-menu, editor-style, featured-images, post-formats, sticky-post, threaded-comments, translation-ready, block-styles, wide-blocks, full-site-editing, full-width-template, rtl-language-support, style-variations, template-editing
+Author: Anders Norén
+Author URI: https://andersnoren.se
+Theme URI: https://andersnoren.se/teman/hemingway-blocks-wordpress-theme/
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Requires at least: 7.2
+Requires PHP: 7.4
+Tested up to: 7.2
+*/
+
+body {
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+	font-variant-numeric: lining-nums; /* Raleway defaults to old-style figures. */
+}
+
+:root :where(.wp-site-blocks) > * {
+	margin-block-start: 0;
+}
+
+* {
+	text-decoration-thickness: max( 1px, 0.0333em ) !important;
+	text-underline-offset: min( 8px, .2em );
+}
+
+/* The second selector outranks the shorthand in link styles on blocks, which resets the color. */
+a,
+:root .has-link-color a {
+	text-decoration-color: color-mix( in srgb, currentColor 80%, transparent );
+}
+
+a:is( :hover, :focus-visible ),
+:root .has-link-color a:is( :hover, :focus-visible ) {
+	text-decoration-color: currentColor;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	a, .wp-element-button {
+		transition: color .1s linear, background-color .1s linear, border-color .1s linear, opacity .1s linear;
+	}
+}
+
+:where( ul, ol ) {
+	padding-inline-start: 1.5em;
+}
+
+/* A sticky block sticks to its template part, which ends right below it, so pass the part's children through.
+   Front end only: in the editor, the part needs its own box to be selectable by clicking. */
+body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky) {
+	display: contents;
+}
+
+/* In the editor the part keeps its box, so keep the site's top-level gap off it, as display: contents does on the front end.
+   Only as a direct child of .wp-site-blocks, one step above core's :root :where(.wp-site-blocks) > *, so a gap on a wrapping Group still applies. */
+:root :where(.wp-site-blocks) > .wp-block-template-part:where(:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky)) {
+	margin-block-start: 0;
+}
+
+/* :where() keeps these below line heights set on blocks. */
+:where(.has-large-font-size) {
+	line-height: 1.4;
+}
+
+:where(.has-x-large-font-size, .has-xx-large-font-size) {
+	line-height: 1.3;
+}
+
+/* Post Template is a list, so lists in Query Loop posts would otherwise start at the nested marker. */
+:where(.wp-block-post-content ul) {
+	list-style-type: disc;
+}
+
+:where(.wp-block-post-content :is(ul, ol) ul) {
+	list-style-type: circle;
+}
+
+:where(.wp-block-post-content :is(ul, ol) :is(ul, ol) ul) {
+	list-style-type: square;
+}
+
+.has-drop-cap:not(:focus)::first-letter {
+	font-family: var(--wp--preset--font-family--accent);
+	font-size: 7.7em;
+	font-weight: 300;
+}
+
+/* When comments are closed, the Comments Link block outputs nothing. */
+.hemingway-blocks-meta-comments:not(:has(.wp-block-post-comments-link)) {
+	display: none;
+}
+
+.hemingway-blocks-to-top a::after {
+	background-color: currentColor;
+	content: "";
+	display: inline-block;
+	height: 1em;
+	margin-inline-start: .4em;
+	mask: url(assets/icons/arrow-up.svg) center / contain no-repeat;
+	vertical-align: calc((1cap - 1em) / 2);
+	width: 1em;
+}
+
+/* The "more" link is a button (see functions.php), inline in a paragraph. */
+.more-link.wp-element-button {
+	display: inline-block;
+}
+
+.wp-block-post-content p:has( > .more-link ) {
+	margin-top: var(--wp--preset--spacing--60);
+}
+
+/*
+ * Lines
+ */
+
+/* Thin lines take a palette color from the background, or a mix of the text color. */
+:where(.has-base-background-color) {
+	--hemingway-blocks-line-color: var(--wp--preset--color--contrast-5);
+}
+
+:where(.has-contrast-background-color) {
+	--hemingway-blocks-line-color: var(--wp--preset--color--contrast-2);
+}
+
+/*
+ * Focus
+ */
+
+:root {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-1);
+}
+
+:where(.has-contrast-background-color) {
+	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-2);
+}
+
+/* Text inputs and selects get a focus ring from theme.json instead. */
+:where(a, button, input:not(:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])), summary, [tabindex]):focus-visible {
+	outline: 2px solid var(--hemingway-blocks-focus-color);
+	outline-offset: 2px;
+}
+
+/*
+ * Inputs
+ */
+
+/* The placeholder color is set in theme.json. Firefox also fades placeholders. */
+::placeholder {
+	opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	:root :where(textarea, select, input:where([type=email],[type=number],[type=password],[type=search],[type=text],[type=tel],[type=url])) {
+		transition: border-color .15s ease, box-shadow .15s ease;
+	}
+}
+
+textarea {
+	height: 5lh;
+}
+
+/* The chevron is #767676 (4:1 on inputs in every scheme), since an SVG can't use the text color. :root :where() wins over theme.json but lets plugins override. */
+:root :where(select:not([multiple], [size]:not([size="1"]))) {
+	appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23767676' stroke-width='1.5'/%3E%3C/svg%3E");
+	background-position: right 1em center;
+	background-repeat: no-repeat;
+	background-size: .75em auto;
+	padding-right: 2.75em;
+}
+
+:root :where(select:not([multiple], [size]:not([size="1"])):dir(rtl)) {
+	background-position: left 1em center;
+	padding-left: 2.75em;
+	padding-right: 1em;
+}
+
+/*
+ * Editor
+ */
+
+/* So small thumbnails keep their size in the editor. */
+.wp-block-post-featured-image .components-placeholder[style*="height"] {
+	min-height: 0;
+	min-width: 0;
+}

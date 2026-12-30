@@ -1,0 +1,35 @@
+/* Centered on the capital letters in every font. */
+.wp-block-details > summary {
+	list-style: none;
+}
+
+.wp-block-details > summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details > summary::before {
+	background-color: currentColor;
+	clip-path: polygon( 0 0, 100% 50%, 0 100% );
+	content: "";
+	display: inline-block;
+	height: .625em;
+	margin-inline-end: .5em;
+	vertical-align: calc( ( 1cap - .625em ) / 2 );
+	width: .5em;
+}
+
+.wp-block-details > summary:dir( rtl )::before {
+	transform: scaleX( -1 );
+}
+
+.wp-block-details[open] > summary::before {
+	transform: rotate( 90deg );
+}
+
+/* Forced colors drop backgrounds. */
+@media ( forced-colors: active ) {
+	.wp-block-details > summary::before {
+		background-color: CanvasText;
+		forced-color-adjust: none;
+	}
+}

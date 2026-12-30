@@ -1,0 +1,6 @@
+/* BLOCK STYLE: Pill */
+
+.wp-block-term-count.is-style-hemingway-blocks-term-count-pill {
+	flex-shrink: 0;
+	font-variant-numeric: lining-nums tabular-nums;
+}

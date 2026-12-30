@@ -1,0 +1,4 @@
+.wp-block-archives-dropdown label,
+.wp-block-categories-dropdown :is( label, .wp-block-categories__label ) {
+	margin-bottom: .25em;
+}

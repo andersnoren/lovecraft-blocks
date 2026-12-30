@@ -1,0 +1,49 @@
+.wp-block-accordion-item > .wp-block-accordion-heading {
+	margin-block: 0;
+}
+
+.wp-block-accordion-heading__toggle-icon {
+	position: relative;
+	-webkit-text-fill-color: transparent;
+}
+
+/* Borders, because browsers round their width the same way in every row. */
+.wp-block-accordion-heading__toggle-icon::before,
+.wp-block-accordion-heading__toggle-icon::after {
+	border: 0 solid;
+	content: "";
+	height: 0;
+	inset: 0;
+	margin: auto;
+	position: absolute;
+	width: 0;
+}
+
+.wp-block-accordion-heading__toggle-icon::before {
+	border-top-width: max( 1px, .0625em );
+	width: max( 16px, .5em );
+}
+
+.wp-block-accordion-heading__toggle-icon::after {
+	border-left-width: max( 1px, .0625em );
+	height: max( 16px, .5em );
+}
+
+.has-icon-right .wp-block-accordion-heading__toggle-icon {
+	margin-inline-start: max( 8px, .25em );
+}
+
+.has-icon-left .wp-block-accordion-heading__toggle-icon {
+	margin-inline-end: max( 8px, .25em );
+}
+
+@media ( forced-colors: active ) {
+	.wp-block-accordion-heading__toggle-icon {
+		-webkit-text-fill-color: currentColor;
+	}
+
+	.wp-block-accordion-heading__toggle-icon::before,
+	.wp-block-accordion-heading__toggle-icon::after {
+		content: none;
+	}
+}

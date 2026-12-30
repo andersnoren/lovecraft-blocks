@@ -1,0 +1,16 @@
+/* BLOCK STYLE: Placeholder */
+
+/* Posts without a featured image get an empty figure (see functions.php). */
+.wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder.is-placeholder {
+	background-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--base-2 ) );
+	border-radius: var( --wp--preset--border-radius--small );
+}
+
+.wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder.is-placeholder > a {
+	display: block;
+	height: 100%;
+}
+
+.wp-block-post-featured-image.is-style-hemingway-blocks-featured-image-placeholder {
+	align-self: flex-start;
+}

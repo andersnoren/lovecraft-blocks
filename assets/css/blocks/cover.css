@@ -1,0 +1,46 @@
+/*
+ * BLOCK STYLE: Parallax and fade on scroll
+ *
+ * Like the classic Hemingway header. Browsers without scroll-driven animations get a static cover.
+ */
+
+/* Shows while the image loads, instead of the page background. */
+.wp-block-cover.is-style-hemingway-blocks-cover-parallax {
+	background-color: var(--wp--preset--color--contrast-2);
+}
+
+@supports ( animation-timeline: scroll() ) {
+
+	@media ( prefers-reduced-motion: no-preference ) {
+
+		body:not(.editor-styles-wrapper) .wp-block-cover.is-style-hemingway-blocks-cover-parallax {
+			view-timeline: --hemingway-blocks-cover block;
+			/* The admin bar sets scroll-padding-top, which Safari applies differently. */
+			view-timeline-inset: 0;
+		}
+
+		body:not(.editor-styles-wrapper) .is-style-hemingway-blocks-cover-parallax > :is( .wp-block-cover__image-background, .wp-block-cover__video-background ) {
+			animation: hemingway-blocks-cover-parallax linear both;
+			animation-timeline: scroll( root );
+			animation-range: 0 1200px;
+		}
+
+		body:not(.editor-styles-wrapper) .is-style-hemingway-blocks-cover-parallax > .wp-block-cover__inner-container {
+			animation: hemingway-blocks-cover-parallax linear both, hemingway-blocks-cover-fade linear both;
+			animation-timeline: scroll( root ), --hemingway-blocks-cover;
+			animation-range: 0 1200px, exit 0% exit 100%;
+		}
+
+	}
+
+}
+
+@keyframes hemingway-blocks-cover-parallax {
+	from { translate: 0 0; }
+	to { translate: 0 400px; }
+}
+
+@keyframes hemingway-blocks-cover-fade {
+	from { opacity: 1; }
+	to { opacity: 0; }
+}

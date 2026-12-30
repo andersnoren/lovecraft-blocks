@@ -1,0 +1,48 @@
+/* Header cells get the Heading 6 typography from functions.php. */
+.wp-block-calendar table:not( .has-text-color ) {
+	color: inherit;
+}
+
+.wp-block-calendar table:not( .has-text-color ) :is( th, td ) {
+	border-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+}
+
+.wp-block-calendar table:not( .has-background ) th {
+	background: none;
+}
+
+/* The caption gets the Heading 6 typography from functions.php. */
+.wp-block-calendar caption {
+	padding-bottom: 0.75em;
+}
+
+/* Relative to the Small size, so it scales with the block's font size. */
+.wp-block-calendar :is( caption, th ) {
+	font-size: 0.875em;
+}
+
+.wp-block-calendar th,
+.wp-block-calendar td {
+	padding: 0.5em 0.25em;
+}
+
+.wp-block-calendar td {
+	font-variant-numeric: tabular-nums;
+}
+
+.wp-block-calendar .wp-calendar-nav {
+	display: flex;
+	margin-top: 0.5em;
+}
+
+.wp-block-calendar .wp-calendar-nav :is( .wp-calendar-nav-prev, .wp-calendar-nav-next ) {
+	flex: 1;
+}
+
+.wp-block-calendar .wp-calendar-nav-prev {
+	text-align: start;
+}
+
+.wp-block-calendar .wp-calendar-nav-next {
+	text-align: end;
+}

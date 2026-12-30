@@ -1,0 +1,12 @@
+.wp-block-playlist .waveform-btn {
+	border-end-start-radius: var( --wp--preset--border-radius--small );
+	border-start-start-radius: var( --wp--preset--border-radius--small );
+}
+
+.wp-block-playlist-track {
+	border-radius: var( --wp--preset--border-radius--small );
+}
+
+.wp-block-playlist-track .wp-block-playlist-track__button {
+	padding: 0.625em 0.75em;
+}

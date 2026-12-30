@@ -1,0 +1,24 @@
+.wp-block-tab-list {
+	border-bottom: 1px solid var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+}
+
+.wp-block-tab-list button {
+	color: var( --wp--preset--color--contrast-3 );
+	padding-inline: 0;
+	transition: color .15s ease;
+}
+
+.wp-block-tab-list button:hover,
+.wp-block-tab-list button[aria-selected="true"] {
+	color: var( --wp--preset--color--contrast-2 );
+}
+
+.wp-block-tab-list button[aria-selected="true"]::before {
+	bottom: -1px;
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.wp-block-tab-list button {
+		transition: none;
+	}
+}

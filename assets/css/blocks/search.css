@@ -1,0 +1,164 @@
+:where(.wp-block-search__label) {
+	display: block;
+	margin-bottom: .5em;
+}
+
+.wp-block-search__button {
+	margin-inline-start: .5em;
+}
+
+/* BUTTON INSIDE */
+
+.wp-block-search__button-inside .wp-block-search__inside-wrapper {
+	background-color: var(--wp--preset--color--base);
+	border: 1px solid color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base));
+	border-radius: var(--wp--preset--border-radius--small);
+	padding: 4px;
+}
+
+.wp-block-search__button-inside .wp-block-search__inside-wrapper:focus-within {
+	border-color: var(--wp--preset--color--accent-1);
+	box-shadow: 0 0 0 3px color-mix( in srgb, var(--wp--preset--color--accent-1) 25%, transparent );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-search__button-inside .wp-block-search__inside-wrapper {
+		transition: border-color .15s ease, box-shadow .15s ease;
+	}
+
+	.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button {
+		transition: background-color .15s ease, color .15s ease;
+	}
+}
+
+/* Makes up for the wrapper's padding. */
+.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__input {
+	background: transparent;
+	border: none;
+	box-shadow: none;
+	outline: none;
+	padding: calc( .75em - 4px ) calc( 1em - 4px );
+}
+
+.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button {
+	background: transparent;
+	border-radius: calc( var(--wp--preset--border-radius--small) - 2px );
+	color: var(--wp--preset--color--contrast-3);
+	margin-inline-start: 0;
+	padding: 0 calc( .75em - 4px );
+}
+
+.wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button:is(:hover, :focus-visible) {
+	background-color: color-mix( in srgb, var(--wp--preset--color--accent-1) 12%, transparent );
+	color: var(--wp--preset--color--accent-1);
+}
+
+/* BLOCK STYLE: Navigation bar */
+
+/* A button-only Search block whose field opens in a band below the bar. */
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar {
+	--hemingway-blocks-search-band-padding: var( --wp--preset--spacing--50 );
+	--hemingway-blocks-search-field-height: 3rem;
+	--hemingway-blocks-search-band-height: calc( var( --hemingway-blocks-search-field-height ) + 2 * var( --hemingway-blocks-search-band-padding ) );
+}
+
+.wp-block-group:has( > .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
+	background-color: inherit;
+}
+
+/* Not on the sticky bar itself, which needs to keep its sticky position. */
+.wp-block-group.alignwide:not(.is-position-sticky):has( .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
+	background-color: inherit;
+	position: relative;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar,
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
+	background-color: inherit;
+}
+
+/* So the button's larger tap target isn't cut off. */
+.wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar,
+.wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
+	overflow: visible;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after {
+	background-color: inherit;
+	background-image: linear-gradient( color-mix( in srgb, currentColor 6%, transparent ), color-mix( in srgb, currentColor 6%, transparent ) );
+	content: "";
+	height: var( --hemingway-blocks-search-band-height );
+	left: calc( 50% - 50vw );
+	pointer-events: none;
+	position: absolute;
+	top: 100%;
+	width: 100vw;
+	z-index: 10;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+	background-color: var( --wp--preset--color--base );
+	box-sizing: border-box;
+	color: var( --wp--preset--color--contrast-2 );
+	height: var( --hemingway-blocks-search-field-height );
+	left: 0;
+	position: absolute;
+	top: calc( 100% + var( --hemingway-blocks-search-band-padding ) );
+	transition: none;
+	width: 100%;
+	z-index: 11;
+}
+
+/* Not visibility: hidden, which would stop the block from focusing the field. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden::after {
+	opacity: 0;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
+	border-left-width: 1px !important;
+	border-right-width: 1px !important;
+	opacity: 0;
+	padding-left: 1em !important;
+	padding-right: 1em !important;
+	pointer-events: none;
+	width: 100% !important;
+}
+
+@media ( prefers-reduced-motion: no-preference ) {
+	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after,
+	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+		transition: opacity .2s linear;
+	}
+}
+
+/* The button has the outline. A darker border marks the field. */
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
+	border-color: var( --wp--preset--color--contrast-2 );
+	outline: none;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
+	background-color: transparent;
+	color: inherit;
+	margin-inline-start: 0;
+	padding-left: 0;
+	padding-right: 0;
+	position: relative;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button::before {
+	content: "";
+	inset: 0 calc( -1 * var( --wp--preset--spacing--40 ) );
+	position: absolute;
+}
+
+.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
+	background-color: transparent;
+	color: inherit;
+}

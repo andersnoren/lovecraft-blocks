@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Style links as tags",
+	"slug": "hemingway-blocks-post-terms-styled-tags",
+	"blockTypes": [
+		"core/post-terms"
+	],
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--accent)",
+			"fontSize": "var(--wp--preset--font-size--xx-small)",
+			"fontWeight": { "ref": "styles.elements.h6.typography.fontWeight" },
+			"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
+			"lineHeight": "1",
+			"textTransform": "uppercase"
+		}
+	}
+}

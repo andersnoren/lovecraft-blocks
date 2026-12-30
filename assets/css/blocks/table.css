@@ -1,0 +1,26 @@
+/* Set on each part: in Firefox, cells inherited the row's missing border color. */
+.wp-block-table table:not( .has-border-color ) :is( thead, tbody, tfoot, tr, td, th ) {
+	border-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+}
+
+.wp-block-table table:not( .has-border-color ) thead {
+	border-bottom-width: 1px;
+}
+
+.wp-block-table table:not( .has-border-color ) tfoot {
+	border-top-width: 1px;
+}
+
+.wp-block-table td,
+.wp-block-table th {
+	padding: 0.66em 0.75em;
+}
+
+.wp-block-table td {
+	font-variant-numeric: tabular-nums;
+}
+
+/* Heading 6 typography from functions.php, since theme.json can't target header cells. */
+.wp-block-table th {
+	font-size: 0.875em;
+}

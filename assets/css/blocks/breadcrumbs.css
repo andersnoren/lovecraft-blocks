@@ -1,0 +1,16 @@
+/* Only for the default slash, which Core sets in an inline style. */
+.wp-block-breadcrumbs[style*='--separator: "/"'] li:not(:last-child)::after {
+	background-color: var( --wp--preset--color--contrast-4 );
+	content: "";
+	height: 1em;
+	margin: 0 var( --wp--preset--spacing--30 );
+	mask: url(../../icons/slash.svg) center / contain no-repeat;
+	opacity: 1;
+	width: 0.5em;
+}
+
+@media ( forced-colors: active ) {
+	.wp-block-breadcrumbs[style*='--separator: "/"'] li:not(:last-child)::after {
+		background-color: CanvasText;
+	}
+}

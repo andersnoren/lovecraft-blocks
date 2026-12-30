@@ -1,0 +1,56 @@
+/* BLOCK STYLE: Separate each item with a bar */
+
+.wp-block-post-template.is-style-hemingway-blocks-posts-separated > li + li {
+	margin-top: var(--wp--preset--spacing--80);
+}
+
+.wp-block-post-template.is-style-hemingway-blocks-posts-separated > li + li::before {
+	background-color: var( --wp--preset--color--contrast-5 );
+	border-radius: 2px;
+	content: "";
+	display: block;
+	height: 4px;
+	margin-bottom: var(--wp--preset--spacing--80);
+}
+
+
+/* BLOCK STYLE: Separate each item with a line */
+
+.wp-block-post-template.is-style-hemingway-blocks-posts-lined > li + li {
+	border-top: 1px solid var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	margin-top: var(--wp--preset--spacing--70);
+	padding-top: var(--wp--preset--spacing--70);
+}
+
+
+/* BLOCK STYLE: Make each post clickable */
+
+/* Not for posts with full content, since the overlay covers the whole post. */
+
+.wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post {
+	position: relative;
+}
+
+.wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a::after {
+	content: "";
+	inset: 0;
+	position: absolute;
+}
+
+.wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post :is( a, button, input ):not( .wp-block-post-title a ) {
+	position: relative;
+	z-index: 1;
+}
+
+.wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a:focus-visible {
+	outline: none;
+}
+
+.wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a:focus-visible::after {
+	outline: 2px solid var(--hemingway-blocks-focus-color);
+	outline-offset: 2px;
+}
+
+.editor-styles-wrapper .wp-block-post-template.is-style-hemingway-blocks-clickable-posts > .wp-block-post .wp-block-post-title a::after {
+	content: none;
+}

@@ -1,0 +1,116 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "For Whom the Bell Tolls",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Literata",
+							"fontStyle": "normal",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/literata/literata.woff2"
+							]
+						},
+						{
+							"fontFamily": "Literata",
+							"fontStyle": "italic",
+							"fontWeight": "200 900",
+							"src": [
+								"file:./assets/fonts/literata/literata-italic.woff2"
+							]
+						}
+					],
+					"fontFamily": "Literata, Georgia, serif",
+					"name": "Literata",
+					"slug": "body"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist Mono",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist-mono/geist-mono.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Geist Mono\", \"Courier New\", Courier, monospace",
+					"name": "Geist Mono",
+					"slug": "heading"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Geist Mono",
+							"fontStyle": "normal",
+							"fontWeight": "100 900",
+							"src": [
+								"file:./assets/fonts/geist-mono/geist-mono.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Geist Mono\", \"Courier New\", Courier, monospace",
+					"name": "Geist Mono",
+					"slug": "accent"
+				}
+			]
+		},
+		"custom": {
+			"typography": {
+				"letter-spacing": {
+					"uppercase": "0.05em"
+				}
+			}
+		}
+	},
+	"styles": {
+		"blocks": {
+			"core/calendar": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-small)"
+				}
+			},
+			"core/post-terms": {
+				"variations": {
+					"hemingway-blocks-post-terms-category-icon": {
+						"typography": {
+							"fontWeight": "600"
+						}
+					}
+				}
+			},
+			"core/table": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-small)"
+				}
+			},
+			"core/term-count": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			}
+		},
+		"elements": {
+			"caption": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xx-small)"
+				}
+			},
+			"h6": {
+				"typography": {
+					"fontWeight": "500"
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontWeight": "500"
+				}
+			}
+		}
+	}
+}

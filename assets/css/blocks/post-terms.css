@@ -1,0 +1,85 @@
+/* BLOCK STYLE: Prepend Category Icon */
+
+/* Not in theme.json, which has no logical padding sides. */
+.is-style-hemingway-blocks-post-terms-category-icon {
+	padding-inline-start: 1.75em;
+	position: relative;
+}
+
+.is-style-hemingway-blocks-post-terms-category-icon::before {
+	background-color: currentColor;
+	content: "";
+	height: 1.25em;
+	inset-inline-start: 0;
+	mask: url(../../icons/folder.svg) center / contain no-repeat;
+	position: absolute;
+	top: calc( ( 1lh - 1.25em ) / 2 );
+	width: 1.25em;
+}
+
+/* BLOCK STYLE: Style Links as Tags */
+
+/* The editor's placeholder when there is no post. */
+
+/* Typography in styles/blocks/post-terms-styled-tags.json, so style variations can change it. */
+
+.wp-block-post-terms.is-style-hemingway-blocks-post-terms-styled-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .625em 1.625em;
+	padding-inline-start: 1em;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags .wp-block-post-terms__separator {
+	display: none;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ) {
+	background-color: var( --wp--preset--color--contrast-3 );
+	border-end-end-radius: 2px;
+	border-start-end-radius: 2px;
+	color: var( --wp--preset--color--base );
+	padding: .5em;
+	position: relative;
+	text-decoration: none;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
+	border-bottom: 1em solid transparent;
+	border-inline-end: 1em solid var( --wp--preset--color--contrast-3 );
+	border-top: 1em solid transparent;
+	content: "";
+	inset-inline-start: -1em;
+	position: absolute;
+	top: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::after {
+		transition: border-color .1s linear; /* Same as the link background in style.css. */
+	}
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) )::before {
+	background-color: var( --wp--preset--color--base );
+	border-radius: 50%;
+	content: "";
+	height: 4px;
+	inset-inline-start: -4px;
+	margin-top: -2px;
+	position: absolute;
+	top: 50%;
+	width: 4px;
+	z-index: 1;
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):hover,
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):focus-visible {
+	background-color: var( --wp--preset--color--accent-1 );
+	color: var( --wp--preset--color--base );
+}
+
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):hover::after,
+.is-style-hemingway-blocks-post-terms-styled-tags :is( a, span:not([class]) ):focus-visible::after {
+	border-inline-end-color: var( --wp--preset--color--accent-1 );
+}

@@ -1,0 +1,44 @@
+/* BLOCK STYLE: Separated, clickable items */
+
+.wp-block-term-template.is-style-hemingway-blocks-terms-separated-clickable {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li {
+	margin-bottom: 0;
+	position: relative;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li + li {
+	border-top: 1px solid var( --hemingway-blocks-line-color, color-mix( in srgb, currentColor 20%, transparent ) );
+	margin-top: .5em;
+	padding-top: .5em;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a {
+	text-decoration: none;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:is( :hover, :focus-visible ) {
+	text-decoration: underline;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a::after {
+	content: "";
+	inset: 0;
+	position: absolute;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:focus-visible {
+	outline: none;
+}
+
+.is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a:focus-visible::after {
+	outline: 2px solid var(--hemingway-blocks-focus-color);
+	outline-offset: 2px;
+}
+
+.editor-styles-wrapper .is-style-hemingway-blocks-terms-separated-clickable > li .wp-block-term-name a::after {
+	content: none;
+}
