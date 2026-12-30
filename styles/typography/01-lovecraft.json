@@ -79,6 +79,46 @@
 	},
 	"styles": {
 		"blocks": {
+			"core/comment-author-name": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/list": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/paragraph": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/post-excerpt": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/post-navigation-link": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/site-tagline": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
+			"core/site-title": {
+				"typography": {
+					"letterSpacing": "0"
+				}
+			},
 			"core/term-count": {
 				"typography": {
 					"fontWeight": "700"
@@ -91,6 +131,16 @@
 					"fontWeight": "700"
 				}
 			},
+			"h1": {
+				"typography": {
+					"letterSpacing": "-0.015em"
+				}
+			},
+			"h2": {
+				"typography": {
+					"letterSpacing": "-0.01em"
+				}
+			},
 			"h6": {
 				"typography": {
 					"fontWeight": "700"
@@ -98,7 +148,8 @@
 			},
 			"heading": {
 				"typography": {
-					"fontWeight": "700"
+					"fontWeight": "700",
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"label": {
