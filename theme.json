@@ -543,6 +543,7 @@
 			},
 			"core/comment-content": {
 				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--small)"
 				}
 			},
