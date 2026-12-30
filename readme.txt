@@ -113,6 +113,11 @@ Playfair Display font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Playfair+Display
 
+Header image (assets/images/header.webp)
+A cropped version of "Vršič 2014 (2).jpg" by Aleš Krivec.
+License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://commons.wikimedia.org/wiki/File:Vr%C5%A1i%C4%8D_2014_(2).jpg
+
 Icons (assets/icons/)
 Slash, arrow, folder, comment and quotation mark icons, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
