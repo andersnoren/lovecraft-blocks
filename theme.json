@@ -7,17 +7,17 @@
 			"radiusSizes": [
 				{
 					"name": "Small",
-					"size": "6px",
+					"size": "4px",
 					"slug": "small"
 				},
 				{
 					"name": "Medium",
-					"size": "12px",
+					"size": "8px",
 					"slug": "medium"
 				},
 				{
 					"name": "Large",
-					"size": "20px",
+					"size": "16px",
 					"slug": "large"
 				}
 			]
