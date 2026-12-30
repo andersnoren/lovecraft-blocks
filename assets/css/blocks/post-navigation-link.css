@@ -1,59 +1,111 @@
-/* BLOCK STYLE: Lovecraft style */
+/* POST NAVIGATION
+   Rows with a line between them. WordPress prints an empty block when there's no previous or next post, and the
+   whole section is hidden on a site with a single post. */
 
-/*
- * Front end: a > span.post-navigation-link__label + span.post-navigation-link__title
- * Editor: a.block-editor-rich-text__editable (label) + a[href="#post-navigation-pseudo-link"] (title)
- */
-
-/* Core renders an empty block when there's no previous or next post. */
-.wp-block-post-navigation-link.is-style-lovecraft-blocks-post-navigation-link {
-	flex: 1 1 0;
+.lovecraft-blocks-post-navigation {
+	container-type: inline-size;
 }
 
-/* The link colors are set in styles/blocks/post-navigation-link.json. */
-.is-style-lovecraft-blocks-post-navigation-link > a {
+/* Without comments below it, the section ends the card. Its last line falls on the border of the card. */
+:root .lovecraft-blocks-post-navigation:last-child {
+	margin-bottom: calc(-1 * var(--wp--preset--spacing--80) - 1px);
+}
+
+@media (max-width: 599px) {
+	:root .lovecraft-blocks-post-navigation:last-child {
+		margin-bottom: calc(-1 * var(--wp--preset--spacing--70) - 1px);
+	}
+}
+
+.lovecraft-blocks-post-navigation > .wp-block-post-navigation-link:has(a) ~ .wp-block-post-navigation-link:has(a) {
+	border-top: 1px solid var(--wp--preset--color--contrast-5);
+}
+
+.lovecraft-blocks-post-navigation > .wp-block-post-navigation-link:not(:has(a)),
+.lovecraft-blocks-post-navigation:not(:has(a)) {
+	display: none;
+}
+
+/* Block style: Image and arrow. The image is added in functions.php, and the label gets the Heading 6 typography there.
+   The text lines up with the content, and the arrow sits at the edge, where there's space for it. In the editor, the
+   label and the title are separate links. */
+.wp-block-post-navigation-link.is-style-lovecraft-blocks-image-arrow {
+	padding-inline: max(var(--wp--preset--spacing--body-margin), (100% - var(--wp--style--global--content-size)) / 2);
+	position: relative;
+}
+
+.is-style-lovecraft-blocks-image-arrow > a {
 	display: block;
 }
 
-.is-style-lovecraft-blocks-post-navigation-link > a:has( .post-navigation-link__title ) {
-	padding: var( --wp--preset--spacing--50 ) 0;
+.is-style-lovecraft-blocks-image-arrow > a:has(> .post-navigation-link__image) {
+	align-items: start;
+	column-gap: var(--wp--preset--spacing--50);
+	display: grid;
+	grid-template-columns: clamp(6rem, 30%, 8.25rem) 1fr;
+	grid-template-rows: auto 1fr;
 }
 
-/* Editor: the label and the title are separate links. */
-.is-style-lovecraft-blocks-post-navigation-link > a.block-editor-rich-text__editable {
-	padding-top: var( --wp--preset--spacing--50 );
+.is-style-lovecraft-blocks-image-arrow .post-navigation-link__image {
+	aspect-ratio: 4 / 3;
+	border-radius: var(--wp--preset--border-radius--small);
+	grid-row: span 2;
+	overflow: hidden;
 }
 
-.is-style-lovecraft-blocks-post-navigation-link > a[href="#post-navigation-pseudo-link"] {
-	padding-bottom: var( --wp--preset--spacing--50 );
-}
-
-.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__label,
-.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__title {
+.is-style-lovecraft-blocks-image-arrow .post-navigation-link__image > img {
+	aspect-ratio: inherit;
 	display: block;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
 }
 
-.is-style-lovecraft-blocks-post-navigation-link > a:has( .post-navigation-link__title ):is( :hover, :focus-visible ) {
+.is-style-lovecraft-blocks-image-arrow :is(.post-navigation-link__label, a.block-editor-rich-text__editable) {
+	color: var(--wp--preset--color--contrast-3);
+	font-family: var(--wp--preset--font-family--accent);
+	font-size: var(--wp--preset--font-size--heading-6);
+	margin-bottom: .5em;
+}
+
+/* Posts without images. It's inside the link, and shouldn't follow its hover color. */
+.is-style-lovecraft-blocks-image-arrow .post-navigation-link__image:empty {
+	background-color: color-mix(in srgb, var(--wp--preset--color--contrast) 10%, transparent);
+}
+
+.is-style-lovecraft-blocks-image-arrow > a:is(:hover, :focus-visible) {
 	text-decoration: none;
 }
 
-.is-style-lovecraft-blocks-post-navigation-link > a:is( :hover, :focus-visible ) .post-navigation-link__title {
+.is-style-lovecraft-blocks-image-arrow > a:is(:hover, :focus-visible) .post-navigation-link__title {
 	text-decoration: underline;
-	text-decoration-thickness: 1px;
 }
 
-.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__label,
-.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__title,
-.is-style-lovecraft-blocks-post-navigation-link > a.block-editor-rich-text__editable,
-.is-style-lovecraft-blocks-post-navigation-link > a[href="#post-navigation-pseudo-link"] {
-	line-height: 1.2;
+/* The link covers the whole row. */
+.is-style-lovecraft-blocks-image-arrow > a:has(> .post-navigation-link__title)::after {
+	content: "";
+	inset: 0;
+	position: absolute;
 }
 
-/* Weight, letter spacing and case are set in functions.php. */
-.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__label,
-.is-style-lovecraft-blocks-post-navigation-link > a.block-editor-rich-text__editable {
-	color: var( --wp--preset--color--contrast-3 );
-	font-family: var( --wp--preset--font-family--accent );
-	font-size: var( --wp--preset--font-size--heading-6 );
-	margin-bottom: 0.75em;
+@container (min-width: 860px) {
+	.is-style-lovecraft-blocks-image-arrow > a:has(> .post-navigation-link__title)::before {
+		background-color: currentColor;
+		content: "";
+		height: 1em;
+		inset-block-start: calc(50% - .5em);
+		inset-inline-end: var(--wp--preset--spacing--body-margin);
+		mask: url(../../icons/arrow-right.svg) center / contain no-repeat;
+		position: absolute;
+		width: 1em;
+	}
+
+	.post-navigation-link-previous.is-style-lovecraft-blocks-image-arrow > a:has(> .post-navigation-link__title)::before {
+		inset-inline: var(--wp--preset--spacing--body-margin) auto;
+		mask-image: url(../../icons/arrow-left.svg);
+	}
+
+	.is-style-lovecraft-blocks-image-arrow:dir(rtl) > a:has(> .post-navigation-link__title)::before {
+		transform: scaleX(-1);
+	}
 }

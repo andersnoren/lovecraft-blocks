@@ -1,8 +1,8 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
-	"title": "Lovecraft style",
-	"slug": "lovecraft-blocks-post-navigation-link",
+	"title": "Image and arrow",
+	"slug": "lovecraft-blocks-image-arrow",
 	"blockTypes": [
 		"core/post-navigation-link"
 	],

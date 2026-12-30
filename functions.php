@@ -627,7 +627,7 @@ function lovecraft_blocks_heading_font_size_styles() {
 		if ( 6 === $level ) {
 			$label_styles = wp_style_engine_get_styles(
 				array( 'typography' => array_intersect_key( $typography, array_flip( array( 'fontWeight', 'letterSpacing', 'textTransform' ) ) ) ),
-				array( 'selector' => ':root :where(.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__label, .is-style-lovecraft-blocks-post-navigation-link > a.block-editor-rich-text__editable)' )
+				array( 'selector' => ':root :where(.is-style-lovecraft-blocks-image-arrow .post-navigation-link__label, .is-style-lovecraft-blocks-image-arrow > a.block-editor-rich-text__editable)' )
 			);
 
 			if ( ! empty( $label_styles['css'] ) ) {
@@ -879,3 +879,80 @@ function lovecraft_blocks_post_format_featured_image( $block_content, $block, $i
 	return lovecraft_blocks_is_format_in_post_list( $instance ) ? '' : $block_content;
 }
 add_filter( 'render_block_core/post-featured-image', 'lovecraft_blocks_post_format_featured_image', 10, 3 );
+
+
+/**
+ * Get the first image in a post's content, for posts without a featured image. The Featured Image block has the same
+ * option, which the widget patterns use.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param WP_Post $post The post.
+ * @param string  $size The image size, for images from the media library.
+ * @param array   $attr The attributes for images from the media library.
+ * @return string The image element, or an empty string.
+ */
+function lovecraft_blocks_first_content_image( $post, $size, $attr ) {
+
+	$tags = new WP_HTML_Tag_Processor( $post->post_content );
+
+	if ( post_password_required( $post ) || ! $tags->next_tag( 'img' ) ) {
+		return '';
+	}
+
+	// Images from the media library have their ID in a class name, so they can be loaded in the right size.
+	if ( preg_match( '/\bwp-image-(\d+)\b/', (string) $tags->get_attribute( 'class' ), $matches ) ) {
+		$image = wp_get_attachment_image( (int) $matches[1], $size, false, $attr );
+		if ( $image ) {
+			return $image;
+		}
+	}
+
+	$src = $tags->get_attribute( 'src' );
+
+	return is_string( $src ) && '' !== $src ? sprintf( '<img src="%s" alt="" loading="lazy" decoding="async">', esc_url( $src ) ) : '';
+}
+
+
+/**
+ * Add an image to Post Navigation Link blocks with the "Image and arrow" style: the featured image, or the first image
+ * in the content. Posts without images get an empty box, so the links stay aligned.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The parsed block.
+ * @return string The filtered block content.
+ */
+function lovecraft_blocks_post_navigation_image( $block_content, $block ) {
+
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'is-style-lovecraft-blocks-image-arrow' ) || ! str_contains( $block_content, '<a ' ) ) {
+		return $block_content;
+	}
+
+	// The same post as the block links to.
+	$previous = 'previous' === ( $block['attrs']['type'] ?? 'next' );
+	$taxonomy = $block['attrs']['taxonomy'] ?? '';
+	$post     = get_adjacent_post( (bool) $taxonomy, '', $previous, $taxonomy ? $taxonomy : 'category' );
+	$attr     = array(
+		'alt'   => '',
+		'sizes' => '132px',
+	);
+	$image    = $post ? get_the_post_thumbnail( $post, 'medium', $attr ) : '';
+
+	if ( ! $image && $post ) {
+		$image = lovecraft_blocks_first_content_image( $post, 'medium', $attr );
+	}
+
+	$image = '<span class="post-navigation-link__image">' . $image . '</span>';
+
+	return preg_replace_callback(
+		'/<a\b[^>]*>/',
+		function ( $matches ) use ( $image ) {
+			return $matches[0] . $image;
+		},
+		$block_content,
+		1
+	);
+}
+add_filter( 'render_block_core/post-navigation-link', 'lovecraft_blocks_post_navigation_image', 10, 2 );
