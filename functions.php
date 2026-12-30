@@ -48,14 +48,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 	function lovecraft_blocks_block_styles() {
 
 		register_block_style(
-			'core/cover',
-			array(
-				'name'  => 'lovecraft-blocks-cover-parallax',
-				'label' => __( 'Parallax and fade on scroll', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/search',
 			array(
 				'name'  => 'lovecraft-blocks-search-navigation-bar',
@@ -377,7 +369,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 			'core/calendar'             => 'calendar',
 			'core/comments'             => 'comments',
 			'core/comments-pagination'  => 'comments-pagination',
-			'core/cover'                => 'cover',
 			'core/details'              => 'details',
 			'core/file'                 => 'file',
 			'core/latest-comments'      => 'latest-comments',

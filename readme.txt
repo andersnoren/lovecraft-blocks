@@ -25,7 +25,7 @@ Lovecraft Blocks is built with accessibility in mind. This is what the theme doe
 * Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors. Link underlines, form field borders and focus indicators have at least 3:1.
 * Links: Links in text are underlined, so they don’t rely on color alone.
 * Forms: The fields in the comment form have visible labels, and the search fields have labels for screen readers.
-* Motion: The parallax effect in the Header without image pattern and the transitions on links, buttons and form fields are turned off when your device is set to reduce motion.
+* Motion: The transitions on links, buttons and form fields are turned off when your device is set to reduce motion.
 * Icons: The theme’s decorative icons are hidden from screen readers.
 
 If you find an accessibility issue in the theme, please report it in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/

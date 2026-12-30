@@ -89,6 +89,12 @@
 					"letterSpacing": "0"
 				}
 			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--small)",
+					"letterSpacing": "0"
+				}
+			},
 			"core/paragraph": {
 				"typography": {
 					"letterSpacing": "0"

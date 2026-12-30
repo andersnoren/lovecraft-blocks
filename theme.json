@@ -75,7 +75,6 @@
 		"custom": {
 			"typography": {
 				"letter-spacing": {
-					"site-title": "0.125em",
 					"uppercase": "0.075em"
 				}
 			}
@@ -738,6 +737,11 @@
 				},
 				"spacing": {
 					"blockGap": "0"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--heading)",
+					"fontSize": "calc(17rem / 16)",
+					"letterSpacing": "-0.005em"
 				}
 			},
 			"core/paragraph": {
@@ -1090,12 +1094,10 @@
 				}
 			},
 			"core/site-tagline": {
-				"color": {
-					"text": "var(--wp--preset--color--contrast-4)"
-				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--medium)",
+					"fontStyle": "italic",
 					"letterSpacing": "-0.005em",
 					"textAlign": "center"
 				}
@@ -1537,11 +1539,6 @@
 			"area": "uncategorized",
 			"name": "credits",
 			"title": "Credits"
-		},
-		{
-			"area": "uncategorized",
-			"name": "navigation-bar",
-			"title": "Navigation Bar"
 		},
 		{
 			"area": "uncategorized",

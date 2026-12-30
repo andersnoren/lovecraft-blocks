@@ -7,21 +7,22 @@
 /* DESKTOP */
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item {
-	padding: 1.8em 0;
+	padding: 1.15em 0;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
 	background-color: currentColor;
 	content: "";
-	height: 1em;
+	height: .85em;
 	margin: 0 var(--wp--preset--spacing--40);
 	mask: url(../../icons/slash.svg) center / contain no-repeat;
 	opacity: .25;
 	width: .5em;
 }
 
-/* Centered on the cap height, so the arrow lines up in every font. */
+/* A filled triangle in place of the outlined arrow, centered on the cap height so it lines up in every font. */
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
+	color: var(--wp--preset--color--accent-1);
 	font: inherit;
 	height: auto;
 	margin-inline-start: .4em;
@@ -33,6 +34,8 @@
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon svg {
+	background-color: currentColor;
+	clip-path: polygon( 16% 33%, 84% 33%, 50% 67% );
 	display: inline-block;
 	height: .9em;
 	margin-top: 0;
@@ -44,7 +47,12 @@
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
 	border: 1px solid var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
+	font-style: italic;
 	inset-inline-start: var(--wp--preset--spacing--40);
+}
+
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-icon {
+	color: inherit;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
@@ -120,4 +128,13 @@
 
 .is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container > .wp-block-navigation-item {
 	--lovecraft-blocks-menu-parent-indent: var(--lovecraft-blocks-menu-indent);
+}
+
+/* The line and hover colors of the bar don't fit the sub menus and the overlay, which have a background of their own. */
+.is-style-lovecraft-blocks-navigation-slash-separator :is( .wp-block-navigation__submenu-container, .is-menu-open ) {
+	--lovecraft-blocks-line-color: color-mix( in srgb, currentColor 15%, transparent );
+}
+
+.is-style-lovecraft-blocks-navigation-slash-separator :is( .wp-block-navigation__submenu-container, .is-menu-open ) .wp-block-navigation-item__content:hover {
+	color: inherit;
 }
