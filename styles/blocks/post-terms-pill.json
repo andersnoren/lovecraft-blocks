@@ -33,10 +33,10 @@
 				},
 				"spacing": {
 					"padding": {
-						"bottom": "0.125em",
-						"left": "0.875em",
-						"right": "0.875em",
-						"top": "0.125em"
+						"bottom": "0.2em",
+						"left": "1em",
+						"right": "1em",
+						"top": "0.2em"
 					}
 				},
 				"typography": {
