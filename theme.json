@@ -1550,6 +1550,16 @@
 			"name": "single-no-sidebar",
 			"postTypes": ["post"],
 			"title": "Post No Sidebar"
+		},
+		{
+			"name": "page-image-in-content",
+			"postTypes": ["page"],
+			"title": "Page Image in Content"
+		},
+		{
+			"name": "single-image-in-content",
+			"postTypes": ["post"],
+			"title": "Post Image in Content"
 		}
 	]
 }
