@@ -62,26 +62,10 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	margin-block-start: 0;
 }
 
-/* Fills the rounded corners of the header bar until the bar starts to stick: a strip behind its bottom edge that scrolls away with the page. */
-.wp-block-template-part:has(.lovecraft-blocks-header-bar)::after {
-	background-color: var(--wp--preset--color--base);
-	content: "";
-	display: block;
-	height: var(--wp--preset--border-radius--large);
-	margin: calc(-1 * var(--wp--preset--border-radius--large)) var(--wp--preset--spacing--page-frame) 0;
-}
-
-/* The bar has square corners on phones. */
-@media (max-width: 599px) {
-	.wp-block-template-part:has(.lovecraft-blocks-header-bar)::after {
-		content: none;
-	}
-}
-
 /* A shadow that fades in as the page scrolls below the sticky bar. Browsers without scroll-driven animations don't show it. */
 @supports (animation-timeline: scroll()) {
 	@media (min-width: 600px) {
-		.is-position-sticky > .lovecraft-blocks-header-bar {
+		.is-position-sticky.lovecraft-blocks-header-bar {
 			animation: lovecraft-blocks-header-shadow linear both;
 			animation-range: 0 120px;
 			animation-timeline: scroll();

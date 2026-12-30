@@ -166,11 +166,6 @@
 					"name": "Hero Padding",
 					"size": "clamp( 30px, 10vw, 100px )",
 					"slug": "hero-padding"
-				},
-				{
-					"name": "Page Frame",
-					"size": "max(var(--wp--preset--spacing--body-margin), 50% - var(--wp--style--global--wide-size) / 2 - var(--wp--preset--spacing--body-margin))",
-					"slug": "page-frame"
 				}
 			],
 			"units": ["%", "px", "em", "rem", "vh", "vw"]
