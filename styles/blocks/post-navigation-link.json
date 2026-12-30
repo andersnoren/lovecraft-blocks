@@ -1,8 +1,8 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
-	"title": "Hemingway style",
-	"slug": "hemingway-blocks-post-navigation-link",
+	"title": "Lovecraft style",
+	"slug": "lovecraft-blocks-post-navigation-link",
 	"blockTypes": [
 		"core/post-navigation-link"
 	],

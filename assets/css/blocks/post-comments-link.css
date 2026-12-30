@@ -1,11 +1,11 @@
 /* BLOCK STYLE: Icon and Count */
 
-.wp-block-post-comments-link.is-style-hemingway-blocks-comments-link-count {
+.wp-block-post-comments-link.is-style-lovecraft-blocks-comments-link-count {
 	white-space: nowrap;
 }
 
 /* Inside the link, so it follows the link color. Centered on the cap height. */
-.is-style-hemingway-blocks-comments-link-count a::before {
+.is-style-lovecraft-blocks-comments-link-count a::before {
 	background-color: currentColor;
 	content: "";
 	display: inline-block;

@@ -1,13 +1,13 @@
 <?php
 /**
  * Title: Image and text
- * Slug: hemingway-blocks/image-and-text
+ * Slug: lovecraft-blocks/image-and-text
  * Description: An image beside a heading, a short text and a button, in two columns.
- * Categories: hemingway-blocks, text, featured
+ * Categories: lovecraft-blocks, text, featured
  * Keywords: media, image, text, feature, intro, columns
  * Viewport Width: 1200
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>
@@ -20,16 +20,16 @@
 
 <!-- wp:column {"verticalAlignment":"center","style":{"spacing":{"blockGap":"var:preset|spacing|50"}}} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:heading {"fontSize":"heading-3"} -->
-<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'Something Worth Reading', 'Image and text pattern placeholder text', 'hemingway-blocks' ); ?></h2>
+<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'Something Worth Reading', 'Image and text pattern placeholder text', 'lovecraft-blocks' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><?php echo esc_html_x( 'Pair an image with a few sentences to point readers to a series, a project or a post you’re proud of.', 'Image and text pattern placeholder text', 'hemingway-blocks' ); ?></p>
+<p><?php echo esc_html_x( 'Pair an image with a few sentences to point readers to a series, a project or a post you’re proud of.', 'Image and text pattern placeholder text', 'lovecraft-blocks' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Read More', 'Image and text pattern button', 'hemingway-blocks' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#"><?php echo esc_html_x( 'Read More', 'Image and text pattern button', 'lovecraft-blocks' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>

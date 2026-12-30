@@ -1,8 +1,8 @@
 {
 	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
 	"meta": {
-		"title": "Hemingway Blocks",
-		"description": "Hemingway Blocks with demo content, logged in.",
+		"title": "Lovecraft Blocks",
+		"description": "Lovecraft Blocks with demo content, logged in.",
 		"author": "andersnoren"
 	},
 	"landingPage": "/",
@@ -15,19 +15,19 @@
 			"step": "installTheme",
 			"themeData": {
 				"resource": "git:directory",
-				"url": "https://github.com/andersnoren/hemingway-blocks",
+				"url": "https://github.com/andersnoren/lovecraft-blocks",
 				"ref": "main",
 				"refType": "branch"
 			},
 			"options": {
 				"activate": true,
-				"targetFolderName": "hemingway-blocks"
+				"targetFolderName": "lovecraft-blocks"
 			}
 		},
 		{
 			"step": "setSiteOptions",
 			"options": {
-				"blogname": "Hemingway Blocks",
+				"blogname": "Lovecraft Blocks",
 				"blogdescription": "Short sentences. Plain words.",
 				"permalink_structure": "/%year%/%monthnum%/%day%/%postname%/"
 			}

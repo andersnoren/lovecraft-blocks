@@ -1,40 +1,40 @@
 /* Outline buttons fill on hover only where the color pair is known (4.5:1 in every scheme). */
 .wp-block-button.is-style-outline > .wp-block-button__link:not( .has-background ):is( :hover, :focus-visible ) {
-	background-color: var(--hemingway-blocks-button-fill, currentColor);
-	-webkit-text-fill-color: var(--hemingway-blocks-button-pair);
+	background-color: var(--lovecraft-blocks-button-fill, currentColor);
+	-webkit-text-fill-color: var(--lovecraft-blocks-button-pair);
 }
 
 :root {
-	--hemingway-blocks-button-pair: var(--wp--preset--color--base);
+	--lovecraft-blocks-button-pair: var(--wp--preset--color--base);
 }
 
 :is( .has-background, .wp-block-cover ):not( .wp-block-button__link ) {
-	--hemingway-blocks-button-fill: transparent;
-	--hemingway-blocks-button-pair: currentColor;
+	--lovecraft-blocks-button-fill: transparent;
+	--lovecraft-blocks-button-pair: currentColor;
 }
 
-.has-base-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--base); }
-.has-base-2-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--base-2); }
-.has-contrast-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--contrast); }
-.has-contrast-2-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--contrast-2); }
-.has-contrast-3-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--contrast-3); }
-.has-contrast-4-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--contrast-4); }
-.has-contrast-5-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--contrast-5); }
-.has-accent-1-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--accent-1); }
-.has-accent-2-background-color:not( .wp-block-button__link ) { --hemingway-blocks-button-pair: var(--wp--preset--color--accent-2); }
+.has-base-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--base); }
+.has-base-2-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--base-2); }
+.has-contrast-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--contrast); }
+.has-contrast-2-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--contrast-2); }
+.has-contrast-3-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--contrast-3); }
+.has-contrast-4-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--contrast-4); }
+.has-contrast-5-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--contrast-5); }
+.has-accent-1-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--accent-1); }
+.has-accent-2-background-color:not( .wp-block-button__link ) { --lovecraft-blocks-button-pair: var(--wp--preset--color--accent-2); }
 
 :is( .has-base-background-color, .has-base-2-background-color, .has-contrast-background-color, .has-contrast-2-background-color, .has-contrast-3-background-color, .has-contrast-4-background-color, .has-contrast-5-background-color, .has-accent-1-background-color, .has-accent-2-background-color ):not( .wp-block-button__link ) {
-	--hemingway-blocks-button-fill: currentColor;
+	--lovecraft-blocks-button-fill: currentColor;
 }
 
 .wp-block-button__link:is( .has-contrast-color, .has-contrast-2-color, .has-contrast-3-color, .has-accent-1-color ) {
-	--hemingway-blocks-button-fill: currentColor;
-	--hemingway-blocks-button-pair: var(--wp--preset--color--base);
+	--lovecraft-blocks-button-fill: currentColor;
+	--lovecraft-blocks-button-pair: var(--wp--preset--color--base);
 }
 
 .wp-block-button__link:is( .has-base-color, .has-base-2-color, .has-contrast-4-color, .has-contrast-5-color, .has-accent-2-color ) {
-	--hemingway-blocks-button-fill: currentColor;
-	--hemingway-blocks-button-pair: var(--wp--preset--color--contrast);
+	--lovecraft-blocks-button-fill: currentColor;
+	--lovecraft-blocks-button-pair: var(--wp--preset--color--contrast);
 }
 
 /* Solid buttons get a hover color only in pairs that keep 5:1 in every scheme. */

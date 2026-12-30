@@ -1,5 +1,5 @@
 .wp-block-tab-list {
-	border-bottom: 1px solid var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	border-bottom: 1px solid var( --lovecraft-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
 }
 
 .wp-block-tab-list button {

@@ -1,4 +1,4 @@
-=== Hemingway Blocks ===
+=== Lovecraft Blocks ===
 Contributors: Anlino
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=anders%40andersnoren%2ese&lc=US&item_name=Free%20WordPress%20Themes%20from%20Anders%20Noren&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted
 Requires at least: 7.2
@@ -8,15 +8,15 @@ Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Short sentences. Plain words. No clutter. A blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme.
+Short sentences. Plain words. No clutter. A blog theme in the spirit of its namesake, rebuilt from the classic Lovecraft theme as a block theme.
 
 == Description ==
 
-Short sentences. Plain words. No clutter. Hemingway Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Hemingway theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Hemingway’s stories and novels, plus a fifth pairing with the original Hemingway fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind. All that’s left is to write one true sentence. Demo: https://hemingway-blocks.andersnoren.se
+Short sentences. Plain words. No clutter. Lovecraft Blocks is a blog theme in the spirit of its namesake, rebuilt from the classic Lovecraft theme as a block theme. It keeps the look of the original and lets you edit every part of it in the Site Editor. It comes with five color schemes and four font pairings named after Lovecraft’s stories and novels, plus a fifth pairing with the original Lovecraft fonts. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind. All that’s left is to write one true sentence. Demo: https://lovecraft-blocks.andersnoren.se
 
 == Accessibility ==
 
-Hemingway Blocks is built with accessibility in mind. This is what the theme does:
+Lovecraft Blocks is built with accessibility in mind. This is what the theme does:
 
 * Skip link: A “Skip to content” link is the first focusable element on every page, and takes you past the header and the menu to the main content.
 * Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard. Links, buttons and form fields show a visible focus indicator.
@@ -28,7 +28,7 @@ Hemingway Blocks is built with accessibility in mind. This is what the theme doe
 * Motion: The parallax effect on the header image and the transitions on links, buttons and form fields are turned off when your device is set to reduce motion.
 * Icons: The theme’s decorative icons are hidden from screen readers.
 
-If you find an accessibility issue in the theme, please report it in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/hemingway-blocks/
+If you find an accessibility issue in the theme, please report it in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/
 
 == Installation ==
 
@@ -38,13 +38,13 @@ If you find an accessibility issue in the theme, please report it in the theme�
 
 == Frequently Asked Questions ==
 
-= I’m switching from Hemingway. What happens to my widgets? =
-Block themes don’t have widget areas, so your Hemingway widgets won’t show in Hemingway Blocks. They aren’t deleted, though. WordPress keeps them, and they come back if you switch back to Hemingway.
+= I’m switching from Lovecraft. What happens to my widgets? =
+Block themes don’t have widget areas, so your Lovecraft widgets won’t show in Lovecraft Blocks. They aren’t deleted, though. WordPress keeps them, and they come back if you switch back to Lovecraft.
 
-In Hemingway Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category also has more than a dozen ready-made sections for the sidebar and footer, from an About box and recent posts to tags, a featured post and a newsletter signup. The footer has three columns, like Hemingway’s Footer A, B and C.
+In Lovecraft Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category also has more than a dozen ready-made sections for the sidebar and footer, from an About box and recent posts to tags, a featured post and a newsletter signup. The footer has three columns, like Lovecraft’s Footer A, B and C.
 
-= Does Hemingway Blocks support post formats? =
-Yes, the same ones as Hemingway: aside, quote and video. On the blog and archive pages, posts with one of these formats are shown without their featured image and title, like in Hemingway. Asides get a light box and quotes a dark one. You set a post’s format under Format in the post settings in the editor. To list only posts with a certain format, use the format filter of the Query Loop block.
+= Does Lovecraft Blocks support post formats? =
+Yes, the same ones as Lovecraft: aside, quote and video. On the blog and archive pages, posts with one of these formats are shown without their featured image and title, like in Lovecraft. Asides get a light box and quotes a dark one. You set a post’s format under Format in the post settings in the editor. To list only posts with a certain format, use the format filter of the Query Loop block.
 
 = How do I change the header image? =
 Open the Site Editor (Appearance → Editor), select the header image, and replace it from the block toolbar. To change the whole header, select it, choose “Edit original”, and pick one of the four header layouts under Design in the sidebar: with an image, without an image, simple or compact.
@@ -61,15 +61,15 @@ Yes. In the Site Editor, open the Pages or Single Posts template, and pick a lay
 Open the Site Editor and go to Styles. There are five color schemes and five font pairings, and you can combine any of them.
 
 = Where can I get support? =
-Post your question in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/hemingway-blocks/
+Post your question in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/
 
 = Where can I request a feature or report a bug? =
-Open an issue in the Hemingway Blocks GitHub repository: https://github.com/andersnoren/hemingway-blocks
+Open an issue in the Lovecraft Blocks GitHub repository: https://github.com/andersnoren/lovecraft-blocks
 
 == Copyright ==
 
-Hemingway Blocks WordPress Theme, (C) 2026 Anders Norén.
-Hemingway Blocks is distributed under the terms of the GNU GPL.
+Lovecraft Blocks WordPress Theme, (C) 2026 Anders Norén.
+Lovecraft Blocks is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -83,11 +83,11 @@ GNU General Public License for more details.
 
 == Licenses ==
 
-Hemingway Blocks is derived from the Twenty Twenty-Four WordPress Theme, (C) 2023 WordPress.org.
+Lovecraft Blocks is derived from the Twenty Twenty-Four WordPress Theme, (C) 2023 WordPress.org.
 License: GPLv2 or later, https://www.gnu.org/licenses/gpl-2.0.html
 Source: https://wordpress.org/themes/twentytwentyfour/
 
-Hemingway Blocks bundles the following third-party resources:
+Lovecraft Blocks bundles the following third-party resources:
 
 Newsreader font (instanced at the 18pt optical size)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
@@ -135,7 +135,7 @@ Source: Unsplash, photo ID qPJ6eRAMmCM
 License: CC0 Public Domain (published on Unsplash in December 2013, before the 2017 change to the Unsplash license, when its photos were released under CC0)
 
 Icons (assets/icons/)
-Slash, arrow, folder, comment and quotation mark icons, made for Hemingway Blocks by Anders Norén.
+Slash, arrow, folder, comment and quotation mark icons, made for Lovecraft Blocks by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Placeholder images (assets/images/placeholders/)
@@ -143,7 +143,7 @@ Black placeholder images with an image icon, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Avatar placeholder image (assets/images/placeholders/avatar.png)
-A gray placeholder with a head and shoulders figure, made for Hemingway Blocks by Anders Norén.
+A gray placeholder with a head and shoulders figure, made for Lovecraft Blocks by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 === Images in screenshot.jpg ===

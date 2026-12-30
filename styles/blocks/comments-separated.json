@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
 	"title": "Separate each comment with a border",
-	"slug": "hemingway-blocks-comments-separated",
+	"slug": "lovecraft-blocks-comments-separated",
 	"blockTypes": [
 		"core/comment-template"
 	],

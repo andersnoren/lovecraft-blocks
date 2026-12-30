@@ -1,17 +1,17 @@
 <?php
 /**
  * Title: Offset gallery
- * Slug: hemingway-blocks/gallery-offset
+ * Slug: lovecraft-blocks/gallery-offset
  * Description: Three columns of images in mixed portrait and landscape ratios, with the middle column offset from the outer ones.
- * Categories: hemingway-blocks, gallery, featured
+ * Categories: lovecraft-blocks, gallery, featured
  * Keywords: gallery, images, photos, photographs, portfolio, grid, offset
  * Viewport Width: 1200
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>
-<!-- wp:columns {"verticalAlignment":"center","metadata":{"name":"<?php echo esc_attr_x( 'Offset gallery', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|40"}}}} -->
+<!-- wp:columns {"verticalAlignment":"center","metadata":{"name":"<?php echo esc_attr_x( 'Offset gallery', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|40"}}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center">
 	<!-- wp:column {"verticalAlignment":"center","style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
 	<div class="wp-block-column is-vertically-aligned-center">

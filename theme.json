@@ -334,7 +334,7 @@
 			"core/accordion": {
 				"border": {
 					"bottom": {
-						"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+						"color": "var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-5))",
 						"style": "solid",
 						"width": "1px"
 					}
@@ -357,7 +357,7 @@
 			"core/accordion-item": {
 				"border": {
 					"top": {
-						"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+						"color": "var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-5))",
 						"style": "solid",
 						"width": "1px"
 					}
@@ -626,7 +626,7 @@
 			},
 			"core/file": {
 				"border": {
-					"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+					"color": "var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-5))",
 					"radius": "var(--wp--preset--border-radius--small)",
 					"style": "solid",
 					"width": "1px"
@@ -1163,7 +1163,7 @@
 									}
 								},
 								"border": {
-									"color": "var(--hemingway-blocks-line-color, var(--wp--preset--color--contrast-5))",
+									"color": "var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-5))",
 									"radius": "var(--wp--preset--border-radius--small)"
 								},
 								"spacing": {

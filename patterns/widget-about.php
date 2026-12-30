@@ -1,19 +1,19 @@
 <?php
 /**
  * Title: About
- * Slug: hemingway-blocks/widget-about
+ * Slug: lovecraft-blocks/widget-about
  * Description: A short introduction with a round image, a few lines about you and social links. Takes its colors from where it's placed.
- * Categories: hemingway-blocks, hemingway-blocks-widgets
+ * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: about, bio, author, introduction, text, widget, sidebar
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'About', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'About', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
 	<!-- wp:heading {"fontSize":"heading-6","fontFamily":"accent"} -->
-	<h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'About', 'Widget heading', 'hemingway-blocks' ); ?></h2>
+	<h2 class="wp-block-heading has-accent-font-family has-heading-6-font-size"><?php echo esc_html_x( 'About', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:group {"style":{"spacing":{"blockGap":"1.25rem"}},"layout":{"type":"default"}} -->
@@ -23,7 +23,7 @@
 		<!-- /wp:image -->
 
 		<!-- wp:paragraph -->
-		<p><?php echo esc_html_x( 'I’m a writer living in a small town by the sea. This is where I write about books, travel and the craft of writing.', 'About widget text', 'hemingway-blocks' ); ?></p>
+		<p><?php echo esc_html_x( 'I’m a writer living in a small town by the sea. This is where I write about books, travel and the craft of writing.', 'About widget text', 'lovecraft-blocks' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:social-links {"customIconColor":"currentColor","iconColorValue":"currentColor","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"0.75em"}}}} -->

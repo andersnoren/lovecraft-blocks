@@ -1,6 +1,6 @@
 /* Set on each part: in Firefox, cells inherited the row's missing border color. */
 .wp-block-table table:not( .has-border-color ) :is( thead, tbody, tfoot, tr, td, th ) {
-	border-color: var( --hemingway-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	border-color: var( --lovecraft-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
 }
 
 .wp-block-table table:not( .has-border-color ) thead {

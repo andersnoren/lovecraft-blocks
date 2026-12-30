@@ -1,10 +1,10 @@
 /*
  * POST FORMATS
  *
- * Aside, quote and video posts in post lists, like in Hemingway. Loaded by functions.php only when the page lists one.
+ * Aside, quote and video posts in post lists, like in Lovecraft. Loaded by functions.php only when the page lists one.
  */
 
-.wp-block-post:is(.format-aside, .format-quote, .format-video) .hemingway-blocks-post-meta {
+.wp-block-post:is(.format-aside, .format-quote, .format-video) .lovecraft-blocks-post-meta {
 	justify-content: center;
 }
 
@@ -15,7 +15,7 @@
 }
 
 .wp-block-post.format-quote .wp-block-post-content {
-	--hemingway-blocks-focus-color: var(--wp--preset--color--accent-2);
+	--lovecraft-blocks-focus-color: var(--wp--preset--color--accent-2);
 	background-color: var(--wp--preset--color--contrast);
 	border-radius: var(--wp--preset--border-radius--small);
 	color: var(--wp--preset--color--base);

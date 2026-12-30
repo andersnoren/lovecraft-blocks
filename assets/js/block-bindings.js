@@ -7,11 +7,11 @@
 	}
 
 	wp.blocks.registerBlockBindingsSource( {
-		name: 'hemingway-blocks/copyright',
+		name: 'lovecraft-blocks/copyright',
 		getValues: function ( args ) {
 			var values = {};
 			Object.keys( args.bindings ).forEach( function ( attribute ) {
-				values[ attribute ] = window.hemingwayBlocksBindings ? window.hemingwayBlocksBindings.copyright : '';
+				values[ attribute ] = window.lovecraftBlocksBindings ? window.lovecraftBlocksBindings.copyright : '';
 			} );
 			return values;
 		},

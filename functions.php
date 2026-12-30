@@ -1,178 +1,178 @@
 <?php
 /**
- * Hemingway Blocks functions and definitions
+ * Lovecraft Blocks functions and definitions
  *
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  *
- * @package Hemingway_Blocks
- * @since Hemingway Blocks 1.0
+ * @package Lovecraft_Blocks
+ * @since Lovecraft Blocks 1.0
  */
 
 /**
  * Declare theme supports.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  * @return void
  */
-function hemingway_blocks_setup() {
+function lovecraft_blocks_setup() {
 	add_editor_style( array( 'style.css' ) );
 
-	// The formats from Hemingway, so posts that use them keep their format.
+	// The formats from Lovecraft, so posts that use them keep their format.
 	add_theme_support( 'post-formats', array( 'aside', 'quote', 'video' ) );
 }
-add_action( 'after_setup_theme', 'hemingway_blocks_setup' );
+add_action( 'after_setup_theme', 'lovecraft_blocks_setup' );
 
 
 /**
  * Enqueue stylesheets.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  * @return void
  */
-function hemingway_blocks_styles() {
-	wp_enqueue_style( 'hemingway-blocks-styles', get_template_directory_uri() . '/style.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
+function lovecraft_blocks_styles() {
+	wp_enqueue_style( 'lovecraft-blocks-styles', get_template_directory_uri() . '/style.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
 }
-add_action( 'wp_enqueue_scripts', 'hemingway_blocks_styles' );
+add_action( 'wp_enqueue_scripts', 'lovecraft_blocks_styles' );
 
 
 /**
  * Register block styles.
  */
-if ( ! function_exists( 'hemingway_blocks_block_styles' ) ) :
+if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 	/**
 	 * Register custom block styles
 	 *
-	 * @since Hemingway Blocks 1.0
+	 * @since Lovecraft Blocks 1.0
 	 * @return void
 	 */
-	function hemingway_blocks_block_styles() {
+	function lovecraft_blocks_block_styles() {
 
 		register_block_style(
 			'core/cover',
 			array(
-				'name'  => 'hemingway-blocks-cover-parallax',
-				'label' => __( 'Parallax and fade on scroll', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-cover-parallax',
+				'label' => __( 'Parallax and fade on scroll', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/search',
 			array(
-				'name'  => 'hemingway-blocks-search-navigation-bar',
-				'label' => __( 'Navigation bar', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-search-navigation-bar',
+				'label' => __( 'Navigation bar', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/query-title',
 			array(
-				'name'  => 'hemingway-blocks-line-below',
-				'label' => __( 'Line below', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-line-below',
+				'label' => __( 'Line below', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/term-template',
 			array(
-				'name'  => 'hemingway-blocks-terms-separated-clickable',
-				'label' => __( 'Separated, clickable items', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-terms-separated-clickable',
+				'label' => __( 'Separated, clickable items', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/navigation',
 			array(
-				'name'  => 'hemingway-blocks-navigation-slash-separator',
-				'label' => __( 'Separate desktop menu items with slash', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-navigation-slash-separator',
+				'label' => __( 'Separate desktop menu items with slash', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-comments-link',
 			array(
-				'name'  => 'hemingway-blocks-comments-link-count',
-				'label' => __( 'Icon and count', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-comments-link-count',
+				'label' => __( 'Icon and count', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-excerpt',
 			array(
-				'name'  => 'hemingway-blocks-clamp-lines-2',
-				'label' => __( 'Clamp: 2 lines', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-clamp-lines-2',
+				'label' => __( 'Clamp: 2 lines', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-excerpt',
 			array(
-				'name'  => 'hemingway-blocks-clamp-lines-3',
-				'label' => __( 'Clamp: 3 lines', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-clamp-lines-3',
+				'label' => __( 'Clamp: 3 lines', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-featured-image',
 			array(
-				'name'  => 'hemingway-blocks-featured-image-placeholder',
-				'label' => __( 'Placeholder', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-featured-image-placeholder',
+				'label' => __( 'Placeholder', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-template',
 			array(
-				'name'  => 'hemingway-blocks-posts-separated',
-				'label' => __( 'Separate each item with a bar', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-posts-separated',
+				'label' => __( 'Separate each item with a bar', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-template',
 			array(
-				'name'  => 'hemingway-blocks-posts-lined',
-				'label' => __( 'Separate each item with a line', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-posts-lined',
+				'label' => __( 'Separate each item with a line', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			'core/post-template',
 			array(
-				'name'  => 'hemingway-blocks-clickable-posts',
-				'label' => __( 'Make each post clickable', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-clickable-posts',
+				'label' => __( 'Make each post clickable', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_style(
 			array( 'core/archives', 'core/categories', 'core/page-list' ),
 			array(
-				'name'  => 'hemingway-blocks-list-separated',
-				'label' => __( 'Separated items', 'hemingway-blocks' ),
+				'name'  => 'lovecraft-blocks-list-separated',
+				'label' => __( 'Separated items', 'lovecraft-blocks' ),
 			)
 		);
 	}
 endif;
 
-add_action( 'init', 'hemingway_blocks_block_styles' );
+add_action( 'init', 'lovecraft_blocks_block_styles' );
 
 
 /**
  * Output a placeholder for featured images without an image.
  */
-if ( ! function_exists( 'hemingway_blocks_featured_image_placeholder' ) ) :
+if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 	/**
 	 * Wrap the render callback of the Post Featured Image block, so a block with the Placeholder block style outputs an
 	 * empty figure when the post has no featured image, instead of nothing. The figure keeps the block's aspect ratio,
 	 * width, height, border and link, and the block style's stylesheet gives it a background, so lists of posts stay
 	 * aligned.
 	 *
-	 * @since Hemingway Blocks 1.0
+	 * @since Lovecraft Blocks 1.0
 	 *
 	 * @param array  $args       The block type arguments.
 	 * @param string $block_type The block type name, including namespace.
 	 * @return array The filtered block type arguments.
 	 */
-	function hemingway_blocks_featured_image_placeholder( $args, $block_type ) {
+	function lovecraft_blocks_featured_image_placeholder( $args, $block_type ) {
 
 		if ( 'core/post-featured-image' !== $block_type || empty( $args['render_callback'] ) ) {
 			return $args;
@@ -184,7 +184,7 @@ if ( ! function_exists( 'hemingway_blocks_featured_image_placeholder' ) ) :
 
 			$output = call_user_func( $render_callback, $attributes, $content, $block );
 
-			if ( $output || ! isset( $block->context['postId'] ) || ! str_contains( $attributes['className'] ?? '', 'is-style-hemingway-blocks-featured-image-placeholder' ) ) {
+			if ( $output || ! isset( $block->context['postId'] ) || ! str_contains( $attributes['className'] ?? '', 'is-style-lovecraft-blocks-featured-image-placeholder' ) ) {
 				return $output;
 			}
 
@@ -229,41 +229,41 @@ if ( ! function_exists( 'hemingway_blocks_featured_image_placeholder' ) ) :
 	}
 endif;
 
-add_filter( 'register_block_type_args', 'hemingway_blocks_featured_image_placeholder', 10, 2 );
+add_filter( 'register_block_type_args', 'lovecraft_blocks_featured_image_placeholder', 10, 2 );
 
 
 /**
  * Register icons.
  */
-if ( ! function_exists( 'hemingway_blocks_icons' ) ) :
+if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 	/**
 	 * Register the theme's icons in their own collection, for the Icon block. The stylesheets use the same files as masks.
 	 *
-	 * @since Hemingway Blocks 1.0
+	 * @since Lovecraft Blocks 1.0
 	 * @return void
 	 */
-	function hemingway_blocks_icons() {
+	function lovecraft_blocks_icons() {
 
 		wp_register_icon_collection(
-			'hemingway-blocks',
+			'lovecraft-blocks',
 			array(
-				'label' => __( 'Hemingway Blocks', 'hemingway-blocks' ),
+				'label' => __( 'Lovecraft Blocks', 'lovecraft-blocks' ),
 			)
 		);
 
-		$hemingway_blocks_icons = array(
-			'arrow-left'  => __( 'Arrow left', 'hemingway-blocks' ),
-			'arrow-right' => __( 'Arrow right', 'hemingway-blocks' ),
-			'arrow-up'    => __( 'Arrow up', 'hemingway-blocks' ),
-			'comment'     => __( 'Comment', 'hemingway-blocks' ),
-			'folder'      => __( 'Folder', 'hemingway-blocks' ),
-			'quote'       => __( 'Quotation mark', 'hemingway-blocks' ),
-			'slash'       => __( 'Slash', 'hemingway-blocks' ),
+		$lovecraft_blocks_icons = array(
+			'arrow-left'  => __( 'Arrow left', 'lovecraft-blocks' ),
+			'arrow-right' => __( 'Arrow right', 'lovecraft-blocks' ),
+			'arrow-up'    => __( 'Arrow up', 'lovecraft-blocks' ),
+			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
+			'folder'      => __( 'Folder', 'lovecraft-blocks' ),
+			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
+			'slash'       => __( 'Slash', 'lovecraft-blocks' ),
 		);
 
-		foreach ( $hemingway_blocks_icons as $icon_name => $label ) {
+		foreach ( $lovecraft_blocks_icons as $icon_name => $label ) {
 			wp_register_icon(
-				'hemingway-blocks/' . $icon_name,
+				'lovecraft-blocks/' . $icon_name,
 				array(
 					'label'     => $label,
 					'file_path' => get_template_directory() . '/assets/icons/' . $icon_name . '.svg',
@@ -273,60 +273,60 @@ if ( ! function_exists( 'hemingway_blocks_icons' ) ) :
 	}
 endif;
 
-add_action( 'init', 'hemingway_blocks_icons' );
+add_action( 'init', 'lovecraft_blocks_icons' );
 
 
 /**
  * Register pattern categories.
  */
-if ( ! function_exists( 'hemingway_blocks_pattern_categories' ) ) :
+if ( ! function_exists( 'lovecraft_blocks_pattern_categories' ) ) :
 	/**
 	 * Register the pattern categories: one with all of the theme's patterns, and one for the widget patterns (the sidebar
 	 * and footer sections, which users can insert anywhere).
 	 *
-	 * @since Hemingway Blocks 1.0
+	 * @since Lovecraft Blocks 1.0
 	 * @return void
 	 */
-	function hemingway_blocks_pattern_categories() {
+	function lovecraft_blocks_pattern_categories() {
 
 		register_block_pattern_category(
-			'hemingway-blocks',
+			'lovecraft-blocks',
 			array(
-				'label'       => _x( 'Hemingway Blocks', 'Block pattern category', 'hemingway-blocks' ),
-				'description' => __( 'All the patterns that come with the Hemingway Blocks theme.', 'hemingway-blocks' ),
+				'label'       => _x( 'Lovecraft Blocks', 'Block pattern category', 'lovecraft-blocks' ),
+				'description' => __( 'All the patterns that come with the Lovecraft Blocks theme.', 'lovecraft-blocks' ),
 			)
 		);
 
 		register_block_pattern_category(
-			'hemingway-blocks-widgets',
+			'lovecraft-blocks-widgets',
 			array(
-				'label'       => _x( 'Widgets', 'Block pattern category', 'hemingway-blocks' ),
-				'description' => __( 'Small sections for the sidebar and footer, like an introduction, recent posts, tags and a newsletter signup.', 'hemingway-blocks' ),
+				'label'       => _x( 'Widgets', 'Block pattern category', 'lovecraft-blocks' ),
+				'description' => __( 'Small sections for the sidebar and footer, like an introduction, recent posts, tags and a newsletter signup.', 'lovecraft-blocks' ),
 			)
 		);
 	}
 endif;
 
-add_action( 'init', 'hemingway_blocks_pattern_categories' );
+add_action( 'init', 'lovecraft_blocks_pattern_categories' );
 
 
 /**
  * Enqueue block stylesheets.
  */
-if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
+if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 	/**
 	 * Enqueue custom block stylesheets
 	 *
-	 * @since Hemingway 1.0
+	 * @since Lovecraft 1.0
 	 * @return void
 	 */
-	function hemingway_blocks_block_stylesheets() {
+	function lovecraft_blocks_block_stylesheets() {
 
 		$theme_version = wp_get_theme( get_template() )->get( 'Version' );
 
 		/* BLOCKS */
 
-		$hemingway_blocks_styled_blocks = array(
+		$lovecraft_blocks_styled_blocks = array(
 			'core/accordion-heading'    => 'accordion-heading',
 			'core/breadcrumbs'          => 'breadcrumbs',
 			'core/button'               => 'button',
@@ -359,11 +359,11 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			'core/term-template'        => 'term-template',
 		);
 
-		foreach ( $hemingway_blocks_styled_blocks as $block_name_with_namespace => $block_name ) {
+		foreach ( $lovecraft_blocks_styled_blocks as $block_name_with_namespace => $block_name ) {
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
 				array(
-					'handle' => 'hemingway-blocks-' . $block_name,
+					'handle' => 'lovecraft-blocks-' . $block_name,
 					'src'    => get_template_directory_uri() . '/assets/css/blocks/' . $block_name . '.css',
 					'path'   => get_template_directory() . '/assets/css/blocks/' . $block_name . '.css',
 					'ver'    => $theme_version,
@@ -377,7 +377,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
 				array(
-					'handle' => 'hemingway-blocks-dropdown',
+					'handle' => 'lovecraft-blocks-dropdown',
 					'src'    => get_template_directory_uri() . '/assets/css/dropdown.css',
 					'path'   => get_template_directory() . '/assets/css/dropdown.css',
 					'ver'    => $theme_version,
@@ -391,7 +391,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
 				array(
-					'handle' => 'hemingway-blocks-list-separated',
+					'handle' => 'lovecraft-blocks-list-separated',
 					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
 					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
 					'ver'    => $theme_version,
@@ -403,7 +403,7 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 			wp_enqueue_block_style(
 				$block_name_with_namespace,
 				array(
-					'handle' => 'hemingway-blocks-lines',
+					'handle' => 'lovecraft-blocks-lines',
 					'src'    => get_template_directory_uri() . '/assets/css/block-styles/lines.css',
 					'path'   => get_template_directory() . '/assets/css/block-styles/lines.css',
 					'ver'    => $theme_version,
@@ -413,50 +413,50 @@ if ( ! function_exists( 'hemingway_blocks_block_stylesheets' ) ) :
 	}
 endif;
 
-add_action( 'init', 'hemingway_blocks_block_stylesheets' );
+add_action( 'init', 'lovecraft_blocks_block_stylesheets' );
 
 
 /**
  * Get the copyright text for the footer, with the current year.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  * @return string
  */
-function hemingway_blocks_get_copyright() {
+function lovecraft_blocks_get_copyright() {
 	/* translators: %s: Current year. */
-	return sprintf( _x( '© %s', 'Copyright notice in the footer', 'hemingway-blocks' ), wp_date( 'Y' ) );
+	return sprintf( _x( '© %s', 'Copyright notice in the footer', 'lovecraft-blocks' ), wp_date( 'Y' ) );
 }
 
 
 /**
  * Register a block bindings source for the copyright text, so the year in the footer stays current after the footer is edited.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  * @return void
  */
-function hemingway_blocks_register_block_bindings() {
+function lovecraft_blocks_register_block_bindings() {
 	register_block_bindings_source(
-		'hemingway-blocks/copyright',
+		'lovecraft-blocks/copyright',
 		array(
-			'label'              => __( 'Copyright', 'hemingway-blocks' ),
-			'get_value_callback' => 'hemingway_blocks_get_copyright',
+			'label'              => __( 'Copyright', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_copyright',
 		)
 	);
 }
-add_action( 'init', 'hemingway_blocks_register_block_bindings' );
+add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
 
 
 /**
  * Enqueue the script that shows the theme's block bindings values in the editor.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  * @return void
  */
-function hemingway_blocks_enqueue_block_bindings_script() {
-	wp_enqueue_script( 'hemingway-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( get_template() )->get( 'Version' ), true );
-	wp_add_inline_script( 'hemingway-blocks-block-bindings', 'window.hemingwayBlocksBindings = ' . wp_json_encode( array( 'copyright' => hemingway_blocks_get_copyright() ) ) . ';', 'before' );
+function lovecraft_blocks_enqueue_block_bindings_script() {
+	wp_enqueue_script( 'lovecraft-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks' ), wp_get_theme( get_template() )->get( 'Version' ), true );
+	wp_add_inline_script( 'lovecraft-blocks-block-bindings', 'window.lovecraftBlocksBindings = ' . wp_json_encode( array( 'copyright' => lovecraft_blocks_get_copyright() ) ) . ';', 'before' );
 }
-add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindings_script' );
+add_action( 'enqueue_block_editor_assets', 'lovecraft_blocks_enqueue_block_bindings_script' );
 
 
 /**
@@ -468,10 +468,10 @@ add_action( 'enqueue_block_editor_assets', 'hemingway_blocks_enqueue_block_bindi
  * the calendar caption get it except the font size. The styles are generated, so they stay in sync when the heading
  * styles change.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  * @return void
  */
-function hemingway_blocks_heading_font_size_styles() {
+function lovecraft_blocks_heading_font_size_styles() {
 
 	$css = '';
 
@@ -527,7 +527,7 @@ function hemingway_blocks_heading_font_size_styles() {
 		if ( 6 === $level ) {
 			$label_styles = wp_style_engine_get_styles(
 				array( 'typography' => array_intersect_key( $typography, array_flip( array( 'fontWeight', 'letterSpacing', 'textTransform' ) ) ) ),
-				array( 'selector' => ':root :where(.is-style-hemingway-blocks-post-navigation-link .post-navigation-link__label, .is-style-hemingway-blocks-post-navigation-link > a.block-editor-rich-text__editable)' )
+				array( 'selector' => ':root :where(.is-style-lovecraft-blocks-post-navigation-link .post-navigation-link__label, .is-style-lovecraft-blocks-post-navigation-link > a.block-editor-rich-text__editable)' )
 			);
 
 			if ( ! empty( $label_styles['css'] ) ) {
@@ -540,11 +540,11 @@ function hemingway_blocks_heading_font_size_styles() {
 		return;
 	}
 
-	wp_register_style( 'hemingway-blocks-heading-font-sizes', false, array(), wp_get_theme( get_template() )->get( 'Version' ) );
-	wp_add_inline_style( 'hemingway-blocks-heading-font-sizes', $css );
-	wp_enqueue_style( 'hemingway-blocks-heading-font-sizes' );
+	wp_register_style( 'lovecraft-blocks-heading-font-sizes', false, array(), wp_get_theme( get_template() )->get( 'Version' ) );
+	wp_add_inline_style( 'lovecraft-blocks-heading-font-sizes', $css );
+	wp_enqueue_style( 'lovecraft-blocks-heading-font-sizes' );
 }
-add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' );
+add_action( 'enqueue_block_assets', 'lovecraft_blocks_heading_font_size_styles' );
 
 
 /**
@@ -553,13 +553,13 @@ add_action( 'enqueue_block_assets', 'hemingway_blocks_heading_font_size_styles' 
  * On other pages, the page has its own main heading, like the post title or the archive title. Only applies when the
  * Site Title block uses its default heading level (H1), so a level chosen in the editor is respected.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string $block_content The block content.
  * @param array  $block         The full block, including name and attributes.
  * @return string The filtered block content.
  */
-function hemingway_blocks_site_title_tag( $block_content, $block ) {
+function lovecraft_blocks_site_title_tag( $block_content, $block ) {
 
 	if ( is_front_page() || is_home() ) {
 		return $block_content;
@@ -571,7 +571,7 @@ function hemingway_blocks_site_title_tag( $block_content, $block ) {
 
 	return preg_replace( array( '/^(\s*)<h1\b/', '/<\/h1>(\s*)$/' ), array( '$1<p', '</p>$1' ), $block_content );
 }
-add_filter( 'render_block_core/site-title', 'hemingway_blocks_site_title_tag', 10, 2 );
+add_filter( 'render_block_core/site-title', 'lovecraft_blocks_site_title_tag', 10, 2 );
 
 
 /**
@@ -580,17 +580,17 @@ add_filter( 'render_block_core/site-title', 'hemingway_blocks_site_title_tag', 1
  * WordPress renders it as an H3, which skips a level on posts without an H2 in the content and no comments yet. As an
  * H2, it sits at the same level as the comments title above it, and it keeps the size of the comments title.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param array $defaults The default comment form arguments.
  * @return array The filtered comment form arguments.
  */
-function hemingway_blocks_comment_form_title( $defaults ) {
+function lovecraft_blocks_comment_form_title( $defaults ) {
 	$defaults['title_reply_before'] = '<h2 id="reply-title" class="comment-reply-title has-heading-3-font-size">';
 	$defaults['title_reply_after']  = '</h2>';
 	return $defaults;
 }
-add_filter( 'comment_form_defaults', 'hemingway_blocks_comment_form_title' );
+add_filter( 'comment_form_defaults', 'lovecraft_blocks_comment_form_title' );
 
 
 /**
@@ -599,16 +599,16 @@ add_filter( 'comment_form_defaults', 'hemingway_blocks_comment_form_title' );
  * The block's own text, like "2 comments on Post title", moves into screen reader text, so screen readers still hear
  * the full link text. The icon is drawn by the block style's stylesheet.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string   $block_content The block content.
  * @param array    $block         The full block, including name and attributes.
  * @param WP_Block $instance      The block instance.
  * @return string The filtered block content.
  */
-function hemingway_blocks_comments_link_count( $block_content, $block, $instance ) {
+function lovecraft_blocks_comments_link_count( $block_content, $block, $instance ) {
 
-	if ( '' === $block_content || empty( $block['attrs']['className'] ) || ! str_contains( $block['attrs']['className'], 'is-style-hemingway-blocks-comments-link-count' ) ) {
+	if ( '' === $block_content || empty( $block['attrs']['className'] ) || ! str_contains( $block['attrs']['className'], 'is-style-lovecraft-blocks-comments-link-count' ) ) {
 		return $block_content;
 	}
 
@@ -627,7 +627,7 @@ function hemingway_blocks_comments_link_count( $block_content, $block, $instance
 		1
 	);
 }
-add_filter( 'render_block_core/post-comments-link', 'hemingway_blocks_comments_link_count', 10, 3 );
+add_filter( 'render_block_core/post-comments-link', 'lovecraft_blocks_comments_link_count', 10, 3 );
 
 
 /**
@@ -638,37 +638,37 @@ add_filter( 'render_block_core/post-comments-link', 'hemingway_blocks_comments_l
  * kept. WordPress wraps only its default "(more…)" text in a span with an aria-label ("Continue reading [title]"), so
  * that span is how the default text is recognized, in any language. The aria-label stays.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string $more_link      The "more" link markup.
  * @param string $more_link_text The text of the link.
  * @return string The filtered "more" link markup.
  */
-function hemingway_blocks_more_link( $more_link, $more_link_text ) {
+function lovecraft_blocks_more_link( $more_link, $more_link_text ) {
 
 	$more_link = str_replace( 'class="more-link"', 'class="more-link wp-element-button"', $more_link );
 
 	if ( str_contains( $more_link_text, '<span aria-label=' ) ) {
-		$more_link = preg_replace( '#(<span aria-label="[^"]*">).*?(</span>)#s', '${1}' . esc_html__( 'Continue reading', 'hemingway-blocks' ) . '${2}', $more_link, 1 );
+		$more_link = preg_replace( '#(<span aria-label="[^"]*">).*?(</span>)#s', '${1}' . esc_html__( 'Continue reading', 'lovecraft-blocks' ) . '${2}', $more_link, 1 );
 	}
 
 	return $more_link;
 }
-add_filter( 'the_content_more_link', 'hemingway_blocks_more_link', 10, 2 );
+add_filter( 'the_content_more_link', 'lovecraft_blocks_more_link', 10, 2 );
 
 
 /**
  * Keep track of whether blocks are rendered inside the Post List Item template part.
  *
- * The part holds each post on the blog, archives and search results. Like in Hemingway, posts with the aside, quote
+ * The part holds each post on the blog, archives and search results. Like in Lovecraft, posts with the aside, quote
  * and video formats show their content there without a featured image or a visible title.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param int $change 1 when the part starts rendering, -1 when it's done, 0 to read the depth.
  * @return int How many Post List Item parts are being rendered.
  */
-function hemingway_blocks_post_list_item_depth( $change = 0 ) {
+function lovecraft_blocks_post_list_item_depth( $change = 0 ) {
 	static $depth = 0;
 
 	$depth = max( 0, $depth + $change );
@@ -678,48 +678,48 @@ function hemingway_blocks_post_list_item_depth( $change = 0 ) {
 /**
  * Note when the Post List Item template part starts rendering.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string|null $pre_render   The pre-rendered content, or null.
  * @param array       $parsed_block The block being rendered.
  * @return string|null The unchanged pre-rendered content.
  */
-function hemingway_blocks_post_list_item_start( $pre_render, $parsed_block ) {
+function lovecraft_blocks_post_list_item_start( $pre_render, $parsed_block ) {
 	if ( 'core/template-part' === $parsed_block['blockName'] && isset( $parsed_block['attrs']['slug'] ) && 'post-list-item' === $parsed_block['attrs']['slug'] ) {
-		hemingway_blocks_post_list_item_depth( 1 );
+		lovecraft_blocks_post_list_item_depth( 1 );
 	}
 	return $pre_render;
 }
-add_filter( 'pre_render_block', 'hemingway_blocks_post_list_item_start', 10, 2 );
+add_filter( 'pre_render_block', 'lovecraft_blocks_post_list_item_start', 10, 2 );
 
 /**
  * Note when the Post List Item template part is done rendering.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string $block_content The block content.
  * @param array  $block         The full block, including name and attributes.
  * @return string The unchanged block content.
  */
-function hemingway_blocks_post_list_item_end( $block_content, $block ) {
+function lovecraft_blocks_post_list_item_end( $block_content, $block ) {
 	if ( isset( $block['attrs']['slug'] ) && 'post-list-item' === $block['attrs']['slug'] ) {
-		hemingway_blocks_post_list_item_depth( -1 );
+		lovecraft_blocks_post_list_item_depth( -1 );
 	}
 	return $block_content;
 }
-add_filter( 'render_block_core/template-part', 'hemingway_blocks_post_list_item_end', 10, 2 );
+add_filter( 'render_block_core/template-part', 'lovecraft_blocks_post_list_item_end', 10, 2 );
 
 /**
  * Whether a post in a Post List Item part has one of the formats that are shown without a title and image. If so,
  * the stylesheet for these formats is loaded too.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param WP_Block $instance The block instance.
  * @return bool True for aside, quote and video posts inside the part.
  */
-function hemingway_blocks_is_format_in_post_list( $instance ) {
-	if ( ! hemingway_blocks_post_list_item_depth() || empty( $instance->context['postId'] ) ) {
+function lovecraft_blocks_is_format_in_post_list( $instance ) {
+	if ( ! lovecraft_blocks_post_list_item_depth() || empty( $instance->context['postId'] ) ) {
 		return false;
 	}
 	if ( ! in_array( get_post_format( $instance->context['postId'] ), array( 'aside', 'quote', 'video' ), true ) ) {
@@ -727,7 +727,7 @@ function hemingway_blocks_is_format_in_post_list( $instance ) {
 	}
 
 	// Block templates render before wp_head, so the stylesheet still loads in the head.
-	wp_enqueue_style( 'hemingway-blocks-post-formats', get_template_directory_uri() . '/assets/css/post-formats.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
+	wp_enqueue_style( 'lovecraft-blocks-post-formats', get_template_directory_uri() . '/assets/css/post-formats.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
 
 	return true;
 }
@@ -737,15 +737,15 @@ function hemingway_blocks_is_format_in_post_list( $instance ) {
  *
  * The title keeps its heading level, without the link, so every post in the list still has a heading.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string   $block_content The block content.
  * @param array    $block         The full block, including name and attributes.
  * @param WP_Block $instance      The block instance.
  * @return string The filtered block content.
  */
-function hemingway_blocks_post_format_title( $block_content, $block, $instance ) {
-	if ( '' === $block_content || ! hemingway_blocks_is_format_in_post_list( $instance ) ) {
+function lovecraft_blocks_post_format_title( $block_content, $block, $instance ) {
+	if ( '' === $block_content || ! lovecraft_blocks_is_format_in_post_list( $instance ) ) {
 		return $block_content;
 	}
 
@@ -758,19 +758,19 @@ function hemingway_blocks_post_format_title( $block_content, $block, $instance )
 		esc_html( wp_strip_all_tags( get_the_title( $instance->context['postId'] ) ) )
 	);
 }
-add_filter( 'render_block_core/post-title', 'hemingway_blocks_post_format_title', 10, 3 );
+add_filter( 'render_block_core/post-title', 'lovecraft_blocks_post_format_title', 10, 3 );
 
 /**
  * Leave out the featured image of aside, quote and video posts in post lists.
  *
- * @since Hemingway Blocks 1.0
+ * @since Lovecraft Blocks 1.0
  *
  * @param string   $block_content The block content.
  * @param array    $block         The full block, including name and attributes.
  * @param WP_Block $instance      The block instance.
  * @return string The filtered block content.
  */
-function hemingway_blocks_post_format_featured_image( $block_content, $block, $instance ) {
-	return hemingway_blocks_is_format_in_post_list( $instance ) ? '' : $block_content;
+function lovecraft_blocks_post_format_featured_image( $block_content, $block, $instance ) {
+	return lovecraft_blocks_is_format_in_post_list( $instance ) ? '' : $block_content;
 }
-add_filter( 'render_block_core/post-featured-image', 'hemingway_blocks_post_format_featured_image', 10, 3 );
+add_filter( 'render_block_core/post-featured-image', 'lovecraft_blocks_post_format_featured_image', 10, 3 );

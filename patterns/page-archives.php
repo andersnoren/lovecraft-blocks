@@ -1,25 +1,25 @@
 <?php
 /**
  * Title: Archives page
- * Slug: hemingway-blocks/page-archives
+ * Slug: lovecraft-blocks/page-archives
  * Description: An archives page with the latest posts, categories, tags, and archives by year and month.
- * Categories: hemingway-blocks, posts
+ * Categories: lovecraft-blocks, posts
  * Keywords: archives, archive, sitemap, categories, tags
  * Block Types: core/post-content
  * Post Types: page
  * Viewport Width: 1200
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
 
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Latest posts', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
+	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Latest posts', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 	<div class="wp-block-group">
 		<!-- wp:heading {"fontSize":"heading-6"} -->
-		<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Latest Posts', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+		<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Latest Posts', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
 		<!-- /wp:heading -->
 
 		<!-- wp:query {"query":{"perPage":30,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
@@ -42,10 +42,10 @@
 	<div class="wp-block-columns">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by year', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by year', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Year', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Year', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"type":"yearly","fontSize":"small"} /-->
@@ -56,10 +56,10 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by month', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by month', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Month', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'By Month', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:archives {"displayAsDropdown":true,"showLabel":false,"showPostCounts":true,"fontSize":"small"} /-->
@@ -74,19 +74,19 @@
 	<div class="wp-block-columns">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Categories', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Categories', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Categories', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Categories', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:terms-query {"termQuery":{"perPage":100,"taxonomy":"category","order":"asc","orderBy":"name","include":[],"hideEmpty":true,"showNested":false,"inherit":false},"fontSize":"small"} -->
 				<div class="wp-block-terms-query has-small-font-size">
-					<!-- wp:term-template {"className":"is-style-hemingway-blocks-terms-separated-clickable"} -->
+					<!-- wp:term-template {"className":"is-style-lovecraft-blocks-terms-separated-clickable"} -->
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 						<div class="wp-block-group">
 							<!-- wp:term-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}}}} /-->
-							<!-- wp:term-count {"bracketType":"none","className":"is-style-hemingway-blocks-term-count-pill"} /-->
+							<!-- wp:term-count {"bracketType":"none","className":"is-style-lovecraft-blocks-term-count-pill"} /-->
 						</div>
 						<!-- /wp:group -->
 					<!-- /wp:term-template -->
@@ -99,19 +99,19 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Tags', 'Block name in the editor', 'hemingway-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Tags', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Popular Tags', 'Archives page heading', 'hemingway-blocks' ); ?></h2>
+				<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Popular Tags', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:terms-query {"termQuery":{"perPage":15,"taxonomy":"post_tag","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false},"fontSize":"small"} -->
 				<div class="wp-block-terms-query has-small-font-size">
-					<!-- wp:term-template {"className":"is-style-hemingway-blocks-terms-separated-clickable"} -->
+					<!-- wp:term-template {"className":"is-style-lovecraft-blocks-terms-separated-clickable"} -->
 						<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 						<div class="wp-block-group">
 							<!-- wp:term-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}}}} /-->
-							<!-- wp:term-count {"bracketType":"none","className":"is-style-hemingway-blocks-term-count-pill"} /-->
+							<!-- wp:term-count {"bracketType":"none","className":"is-style-lovecraft-blocks-term-count-pill"} /-->
 						</div>
 						<!-- /wp:group -->
 					<!-- /wp:term-template -->

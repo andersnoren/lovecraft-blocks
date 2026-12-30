@@ -1,10 +1,10 @@
 <?php
 /**
  * Title: Post header
- * Slug: hemingway-blocks/hidden-post-header
+ * Slug: lovecraft-blocks/hidden-post-header
  * Inserter: no
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>

@@ -57,38 +57,38 @@
 
 /* A button-only Search block whose field opens in a band below the bar. */
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar {
-	--hemingway-blocks-search-band-padding: var( --wp--preset--spacing--50 );
-	--hemingway-blocks-search-field-height: 3rem;
-	--hemingway-blocks-search-band-height: calc( var( --hemingway-blocks-search-field-height ) + 2 * var( --hemingway-blocks-search-band-padding ) );
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar {
+	--lovecraft-blocks-search-band-padding: var( --wp--preset--spacing--50 );
+	--lovecraft-blocks-search-field-height: 3rem;
+	--lovecraft-blocks-search-band-height: calc( var( --lovecraft-blocks-search-field-height ) + 2 * var( --lovecraft-blocks-search-band-padding ) );
 }
 
-.wp-block-group:has( > .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
+.wp-block-group:has( > .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar ) {
 	background-color: inherit;
 }
 
 /* Not on the sticky bar itself, which needs to keep its sticky position. */
-.wp-block-group.alignwide:not(.is-position-sticky):has( .wp-block-search.is-style-hemingway-blocks-search-navigation-bar ) {
+.wp-block-group.alignwide:not(.is-position-sticky):has( .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar ) {
 	background-color: inherit;
 	position: relative;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar,
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar,
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
 	background-color: inherit;
 }
 
 /* So the button's larger tap target isn't cut off. */
-.wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar,
-.wp-block-search.wp-block-search__button-only.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
+.wp-block-search.wp-block-search__button-only.is-style-lovecraft-blocks-search-navigation-bar,
+.wp-block-search.wp-block-search__button-only.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__inside-wrapper {
 	overflow: visible;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar::after {
 	background-color: inherit;
 	background-image: linear-gradient( color-mix( in srgb, currentColor 6%, transparent ), color-mix( in srgb, currentColor 6%, transparent ) );
 	content: "";
-	height: var( --hemingway-blocks-search-band-height );
+	height: var( --lovecraft-blocks-search-band-height );
 	left: calc( 50% - 50vw );
 	pointer-events: none;
 	position: absolute;
@@ -97,25 +97,25 @@
 	z-index: 10;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__input {
 	background-color: var( --wp--preset--color--base );
 	box-sizing: border-box;
 	color: var( --wp--preset--color--contrast-2 );
-	height: var( --hemingway-blocks-search-field-height );
+	height: var( --lovecraft-blocks-search-field-height );
 	left: 0;
 	position: absolute;
-	top: calc( 100% + var( --hemingway-blocks-search-band-padding ) );
+	top: calc( 100% + var( --lovecraft-blocks-search-band-padding ) );
 	transition: none;
 	width: 100%;
 	z-index: 11;
 }
 
 /* Not visibility: hidden, which would stop the block from focusing the field. */
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden::after {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar.wp-block-search__searchfield-hidden::after {
 	opacity: 0;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar.wp-block-search__searchfield-hidden .wp-block-search__input {
 	border-left-width: 1px !important;
 	border-right-width: 1px !important;
 	opacity: 0;
@@ -126,24 +126,24 @@
 }
 
 @media ( prefers-reduced-motion: no-preference ) {
-	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar::after,
-	.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input {
+	.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar::after,
+	.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__input {
 		transition: opacity .2s linear;
 	}
 }
 
 /* The button has the outline. A darker border marks the field. */
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
 	border-color: var( --wp--preset--color--contrast-2 );
 	outline: none;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__input::-webkit-search-cancel-button {
 	-webkit-appearance: none;
 	appearance: none;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__button {
 	background-color: transparent;
 	color: inherit;
 	margin-inline-start: 0;
@@ -152,13 +152,13 @@
 	position: relative;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button::before {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__button::before {
 	content: "";
 	inset: 0 calc( -1 * var( --wp--preset--spacing--40 ) );
 	position: absolute;
 }
 
-.wp-block-search.is-style-hemingway-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
+.wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__button:is( :hover, :focus-visible ) {
 	background-color: transparent;
 	color: inherit;
 }

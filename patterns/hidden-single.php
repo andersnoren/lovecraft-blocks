@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Single Posts
- * Slug: hemingway-blocks/hidden-single
+ * Slug: lovecraft-blocks/hidden-single
  * Template Types: single
  * Description: A single post with the sidebar beside it.
  * Inserter: no
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>
@@ -24,13 +24,13 @@
 
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group">
-				<!-- wp:pattern {"slug":"hemingway-blocks/hidden-post-header"} /-->
+				<!-- wp:pattern {"slug":"lovecraft-blocks/hidden-post-header"} /-->
 
 				<!-- wp:post-content /-->
 			</div>
 			<!-- /wp:group -->
 
-			<!-- wp:pattern {"slug":"hemingway-blocks/hidden-post-footer"} /-->
+			<!-- wp:pattern {"slug":"lovecraft-blocks/hidden-post-footer"} /-->
 
 			</main>
 			<!-- /wp:group -->
@@ -44,7 +44,7 @@
 	</div>
 	<!-- /wp:columns -->
 
-	<!-- wp:pattern {"slug":"hemingway-blocks/hidden-keep-reading"} /-->
+	<!-- wp:pattern {"slug":"lovecraft-blocks/hidden-keep-reading"} /-->
 </div>
 <!-- /wp:group -->
 

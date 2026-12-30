@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Pages
- * Slug: hemingway-blocks/hidden-page
+ * Slug: lovecraft-blocks/hidden-page
  * Template Types: page
  * Description: A page with the sidebar beside it.
  * Inserter: no
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>

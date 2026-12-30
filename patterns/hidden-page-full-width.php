@@ -1,12 +1,12 @@
 <?php
 /**
  * Title: Pages Full Width
- * Slug: hemingway-blocks/hidden-page-full-width
+ * Slug: lovecraft-blocks/hidden-page-full-width
  * Template Types: page
  * Description: A page without the sidebar, with the title and content at the wide width.
  * Inserter: no
  *
- * @package Hemingway_Blocks
+ * @package Lovecraft_Blocks
  */
 
 ?>
