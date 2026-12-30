@@ -17,7 +17,7 @@
 			<!-- wp:template-part {"slug":"post-list-item"} /-->
 		<!-- /wp:post-template -->
 
-		<!-- wp:query-pagination {"className":"is-style-lovecraft-blocks-pagination-buttons","style":{"spacing":{"blockGap":"var:preset|spacing|40"},"@mobile":{"spacing":{"margin":{"left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}},"layout":{"type":"flex","justifyContent":"center"}} -->
+		<!-- wp:query-pagination {"className":"is-style-lovecraft-blocks-pagination-buttons","style":{"spacing":{"blockGap":"var:preset|spacing|40","margin":{"top":"var:preset|spacing|90"}},"@tablet":{"spacing":{"margin":{"top":"var:preset|spacing|80"}}},"@mobile":{"spacing":{"margin":{"top":"var:preset|spacing|80","left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}},"layout":{"type":"flex","justifyContent":"center"}} -->
 			<!-- wp:query-pagination-previous {"label":"<?php echo esc_attr_x( 'Newer posts', 'Pagination link', 'lovecraft-blocks' ); ?>"} /-->
 
 			<!-- wp:query-pagination-next {"label":"<?php echo esc_attr_x( 'Older posts', 'Pagination link', 'lovecraft-blocks' ); ?>"} /-->
