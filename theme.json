@@ -159,7 +159,7 @@
 				},
 				{
 					"name": "Grid Gutter",
-					"size": "5%",
+					"size": "clamp(24px, 2.8vw, 40px)",
 					"slug": "grid-gutter"
 				},
 				{
