@@ -53,6 +53,13 @@
 	color: var(--wp--preset--color--accent-1);
 }
 
+/* BLOCK STYLE: No border */
+
+/* For fields on a background of another color. The border shows on focus, and in forced colors mode. */
+.is-style-lovecraft-blocks-search-no-border :is( .wp-block-search__inside-wrapper, .wp-block-search__input ):not( :focus-within ) {
+	border-color: transparent;
+}
+
 /* BLOCK STYLE: Navigation bar */
 
 /* A button-only Search block whose field opens in a band below the bar. */
