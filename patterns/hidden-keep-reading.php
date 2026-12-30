@@ -10,8 +10,8 @@
 ?>
 <!-- wp:group {"tagName":"aside","metadata":{"name":"<?php echo esc_attr_x( 'Keep Reading', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"ariaLabel":"<?php echo esc_attr_x( 'Keep reading', 'Label for the latest posts at the end of a post', 'lovecraft-blocks' ); ?>","align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|60","margin":{"top":"var:preset|spacing|90"}}},"layout":{"type":"default"}} -->
 <aside class="wp-block-group alignwide" style="margin-top:var(--wp--preset--spacing--90)" aria-label="<?php echo esc_attr_x( 'Keep reading', 'Label for the latest posts at the end of a post', 'lovecraft-blocks' ); ?>">
-	<!-- wp:heading {"style":{"@mobile":{"spacing":{"margin":{"left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}},"fontSize":"heading-3"} -->
-	<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'Keep Reading', 'Heading above the latest posts at the end of a post', 'lovecraft-blocks' ); ?></h2>
+	<!-- wp:heading {"style":{"@mobile":{"spacing":{"margin":{"left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}},"fontSize":"heading-2"} -->
+	<h2 class="wp-block-heading has-heading-2-font-size"><?php echo esc_html_x( 'Keep Reading', 'Heading above the latest posts at the end of a post', 'lovecraft-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:query {"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false,"excludeCurrent":true}} -->
