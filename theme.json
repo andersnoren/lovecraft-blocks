@@ -298,10 +298,10 @@
 				{
 					"fluid": {
 						"min": "32px",
-						"max": "56px"
+						"max": "50px"
 					},
 					"name": "Heading 1",
-					"size": "56px",
+					"size": "50px",
 					"slug": "heading-1"
 				},
 				{
