@@ -1,4 +1,4 @@
-/* The default separator is short. Wide, Dots and Thick span the width. */
-.wp-block-separator:not(.is-style-wide):not(.is-style-dots):not(.is-style-lovecraft-blocks-separator-thick):not(.alignwide):not(.alignfull) { 
+/* The default separator is short. Wide and Dots span the width. */
+.wp-block-separator:not(.is-style-wide):not(.is-style-dots):not(.alignwide):not(.alignfull) { 
 	width: 96px;
 }

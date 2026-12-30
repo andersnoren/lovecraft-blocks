@@ -63,7 +63,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 }
 
 /* Evens out the length of the lines, so a title doesn't end with a single word on the last line. */
-:where(h1, h2, h3, h4, h5, h6, [class*="has-heading-"], .wp-block-site-title, .wp-block-pullquote p) {
+:where(h1, h2, h3, h4, h5, h6, [class*="has-heading-"], .wp-block-post-title, .wp-block-site-title, .wp-block-pullquote p) {
 	text-wrap: balance;
 }
 

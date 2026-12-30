@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Accent line",
+	"slug": "lovecraft-blocks-heading-accent-line",
+	"blockTypes": [
+		"core/heading"
+	],
+	"styles": {
+		"border": {
+			"bottom": {
+				"color": "var(--wp--preset--color--accent-1)",
+				"style": "solid",
+				"width": "2px"
+			}
+		},
+		"css": "width: fit-content;",
+		"spacing": {
+			"padding": {
+				"bottom": "3px"
+			}
+		}
+	}
+}

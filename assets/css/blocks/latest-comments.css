@@ -1,14 +1,14 @@
 .wp-block-latest-comments .wp-block-latest-comments__comment-avatar {
 	border-radius: 50%;
-	height: 3.125em;
-	width: 3.125em;
+	height: 3.5em;
+	width: 3.5em;
 }
 
 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment {
 	align-items: center;
 	column-gap: .75em;
 	display: grid;
-	grid-template-columns: 3.125em minmax(0, 1fr);
+	grid-template-columns: 3.5em minmax(0, 1fr);
 }
 
 .wp-block-latest-comments.has-avatars .wp-block-latest-comments__comment-avatar {
@@ -22,7 +22,28 @@
 }
 
 .wp-block-latest-comments__comment + .wp-block-latest-comments__comment {
-	margin-top: var(--wp--preset--spacing--40);
+	border-top: 1px solid var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 20%, transparent ) );
+	margin-top: .75em;
+	padding-top: .75em;
+}
+
+.wp-block-latest-comments__comment-meta {
+	text-wrap: balance;
+}
+
+.wp-block-latest-comments__comment-meta a {
+	text-decoration: none;
+}
+
+.wp-block-latest-comments__comment-meta a:is( :hover, :focus-visible ) {
+	text-decoration: underline;
+}
+
+.wp-block-latest-comments__comment-link {
+	font-family: var( --wp--preset--font-family--heading );
+	font-size: calc( 17em / 16 );
+	font-weight: 600;
+	letter-spacing: -.01em;
 }
 
 .wp-block-latest-comments .wp-block-latest-comments__comment {

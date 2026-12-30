@@ -138,8 +138,8 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		register_block_style(
 			'core/post-template',
 			array(
-				'name'  => 'lovecraft-blocks-clickable-posts',
-				'label' => __( 'Make each post clickable', 'lovecraft-blocks' ),
+				'name'  => 'lovecraft-blocks-posts-separated-clickable',
+				'label' => __( 'Separated, clickable items', 'lovecraft-blocks' ),
 			)
 		);
 
