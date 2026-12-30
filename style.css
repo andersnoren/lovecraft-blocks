@@ -3,7 +3,7 @@ Theme Name: Lovecraft Blocks
 Text Domain: lovecraft-blocks
 Version: 1.0.0
 Description: Lovecraft Blocks is a blog theme, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind.
-Tags: blog, one-column, two-columns, right-sidebar, block-patterns, custom-colors, custom-menu, editor-style, featured-images, post-formats, sticky-post, threaded-comments, translation-ready, block-styles, wide-blocks, full-site-editing, full-width-template, rtl-language-support, template-editing
+Tags: blog, one-column, two-columns, right-sidebar, block-patterns, custom-colors, custom-menu, editor-style, featured-images, post-formats, sticky-post, threaded-comments, translation-ready, block-styles, wide-blocks, full-site-editing, full-width-template, rtl-language-support, style-variations, template-editing
 Author: Anders Norén
 Author URI: https://andersnoren.se
 Theme URI: https://andersnoren.se/teman/lovecraft-blocks-wordpress-theme/
@@ -85,9 +85,9 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 }
 
 .has-drop-cap:not(:focus)::first-letter {
-	font-family: var(--wp--preset--font-family--accent);
-	font-size: 7.7em;
-	font-weight: 300;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: 5.8em;
+	font-weight: 400;
 }
 
 /* When comments are closed, the Comments Link block outputs nothing. */

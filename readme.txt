@@ -58,7 +58,7 @@ To change it, open the Site Editor (Appearance → Editor), select the navigatio
 Yes. In the Site Editor, open the Pages or Single Posts template, and pick a layout under Design in the sidebar. Pages can be set to Pages No Sidebar or Pages Full Width, and posts to Single Posts No Sidebar. To change the layout of a single post or page, pick the Post No Sidebar, Page No Sidebar or Page Full Width template in its settings instead.
 
 = How do I change the colors and fonts? =
-Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time.
+Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. The “Lovecraft” font pairing has the fonts from the original Lovecraft theme, with Gelasio in place of Georgia.
 
 = Where can I get support? =
 Post your question in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/
@@ -93,17 +93,25 @@ Source: https://wordpress.org/themes/twentytwentyfour/
 
 Lovecraft Blocks bundles the following third-party resources:
 
-Newsreader font (instanced at the 18pt optical size)
+Brygada 1918 font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Newsreader
+Source: https://fonts.google.com/specimen/Brygada+1918
 
-Jost font
+Public Sans font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Jost
+Source: https://fonts.google.com/specimen/Public+Sans
+
+Gelasio font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Gelasio
 
 Lato font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Lato
+
+Playfair Display font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Playfair+Display
 
 Icons (assets/icons/)
 Slash, arrow, folder, comment and quotation mark icons, made by Anders Norén.
