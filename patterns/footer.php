@@ -4,7 +4,7 @@
  * Slug: lovecraft-blocks/footer
  * Categories: lovecraft-blocks, footer
  * Block Types: core/template-part/footer
- * Description: The site tagline and a large site title on a white background, next to the five most used categories and the first five pages, with a credit line in a black bar below.
+ * Description: The site tagline and a large site title on a white background, next to the eight most used categories and the first eight pages, with a credit line in a black bar below.
  *
  * @package Lovecraft_Blocks
  */
@@ -36,7 +36,7 @@
 					<h2 class="wp-block-heading has-heading-4-font-size"><?php echo esc_html_x( 'Topics', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 					<!-- /wp:heading -->
 
-					<!-- wp:terms-query {"termQuery":{"perPage":5,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false}} -->
+					<!-- wp:terms-query {"termQuery":{"perPage":8,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false}} -->
 					<div class="wp-block-terms-query">
 						<!-- wp:term-template {"className":"is-style-lovecraft-blocks-terms-separated-clickable"} -->
 							<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
@@ -61,7 +61,7 @@
 					<h2 class="wp-block-heading has-heading-4-font-size"><?php echo esc_html_x( 'Pages', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 					<!-- /wp:heading -->
 
-					<!-- wp:query {"query":{"perPage":5,"pages":0,"offset":0,"postType":"page","order":"asc","orderBy":"menu_order","author":"","search":"","exclude":[],"sticky":"","inherit":false,"parents":[0]}} -->
+					<!-- wp:query {"query":{"perPage":8,"pages":0,"offset":0,"postType":"page","order":"asc","orderBy":"menu_order","author":"","search":"","exclude":[],"sticky":"","inherit":false,"parents":[0]}} -->
 					<div class="wp-block-query">
 						<!-- wp:post-template {"className":"is-style-lovecraft-blocks-posts-separated-clickable","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 							<!-- wp:post-title {"level":0,"isLink":true,"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
