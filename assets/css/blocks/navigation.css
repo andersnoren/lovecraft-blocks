@@ -45,7 +45,6 @@
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
 	border: 1px solid var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 25%, transparent ) );
-	font-style: italic;
 	inset-inline-start: var(--wp--preset--spacing--40);
 }
 

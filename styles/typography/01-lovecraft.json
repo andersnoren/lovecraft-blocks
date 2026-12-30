@@ -93,11 +93,6 @@
 					"letterSpacing": "0"
 				}
 			},
-			"core/navigation": {
-				"typography": {
-					"fontSize": "var(--wp--preset--font-size--small)"
-				}
-			},
 			"core/post-navigation-link": {
 				"typography": {
 					"letterSpacing": "0"
@@ -110,7 +105,7 @@
 			},
 			"core/site-title": {
 				"typography": {
-					"letterSpacing": "0"
+					"fontWeight": "700"
 				}
 			},
 			"core/term-count": {
