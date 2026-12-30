@@ -140,9 +140,14 @@
 					"slug": "100"
 				},
 				{
-					"name": "Body Margin (24px)",
-					"size": "24px",
+					"name": "Body Margin",
+					"size": "clamp(24px, 2.5vw, 48px)",
 					"slug": "body-margin"
+				},
+				{
+					"name": "Content Margin",
+					"size": "calc(2 * var(--wp--preset--spacing--body-margin))",
+					"slug": "content-margin"
 				},
 				{
 					"name": "Grid Gutter",
@@ -156,7 +161,7 @@
 				},
 				{
 					"name": "Page Frame",
-					"size": "max(24px, 50% - 824px)",
+					"size": "max(var(--wp--preset--spacing--body-margin), 50% - var(--wp--style--global--wide-size) / 2 - var(--wp--preset--spacing--body-margin))",
 					"slug": "page-frame"
 				}
 			],
