@@ -21,23 +21,23 @@
 
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"},"layout":{"selfStretch":"fill","flexSize":null}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 				<div class="wp-block-group">
 					<!-- wp:avatar {"size":40,"metadata":{"blockVisibility":{"viewport":{"tablet":false,"desktop":false}}}} /-->
 
-					<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Name and date', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"},"@mobile":{"spacing":{"blockGap":"0"},"layout":{"orientation":"vertical","justifyContent":"left"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+					<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Name and date', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"},"layout":{"selfStretch":"fill","flexSize":null},"@mobile":{"spacing":{"blockGap":"0"},"layout":{"orientation":"vertical","justifyContent":"left"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 					<div class="wp-block-group">
 						<!-- wp:comment-author-name /-->
-
-						<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"lovecraft-blocks/comment-author-label"}},"name":"<?php echo esc_attr_x( 'Post author label', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"screen-reader-text"} -->
-						<p class="screen-reader-text"><?php echo esc_html( lovecraft_blocks_get_comment_author_label_text() ); ?></p>
-						<!-- /wp:paragraph -->
 
 						<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-4","style":{"dimensions":{"width":"0.5em"}},"metadata":{"blockVisibility":{"viewport":{"mobile":false}}}} /-->
 
 						<!-- wp:comment-date /-->
 					</div>
 					<!-- /wp:group -->
+
+					<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"lovecraft-blocks/comment-author-label"}},"name":"<?php echo esc_attr_x( 'Post author label', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-comment-author-label","style":{"border":{"radius":"var:preset|border-radius|large"},"spacing":{"margin":{"top":"-3px","bottom":"-3px"},"padding":{"top":"0.25em","right":"0.75em","bottom":"0.25em","left":"0.75em"}},"typography":{"fontWeight":"500","lineHeight":"1.5"}},"backgroundColor":"contrast-5","textColor":"contrast-2","fontSize":"x-small","fontFamily":"accent"} -->
+					<p class="lovecraft-blocks-comment-author-label has-contrast-2-color has-contrast-5-background-color has-text-color has-background has-accent-font-family has-x-small-font-size" style="border-radius:var(--wp--preset--border-radius--large);margin-top:-3px;margin-bottom:-3px;padding-top:0.25em;padding-right:0.75em;padding-bottom:0.25em;padding-left:0.75em;font-weight:500;line-height:1.5"><?php echo esc_html( lovecraft_blocks_get_comment_author_label_text() ); ?></p>
+					<!-- /wp:paragraph -->
 				</div>
 				<!-- /wp:group -->
 

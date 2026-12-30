@@ -40,7 +40,13 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) 
 	margin-right: clamp(-48px, 12px - 4.7vw, -36px) !important;
 }
 
-/* A red glow around the post author's avatar. */
-.bypostauthor > .wp-block-group .wp-block-avatar img {
-	box-shadow: 0 0 .875rem color-mix(in srgb, var(--wp--preset--color--accent-1) 60%, transparent);
+/* AUTHOR LABEL */
+
+.lovecraft-blocks-comment-author-label {
+	white-space: nowrap;
+}
+
+/* Only comments by the author of the post have a text in the label. */
+.lovecraft-blocks-comment-author-label:empty {
+	display: none;
 }
