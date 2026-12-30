@@ -80,8 +80,8 @@
 			}
 		},
 		"layout": {
-			"contentSize": "640px",
-			"wideSize": "1140px"
+			"contentSize": "680px",
+			"wideSize": "1280px"
 		},
 		"spacing": {
 			"defaultSpacingSizes": false,
