@@ -490,13 +490,22 @@ function lovecraft_blocks_get_sticky_post_icon( $source_args, $block_instance ) 
 
 
 /**
- * Get the label for the post author's own comments.
+ * Get the label for the post author's own comments, with the name of the post type.
  *
  * @since Lovecraft Blocks 1.0
- * @return string
+ *
+ * @param string $post_type The post type of the post with the comment.
+ * @return string The label.
  */
-function lovecraft_blocks_get_comment_author_label_text() {
-	return _x( 'Author', 'Label by the name on comments by the author of the post', 'lovecraft-blocks' );
+function lovecraft_blocks_get_comment_author_label_text( $post_type = 'post' ) {
+	$post_type_object = get_post_type_object( $post_type );
+
+	if ( ! $post_type_object ) {
+		return _x( 'Author', 'Screen reader text by the name on comments by the author of the post', 'lovecraft-blocks' );
+	}
+
+	/* translators: %s: The singular name of the post type, like Post or Page. */
+	return sprintf( _x( '%s Author', 'Screen reader text by the name on comments by the author of the post', 'lovecraft-blocks' ), $post_type_object->labels->singular_name );
 }
 
 
@@ -516,7 +525,7 @@ function lovecraft_blocks_get_comment_author_label( $source_args, $block_instanc
 		return '';
 	}
 
-	return (int) get_post_field( 'post_author', $comment->comment_post_ID ) === (int) $comment->user_id ? lovecraft_blocks_get_comment_author_label_text() : '';
+	return (int) get_post_field( 'post_author', $comment->comment_post_ID ) === (int) $comment->user_id ? lovecraft_blocks_get_comment_author_label_text( get_post_type( $comment->comment_post_ID ) ) : '';
 }
 
 

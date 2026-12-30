@@ -32,7 +32,15 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) 
 	padding-bottom: 0 !important;
 }
 
-/* The label is empty for other commenters (see functions.php). */
-.lovecraft-blocks-comment-author-label:empty {
-	display: none;
+/* A ring around the post author's avatar, inside its size so the avatars stay aligned. */
+.bypostauthor > .wp-block-group .wp-block-avatar img {
+	border: 2px solid var(--wp--preset--color--accent-1);
+	box-sizing: border-box;
+	padding: 2px;
+}
+
+@media (max-width: 599px) {
+	.bypostauthor > .wp-block-group .wp-block-avatar img {
+		padding: 1px;
+	}
 }
