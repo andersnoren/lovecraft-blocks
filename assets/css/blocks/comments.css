@@ -16,6 +16,11 @@
 	margin-top: var(--wp--preset--spacing--70) !important;
 }
 
+/* The last comment doesn't need the space to the next one. The margin is set on the block. */
+.wp-block-comment-template li:not(:has(~ *, > ol), li:has(~ *) *) > .wp-block-group {
+	margin-bottom: 0 !important;
+}
+
 /* When it's the last thing in the list, the card's padding is enough. */
 .wp-block-comment-template .comment-respond:last-child:not(li:has(~ li) *) {
 	margin-bottom: 0 !important;
