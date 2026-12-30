@@ -14,14 +14,14 @@
 
 <!-- wp:pattern {"slug":"lovecraft-blocks/widget-search"} /-->
 
-<!-- wp:separator {"className":"is-style-wide"} -->
-<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+<!-- wp:separator {"className":"is-style-lovecraft-blocks-separator-thick"} -->
+<hr class="wp-block-separator has-alpha-channel-opacity is-style-lovecraft-blocks-separator-thick"/>
 <!-- /wp:separator -->
 
 <!-- wp:pattern {"slug":"lovecraft-blocks/widget-recent-posts"} /-->
 
-<!-- wp:separator {"className":"is-style-wide"} -->
-<hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/>
+<!-- wp:separator {"className":"is-style-lovecraft-blocks-separator-thick"} -->
+<hr class="wp-block-separator has-alpha-channel-opacity is-style-lovecraft-blocks-separator-thick"/>
 <!-- /wp:separator -->
 
 <!-- wp:pattern {"slug":"lovecraft-blocks/widget-recent-comments"} /-->
