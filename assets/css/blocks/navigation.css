@@ -37,6 +37,8 @@
 	display: inline-block;
 	height: .9em;
 	margin-top: 0;
+	stroke-linecap: round;
+	stroke-linejoin: round;
 	vertical-align: calc( .5cap - .45em );
 	width: .9em;
 }
