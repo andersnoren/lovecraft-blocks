@@ -78,6 +78,27 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	}
 }
 
+/* A shadow that fades in as the page scrolls below the sticky bar. Browsers without scroll-driven animations don't show it. */
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 600px) {
+		.is-position-sticky > .lovecraft-blocks-header-bar {
+			animation: lovecraft-blocks-header-shadow linear both;
+			animation-range: 0 120px;
+			animation-timeline: scroll();
+		}
+	}
+
+	@keyframes lovecraft-blocks-header-shadow {
+		from {
+			box-shadow: 0 4px 24px transparent;
+		}
+
+		to {
+			box-shadow: 0 4px 24px color-mix(in srgb, var(--wp--preset--color--contrast) 14%, transparent);
+		}
+	}
+}
+
 /* The site title and the menu need the space on tablets. Core's tablet setting stops at 782px. */
 @media (max-width: 1024px) {
 	.lovecraft-blocks-header-tagline {
