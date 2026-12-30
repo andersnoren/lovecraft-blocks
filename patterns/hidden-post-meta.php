@@ -23,13 +23,5 @@
 	<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-4","style":{"dimensions":{"width":"0.5em"}},"metadata":{"blockVisibility":{"viewport":{"mobile":false}}}} /-->
 
 	<!-- wp:post-date {"isLink":true} /-->
-
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Comments link', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-meta-comments","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-	<div class="wp-block-group lovecraft-blocks-meta-comments">
-		<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-4","style":{"dimensions":{"width":"0.5em"}}} /-->
-
-		<!-- wp:post-comments-link {"className":"is-style-lovecraft-blocks-comments-link-count"} /-->
-	</div>
-	<!-- /wp:group -->
 </div>
 <!-- /wp:group -->

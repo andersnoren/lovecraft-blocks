@@ -1,0 +1,53 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Button with icon and count",
+	"slug": "lovecraft-blocks-comments-link-button",
+	"blockTypes": [
+		"core/post-comments-link"
+	],
+	"styles": {
+		"elements": {
+			"link": {
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					}
+				},
+				":hover": {
+					"border": {
+						"color": "var(--wp--preset--color--accent-1)"
+					},
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					},
+					"typography": {
+						"textDecoration": "none"
+					}
+				},
+				"border": {
+					"color": "var(--wp--preset--color--contrast-5)",
+					"radius": "var(--wp--preset--border-radius--medium)",
+					"style": "solid",
+					"width": "1px"
+				},
+				"color": {
+					"text": "var(--wp--preset--color--contrast-2)"
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "0.25em",
+						"left": "0.75em",
+						"right": "0.75em",
+						"top": "0.25em"
+					}
+				},
+				"typography": {
+					"textDecoration": "none"
+				}
+			}
+		}
+	}
+}

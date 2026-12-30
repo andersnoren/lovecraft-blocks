@@ -124,8 +124,13 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	font-weight: 400;
 }
 
-/* Post types without categories have no labels. */
-.lovecraft-blocks-post-labels:not(:has(> *)) {
+/* Keeps the comments button at the top when the categories need more than one row. */
+.lovecraft-blocks-post-top > * {
+	align-self: first baseline;
+}
+
+/* Post types without categories have no labels, and the comments button is hidden when there are no comments. */
+.lovecraft-blocks-post-top:not(:has(p, a)) {
 	display: none;
 }
 
