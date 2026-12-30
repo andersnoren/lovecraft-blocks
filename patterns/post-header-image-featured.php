@@ -10,4 +10,4 @@
  */
 
 ?>
-<!-- wp:post-featured-image {"aspectRatio":"2/1","align":"full","className":"is-style-lovecraft-blocks-featured-image-header-image","style":{"border":{"radius":"0"},"spacing":{"margin":{"top":"0","bottom":"0"}},"css":"\u0026 img { max-height: 640px; }"}} /-->
+<!-- wp:post-featured-image {"aspectRatio":"2/1","align":"full","className":"is-style-lovecraft-blocks-featured-image-header-image","style":{"border":{"radius":{"topLeft":"0","topRight":"0","bottomLeft":"var:preset|border-radius|large","bottomRight":"var:preset|border-radius|large"}},"spacing":{"margin":{"top":"0","right":"var:preset|spacing|page-frame","bottom":"0","left":"var:preset|spacing|page-frame"}},"@mobile":{"spacing":{"margin":{"right":"0","left":"0"}},"border":{"radius":"0"}},"css":"\u0026 img { max-height: 640px; }"}} /-->

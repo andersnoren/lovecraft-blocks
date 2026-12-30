@@ -153,6 +153,11 @@
 					"name": "Hero Padding",
 					"size": "clamp( 30px, 10vw, 100px )",
 					"slug": "hero-padding"
+				},
+				{
+					"name": "Page Frame",
+					"size": "max(24px, 50% - 688px)",
+					"slug": "page-frame"
 				}
 			],
 			"units": ["%", "px", "em", "rem", "vh", "vw"]
