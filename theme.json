@@ -75,7 +75,7 @@
 		"custom": {
 			"typography": {
 				"letter-spacing": {
-					"uppercase": "0.075em"
+					"uppercase": "0.05em"
 				}
 			}
 		},
@@ -321,7 +321,7 @@
 				{
 					"fluid": false,
 					"name": "Heading 6",
-					"size": "13px",
+					"size": "14px",
 					"slug": "heading-6"
 				}
 			]
@@ -1378,7 +1378,7 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
-					"fontWeight": "600",
+					"fontWeight": "700",
 					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
 					"textTransform": "uppercase"
 				}
