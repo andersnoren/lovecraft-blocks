@@ -241,14 +241,17 @@
 					"slug": "small"
 				},
 				{
-					"fluid": false,
+					"fluid": {
+						"min": "17px",
+						"max": "19px"
+					},
 					"name": "Medium",
 					"size": "19px",
 					"slug": "medium"
 				},
 				{
 					"fluid": {
-						"min": "20px",
+						"min": "19px",
 						"max": "23px"
 					},
 					"name": "Large",
@@ -257,7 +260,7 @@
 				},
 				{
 					"fluid": {
-						"min": "23px",
+						"min": "22px",
 						"max": "27px"
 					},
 					"name": "Extra Large",
@@ -266,7 +269,7 @@
 				},
 				{
 					"fluid": {
-						"min": "27px",
+						"min": "26px",
 						"max": "32px"
 					},
 					"name": "Extra Extra Large",
@@ -275,7 +278,7 @@
 				},
 				{
 					"fluid": {
-						"min": "34px",
+						"min": "32px",
 						"max": "46px"
 					},
 					"name": "Heading 1",
@@ -284,7 +287,7 @@
 				},
 				{
 					"fluid": {
-						"min": "28px",
+						"min": "26px",
 						"max": "34px"
 					},
 					"name": "Heading 2",
@@ -293,7 +296,7 @@
 				},
 				{
 					"fluid": {
-						"min": "24px",
+						"min": "22px",
 						"max": "28px"
 					},
 					"name": "Heading 3",
@@ -302,7 +305,7 @@
 				},
 				{
 					"fluid": {
-						"min": "21px",
+						"min": "20px",
 						"max": "24px"
 					},
 					"name": "Heading 4",
@@ -311,7 +314,7 @@
 				},
 				{
 					"fluid": {
-						"min": "19px",
+						"min": "18px",
 						"max": "21px"
 					},
 					"name": "Heading 5",
