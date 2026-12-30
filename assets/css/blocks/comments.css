@@ -32,15 +32,18 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) 
 	padding-bottom: 0 !important;
 }
 
+/* AVATARS */
+
+/* The avatar hangs over the edge of the comment with a left margin set on the block, which doesn't flip by itself. */
+.lovecraft-blocks-comment-avatar:dir(rtl) {
+	margin-left: 0 !important;
+	margin-right: clamp(-48px, 12px - 4.7vw, -36px) !important;
+}
+
 /* A ring around the post author's avatar, inside its size so the avatars stay aligned. */
 .bypostauthor > .wp-block-group .wp-block-avatar img {
+	background-color: var(--wp--preset--color--base);
 	border: 2px solid var(--wp--preset--color--accent-1);
 	box-sizing: border-box;
 	padding: 2px;
-}
-
-@media (max-width: 599px) {
-	.bypostauthor > .wp-block-group .wp-block-avatar img {
-		padding: 1px;
-	}
 }

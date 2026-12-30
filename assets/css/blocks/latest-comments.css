@@ -1,5 +1,5 @@
 .wp-block-latest-comments .wp-block-latest-comments__comment-avatar {
-	border-radius: 50%;
+	border-radius: var(--wp--preset--border-radius--medium);
 	height: 3.5em;
 	width: 3.5em;
 }

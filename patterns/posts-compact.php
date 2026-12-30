@@ -47,7 +47,7 @@
 
 					<!-- wp:group {"metadata":{"name":"Author"},"style":{"spacing":{"blockGap":"var:preset|spacing|30","padding":{"top":"var:preset|spacing|40"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}}},"textColor":"contrast-3","fontSize":"x-small","fontFamily":"accent","layout":{"type":"flex","flexWrap":"nowrap"}} -->
 					<div class="wp-block-group has-contrast-3-color has-text-color has-link-color has-accent-font-family has-x-small-font-size" style="padding-top:var(--wp--preset--spacing--40)">
-						<!-- wp:avatar {"size":24,"isLink":true} /-->
+						<!-- wp:avatar {"size":24,"isLink":true,"style":{"border":{"radius":"var:preset|border-radius|small"}}} /-->
 
 						<!-- wp:post-author-name {"isLink":true} /-->
 					</div>

@@ -90,7 +90,7 @@
 		"blocks": {
 			"core/comment-author-name": {
 				"typography": {
-					"letterSpacing": "0"
+					"fontWeight": "700"
 				}
 			},
 			"core/post-navigation-link": {
