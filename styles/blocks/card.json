@@ -8,20 +8,11 @@
 	],
 	"styles": {
 		"border": {
-			"color": "var(--wp--preset--color--contrast-5)",
-			"radius": "var(--wp--preset--border-radius--large)",
-			"style": "solid",
-			"width": "0"
+			"radius": "var(--wp--preset--border-radius--large)"
 		},
 		"color": {
 			"background": "var(--wp--preset--color--base)"
 		},
-		"css": "overflow: clip;",
-		"@mobile": {
-			"border": {
-				"radius": "0",
-				"width": "1px 0"
-			}
-		}
+		"css": "overflow: clip;"
 	}
 }

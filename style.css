@@ -215,6 +215,16 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	--lovecraft-blocks-field-background: color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, var(--wp--preset--color--base));
 }
 
+/* Less space inside cards on phones, so the text lines up with the header: 8px outside the card and 16px inside.
+   The root padding is what aligns blocks inside groups, and full width blocks reach the edges of the card. */
+@media (max-width: 599px) {
+	.is-style-lovecraft-blocks-card {
+		--wp--preset--spacing--body-margin: var(--wp--preset--spacing--40);
+		--wp--style--root--padding-left: var(--wp--preset--spacing--40);
+		--wp--style--root--padding-right: var(--wp--preset--spacing--40);
+	}
+}
+
 /* The placeholder color is set in theme.json. Firefox also fades placeholders. */
 ::placeholder {
 	opacity: 1;
