@@ -20,8 +20,8 @@
 
 	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Caption, date and comments', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-image-meta","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|20","left":"var:preset|spacing|50"}},"@mobile":{"spacing":{"padding":{"right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"small","fontFamily":"accent","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 	<div class="wp-block-group lovecraft-blocks-image-meta has-contrast-3-color has-text-color has-link-color has-accent-font-family has-small-font-size" style="font-weight:500">
-		<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"lovecraft-blocks/post-image-caption"}},"name":"<?php echo esc_attr_x( 'Image caption', 'Block name in the editor', 'lovecraft-blocks' ); ?>"}} -->
-		<p></p>
+		<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"lovecraft-blocks/post-image-caption"}},"name":"<?php echo esc_attr_x( 'Image caption', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"textColor":"contrast-2"} -->
+		<p class="has-contrast-2-color has-text-color"></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Date and comments', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
