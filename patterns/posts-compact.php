@@ -17,7 +17,7 @@
 	<!-- wp:post-template {"className":"is-style-lovecraft-blocks-posts-lined","layout":{"type":"default"}} -->
 		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"stretch"}} -->
 		<div class="wp-block-group">
-			<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1","sizeSlug":"medium_large","useFirstImageFromPost":true,"className":"is-style-lovecraft-blocks-featured-image-placeholder","style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"33%"},"@mobile":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"25%"}}}} /-->
+			<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1","sizeSlug":"medium_large","useFirstImageFromPost":true,"className":"is-style-lovecraft-blocks-featured-image-placeholder is-style-lovecraft-blocks-featured-image-zoom","style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"33%"},"@mobile":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"25%"}}}} /-->
 
 			<!-- wp:group {"style":{"layout":{"selfStretch":"fill","flexSize":null},"spacing":{"blockGap":"0"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
 			<div class="wp-block-group">

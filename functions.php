@@ -130,6 +130,14 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		register_block_style(
 			'core/post-featured-image',
 			array(
+				'name'  => 'lovecraft-blocks-featured-image-zoom',
+				'label' => __( 'Zoom on hover', 'lovecraft-blocks' ),
+			)
+		);
+
+		register_block_style(
+			'core/post-featured-image',
+			array(
 				'name'  => 'lovecraft-blocks-featured-image-header-image',
 				'label' => __( 'Header image when empty', 'lovecraft-blocks' ),
 			)
@@ -261,6 +269,39 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 endif;
 
 add_filter( 'register_block_type_args', 'lovecraft_blocks_featured_image_placeholder', 10, 2 );
+
+
+/**
+ * Zoom on hover: give the link the same corners as the image, so the image keeps its shape when it zooms.
+ *
+ * Only for corners set on the block. The theme's default is in post-featured-image.css.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The parsed block.
+ * @return string The filtered block content.
+ */
+function lovecraft_blocks_featured_image_zoom_corners( $block_content, $block ) {
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'is-style-lovecraft-blocks-featured-image-zoom' ) ) {
+		return $block_content;
+	}
+
+	$tags = new WP_HTML_Tag_Processor( $block_content );
+	if ( ! $tags->next_tag( 'a' ) ) {
+		return $block_content;
+	}
+	$tags->set_bookmark( 'link' );
+
+	if ( $tags->next_tag( 'img' ) && preg_match_all( '/border-(?:[a-z]+-[a-z]+-)?radius:[^;]+/', (string) $tags->get_attribute( 'style' ), $corners ) ) {
+		$tags->seek( 'link' );
+		$style = rtrim( (string) $tags->get_attribute( 'style' ), '; ' );
+		$tags->set_attribute( 'style', ltrim( $style . ';' . implode( ';', $corners[0] ), ';' ) );
+	}
+
+	return $tags->get_updated_html();
+}
+add_filter( 'render_block_core/post-featured-image', 'lovecraft_blocks_featured_image_zoom_corners', 10, 2 );
 
 
 /**

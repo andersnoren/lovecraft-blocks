@@ -14,3 +14,21 @@
 .wp-block-post-featured-image.is-style-lovecraft-blocks-featured-image-placeholder {
 	align-self: flex-start;
 }
+
+/* BLOCK STYLE: Zoom on hover */
+
+/* The link crops the image. Corners set on the block are copied to it (see functions.php). */
+.wp-block-post-featured-image.is-style-lovecraft-blocks-featured-image-zoom > a {
+	border-radius: var( --wp--preset--border-radius--small );
+	overflow: hidden;
+}
+
+@media ( prefers-reduced-motion: no-preference ) {
+	.is-style-lovecraft-blocks-featured-image-zoom > a > img {
+		transition: scale .5s cubic-bezier( .2, .7, .3, 1 );
+	}
+
+	.is-style-lovecraft-blocks-featured-image-zoom > a:is( :hover, :focus-visible ) > img {
+		scale: 1.04;
+	}
+}
