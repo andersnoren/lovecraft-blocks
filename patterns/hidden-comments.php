@@ -17,7 +17,7 @@
 		<!-- wp:comment-template -->
 		<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Comment', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"border":{"radius":"var:preset|border-radius|medium"},"color":{"background":"color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, transparent)"},"spacing":{"blockGap":"var:preset|spacing|40","margin":{"top":"0","bottom":"var:preset|spacing|50"},"padding":{"top":"var:preset|spacing|50","right":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 		<div class="wp-block-group has-background" style="border-radius:var(--wp--preset--border-radius--medium);background-color:color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, transparent);margin-top:0;margin-bottom:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)">
-			<!-- wp:avatar {"size":48,"metadata":{"blockVisibility":{"viewport":{"mobile":false}}},"className":"lovecraft-blocks-comment-avatar","style":{"spacing":{"margin":{"left":"clamp(-48px, 12px - 4.7vw, -36px)"}}}} /-->
+			<!-- wp:avatar {"size":48,"metadata":{"blockVisibility":{"viewport":{"mobile":false}}},"className":"lovecraft-blocks-comment-avatar","style":{"border":{"radius":"var:preset|border-radius|small"},"spacing":{"margin":{"left":"clamp(-48px, 12px - 4.7vw, -36px)"}}}} /-->
 
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"},"layout":{"selfStretch":"fill","flexSize":null}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
