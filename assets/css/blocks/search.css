@@ -37,7 +37,7 @@
 	border: none;
 	box-shadow: none;
 	outline: none;
-	padding: calc( .75em - 4px ) calc( 1em - 4px );
+	padding: calc( 1em - 4px ) calc( 1.25em - 4px );
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button {
@@ -45,7 +45,7 @@
 	border-radius: calc( var(--wp--preset--border-radius--small) - 2px );
 	color: var(--wp--preset--color--contrast-3);
 	margin-inline-start: 0;
-	padding: 0 calc( .75em - 4px );
+	padding: 0 calc( 1em - 4px );
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button:is(:hover, :focus-visible) {
