@@ -27,7 +27,7 @@
 		<p><?php /* translators: %s: Link to the theme author's website. */ printf( esc_html__( 'Theme by %s', 'lovecraft-blocks' ), '<a href="https://andersnoren.se">Anders Norén</a>' ); ?></p>
 		<!-- /wp:paragraph -->
 
-		<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-2","style":{"dimensions":{"width":"0.5em"}},"metadata":{"blockVisibility":{"viewport":{"mobile":false}}}} /-->
+		<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-3","style":{"dimensions":{"width":"0.5em"}},"metadata":{"blockVisibility":{"viewport":{"mobile":false}}}} /-->
 
 		<!-- wp:paragraph {"className":"lovecraft-blocks-to-top"} -->
 		<p class="lovecraft-blocks-to-top"><a href="#" title="<?php echo esc_attr__( 'To the top', 'lovecraft-blocks' ); ?>"><?php echo esc_html__( 'Up', 'lovecraft-blocks' ); ?></a></p>
