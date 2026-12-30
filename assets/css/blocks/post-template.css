@@ -23,40 +23,34 @@
 }
 
 
-/* BLOCK STYLE: Separated, clickable items */
+/* BLOCK STYLE: Clickable items */
 
 /* Not for posts with full content, since the overlay covers the whole post. */
 
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post {
+.wp-block-post-template.is-style-lovecraft-blocks-posts-clickable > .wp-block-post {
 	position: relative;
 }
 
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post + .wp-block-post {
-	border-top: 1px solid var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 20%, transparent ) );
-	margin-top: .75em;
-	padding-top: .75em;
-}
-
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post .wp-block-post-title a::after {
+.wp-block-post-template.is-style-lovecraft-blocks-posts-clickable > .wp-block-post .wp-block-post-title a::after {
 	content: "";
 	inset: 0;
 	position: absolute;
 }
 
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post :is( a, button, input ):not( .wp-block-post-title a ) {
+.wp-block-post-template.is-style-lovecraft-blocks-posts-clickable > .wp-block-post :is( a, button, input ):not( .wp-block-post-title a ) {
 	position: relative;
 	z-index: 1;
 }
 
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post .wp-block-post-title a:focus-visible {
+.wp-block-post-template.is-style-lovecraft-blocks-posts-clickable > .wp-block-post .wp-block-post-title a:focus-visible {
 	outline: none;
 }
 
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post .wp-block-post-title a:focus-visible::after {
+.wp-block-post-template.is-style-lovecraft-blocks-posts-clickable > .wp-block-post .wp-block-post-title a:focus-visible::after {
 	outline: 2px solid var(--lovecraft-blocks-focus-color);
 	outline-offset: 2px;
 }
 
-.editor-styles-wrapper .wp-block-post-template.is-style-lovecraft-blocks-posts-separated-clickable > .wp-block-post .wp-block-post-title a::after {
+.editor-styles-wrapper .wp-block-post-template.is-style-lovecraft-blocks-posts-clickable > .wp-block-post .wp-block-post-title a::after {
 	content: none;
 }
