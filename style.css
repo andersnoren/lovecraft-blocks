@@ -56,9 +56,9 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	display: contents;
 }
 
-/* In the editor the part keeps its box, so keep the site's top-level gap off it, as display: contents does on the front end.
-   Only as a direct child of .wp-site-blocks, one step above core's :root :where(.wp-site-blocks) > *, so a gap on a wrapping Group still applies. */
-:root :where(.wp-site-blocks) > .wp-block-template-part:where(:has(> .is-position-sticky, > .wp-block-template-part > .is-position-sticky)) {
+/* The editor adds the site's block gap above template parts, which the first rule in this file doesn't reach.
+   One step above core's :root :where(.wp-site-blocks) > *. */
+:root :where(.wp-site-blocks) > .wp-block-template-part {
 	margin-block-start: 0;
 }
 
@@ -113,50 +113,6 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 .wp-block-post-content p:has( > .more-link ) {
 	margin-top: var(--wp--preset--spacing--60);
-}
-
-/*
- * Header image
- */
-
-/* The content lies over the bottom of the header image. They share the middle row, which is as high as the overlap. */
-.lovecraft-blocks-overlap {
-	--lovecraft-blocks-overlap: 120px;
-	display: grid;
-	grid-template: auto var(--lovecraft-blocks-overlap) auto / minmax(0, 1fr);
-}
-
-.lovecraft-blocks-overlap > * {
-	grid-area: 2 / 1 / 4;
-	z-index: 1; /* On top of the image. */
-}
-
-.lovecraft-blocks-overlap > :first-child {
-	grid-area: 1 / 1 / 3;
-	z-index: 0;
-}
-
-/* When the image is removed, the content starts below the header. */
-.lovecraft-blocks-overlap > :only-child {
-	--lovecraft-blocks-overlap: 0px;
-	grid-area: 1 / 1 / 4;
-	padding-top: var(--wp--preset--spacing--90);
-}
-
-.lovecraft-blocks-overlap > :first-child img {
-	max-height: 75vh;
-}
-
-@media (max-width: 782px) {
-	.lovecraft-blocks-overlap {
-		--lovecraft-blocks-overlap: 80px;
-	}
-}
-
-@media (max-width: 599px) {
-	.lovecraft-blocks-overlap {
-		--lovecraft-blocks-overlap: 0px;
-	}
 }
 
 /*
