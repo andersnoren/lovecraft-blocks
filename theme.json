@@ -1625,6 +1625,11 @@
 			"area": "uncategorized",
 			"name": "post-list-item-quote",
 			"title": "Post List Item: Quote"
+		},
+		{
+			"area": "uncategorized",
+			"name": "post-list-item-status",
+			"title": "Post List Item: Status"
 		}
 	],
 	"customTemplates": [

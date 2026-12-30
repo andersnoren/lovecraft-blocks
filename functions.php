@@ -993,7 +993,7 @@ add_filter( 'render_block_core/paragraph', 'lovecraft_blocks_featured_label', 10
 /**
  * Use a separate template part for posts with a post format, if there is one, so it can be edited in the Site Editor.
  *
- * The template part's slug is post-list-item-{format}. The theme has one each for Aside, Image and Quote, and users and
+ * The template part's slug is post-list-item-{format}. The theme has parts for Aside, Image, Quote and Status, and users and
  * child themes can add their own for the other formats. They replace the Post List Item template part in lists of posts.
  *
  * Core has a function on this hook, at priority 10, that always returns null. This one has to run after it, and before
@@ -1046,45 +1046,6 @@ function lovecraft_blocks_post_format_list_item( $pre_render, $parsed_block ) {
 	);
 }
 add_filter( 'pre_render_block', 'lovecraft_blocks_post_format_list_item', 10, 2 );
-
-/**
- * Show the quote in the Post List Item: Quote template part as a Pullquote block.
- *
- * Posts have their quote in a Quote block or a plain blockquote element. As a Pullquote block, it gets the styles for
- * that block from theme.json, the block stylesheet and the global styles.
- *
- * @since Lovecraft Blocks 1.0
- *
- * @param string $block_content The block content.
- * @param array  $block         The full block, including name and attributes.
- * @return string The filtered block content.
- */
-function lovecraft_blocks_quote_content( $block_content, $block ) {
-
-	// Pullquote blocks are fine as they are, and quotes inside quotes are left alone.
-	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-quote-content' ) || str_contains( $block_content, 'wp-block-pullquote' ) || 1 !== substr_count( $block_content, '<blockquote' ) ) {
-		return $block_content;
-	}
-
-	return preg_replace_callback(
-		'#<blockquote\b[^>]*>(.*?)</blockquote>#s',
-		function ( $matches ) {
-			$html = '<figure class="wp-block-pullquote"><blockquote>' . $matches[1] . '</blockquote></figure>';
-
-			return render_block(
-				array(
-					'blockName'    => 'core/pullquote',
-					'attrs'        => array(),
-					'innerBlocks'  => array(),
-					'innerHTML'    => $html,
-					'innerContent' => array( $html ),
-				)
-			);
-		},
-		$block_content
-	);
-}
-add_filter( 'render_block_core/post-content', 'lovecraft_blocks_quote_content', 10, 2 );
 
 
 /**
