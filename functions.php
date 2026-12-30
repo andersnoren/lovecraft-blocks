@@ -712,10 +712,10 @@ add_filter( 'render_block_core/site-title', 'lovecraft_blocks_site_title_tag', 1
 
 
 /**
- * Make the comment form title an H2, at the size of an H3.
+ * Make the comment form title an H2.
  *
  * WordPress renders it as an H3, which skips a level on posts without an H2 in the content and no comments yet. As an
- * H2, it sits at the same level as the comments title above it, and it keeps the size of the comments title.
+ * H2, it sits at the same level as the comments title above it, and it has the same size.
  *
  * @since Lovecraft Blocks 1.0
  *
@@ -723,7 +723,7 @@ add_filter( 'render_block_core/site-title', 'lovecraft_blocks_site_title_tag', 1
  * @return array The filtered comment form arguments.
  */
 function lovecraft_blocks_comment_form_title( $defaults ) {
-	$defaults['title_reply_before'] = '<h2 id="reply-title" class="comment-reply-title has-heading-3-font-size">';
+	$defaults['title_reply_before'] = '<h2 id="reply-title" class="comment-reply-title has-heading-2-font-size">';
 	$defaults['title_reply_after']  = '</h2>';
 	return $defaults;
 }
