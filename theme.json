@@ -1162,10 +1162,10 @@
 					}
 				},
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--heading)",
-					"fontSize": "var(--wp--preset--font-size--heading-3)",
-					"fontWeight": "500",
-					"letterSpacing": "-0.01em",
+					"fontFamily": "var(--wp--preset--font-family--accent)",
+					"fontSize": "clamp(24px, 1.5rem, 48px)",
+					"fontWeight": "600",
+					"letterSpacing": "-0.02em",
 					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" }
 				}
 			},
