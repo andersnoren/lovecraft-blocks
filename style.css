@@ -124,13 +124,9 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	font-weight: 400;
 }
 
-/* Keeps the date and the comments button at the top when the categories or the image caption need more than one row. */
+/* Keeps the comments button at the top when the categories need more than one row, and lines up the caption and the date. */
 :is(.lovecraft-blocks-post-top, .lovecraft-blocks-image-meta) > * {
 	align-self: first baseline;
-}
-
-.lovecraft-blocks-image-meta > .wp-block-group {
-	flex-shrink: 0;
 }
 
 .lovecraft-blocks-image-meta > p:empty {
