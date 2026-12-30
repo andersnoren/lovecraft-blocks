@@ -18,7 +18,7 @@
 		<div class="wp-block-columns alignwide" style="margin-top:0;margin-bottom:0">
 			<!-- wp:column {"width":"50%"} -->
 			<div class="wp-block-column" style="flex-basis:50%">
-				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Site title and tagline', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|60"},"dimensions":{"minHeight":"100%"},"@tablet":{"spacing":{"blockGap":"var:preset|spacing|20"}},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|10"}}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between"}} -->
+				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Site title and tagline', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|60"},"dimensions":{"minHeight":"100%"},"@tablet":{"spacing":{"blockGap":"var:preset|spacing|30"}},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|20"}}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between"}} -->
 				<div class="wp-block-group" style="min-height:100%">
 					<!-- wp:site-tagline {"style":{"typography":{"fontWeight":"400"}},"textColor":"contrast-3","fontSize":"heading-4"} /-->
 
