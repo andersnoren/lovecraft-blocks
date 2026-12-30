@@ -62,6 +62,29 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	margin-block-start: 0;
 }
 
+/* Fills the rounded corners of the header bar until the bar starts to stick: a strip behind its bottom edge that scrolls away with the page. */
+.wp-block-template-part:has(.lovecraft-blocks-header-bar)::after {
+	background-color: var(--wp--preset--color--base);
+	content: "";
+	display: block;
+	height: var(--wp--preset--border-radius--large);
+	margin: calc(-1 * var(--wp--preset--border-radius--large)) var(--wp--preset--spacing--page-frame) 0;
+}
+
+/* The bar has square corners on phones. */
+@media (max-width: 599px) {
+	.wp-block-template-part:has(.lovecraft-blocks-header-bar)::after {
+		content: none;
+	}
+}
+
+/* The site title and the menu need the space on tablets. Core's tablet setting stops at 782px. */
+@media (max-width: 1024px) {
+	.lovecraft-blocks-header-tagline {
+		display: none;
+	}
+}
+
 /* Evens out the length of the lines, so a title doesn't end with a single word on the last line. */
 :where(h1, h2, h3, h4, h5, h6, [class*="has-heading-"], .wp-block-post-title, .wp-block-site-title, .wp-block-pullquote p) {
 	text-wrap: balance;
