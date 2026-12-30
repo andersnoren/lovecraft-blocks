@@ -1367,7 +1367,7 @@
 			"heading": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
-					"fontWeight": "700",
+					"fontWeight": "600",
 					"letterSpacing": "-0.01em",
 					"lineHeight": "1.2"
 				}

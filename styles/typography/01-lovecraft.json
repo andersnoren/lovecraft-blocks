@@ -96,6 +96,11 @@
 					"fontWeight": "700"
 				}
 			},
+			"heading": {
+				"typography": {
+					"fontWeight": "700"
+				}
+			},
 			"label": {
 				"typography": {
 					"fontWeight": "700"
