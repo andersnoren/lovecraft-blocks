@@ -42,8 +42,9 @@
 	align-items: start;
 	column-gap: var(--wp--preset--spacing--50);
 	display: grid;
-	grid-template-columns: clamp(6rem, 30%, 8.25rem) 1fr;
+	grid-template-columns: clamp(6rem, 30%, 8.25rem) minmax(0, 1fr);
 	grid-template-rows: auto 1fr;
+	overflow-wrap: break-word;
 }
 
 .is-style-lovecraft-blocks-image-arrow .post-navigation-link__image {
