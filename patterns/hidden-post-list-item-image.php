@@ -8,7 +8,7 @@
  */
 
 ?>
-<!-- wp:group {"className":"is-style-lovecraft-blocks-card","style":{"border":{"radius":"0"},"color":{"background":"transparent"},"@mobile":{"color":{"background":"var:preset|color|base"},"spacing":{"padding":{"top":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin","bottom":"var:preset|spacing|60","left":"var:preset|spacing|body-margin"}}},"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"className":"is-style-lovecraft-blocks-card","style":{"border":{"radius":"0"},"color":{"background":"transparent"},"@mobile":{"color":{"background":"var:preset|color|base"},"spacing":{"padding":{"top":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin","bottom":"var:preset|spacing|80","left":"var:preset|spacing|body-margin"}}},"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-lovecraft-blocks-card has-background" style="border-radius:0;background-color:transparent">
 	<!-- wp:post-title {"metadata":{"name":"<?php echo esc_attr_x( 'Title for screen readers', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"screen-reader-text"} /-->
 
