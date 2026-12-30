@@ -1618,6 +1618,11 @@
 		},
 		{
 			"area": "uncategorized",
+			"name": "post-list-item-image",
+			"title": "Post List Item: Image"
+		},
+		{
+			"area": "uncategorized",
 			"name": "post-list-item-quote",
 			"title": "Post List Item: Quote"
 		}

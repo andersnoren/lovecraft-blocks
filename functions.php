@@ -596,8 +596,47 @@ function lovecraft_blocks_get_post_byline( $source_args, $block_instance ) {
 
 
 /**
+ * Get the caption of a post's featured image, or of the first image in the content if it doesn't have one.
+ *
+ * It's the image the Featured Image block shows when it's set to use the first image in the post.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param array    $source_args    The arguments of the binding.
+ * @param WP_Block $block_instance The block instance.
+ * @return string The caption, or an empty string.
+ */
+function lovecraft_blocks_get_post_image_caption( $source_args, $block_instance ) {
+	$post = get_post( $block_instance->context['postId'] ?? 0 );
+
+	if ( ! $post || post_password_required( $post ) ) {
+		return '';
+	}
+
+	if ( has_post_thumbnail( $post ) ) {
+		return (string) get_the_post_thumbnail_caption( $post );
+	}
+
+	// The first image, with the caption that follows it in an Image block or a caption shortcode.
+	if ( ! preg_match( '#<img\b[^>]*>(?:\s*</a>)?\s*(?:<figcaption\b[^>]*>(?P<block>.*?)</figcaption>|(?P<shortcode>[^\[<]*)\[/caption\])?#s', $post->post_content, $matches ) ) {
+		return '';
+	}
+
+	$caption = trim( $matches['shortcode'] ?? $matches['block'] ?? '' );
+
+	// Images without a caption in the post can have one in the media library.
+	if ( '' === $caption && preg_match( '/\bwp-image-(\d+)\b/', $matches[0], $image ) ) {
+		$caption = (string) wp_get_attachment_caption( (int) $image[1] );
+	}
+
+	return $caption;
+}
+
+
+/**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
- * is edited, the label on the post author's comments, and the author and date of a post as one sentence.
+ * is edited, the label on the post author's comments, the author and date of a post as one sentence, and the caption of the
+ * post's image.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -628,6 +667,15 @@ function lovecraft_blocks_register_block_bindings() {
 			'uses_context'       => array( 'postId', 'postType' ),
 		)
 	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/post-image-caption',
+		array(
+			'label'              => __( 'Caption of the post’s image', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_post_image_caption',
+			'uses_context'       => array( 'postId', 'postType' ),
+		)
+	);
 }
 add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
 
@@ -644,6 +692,7 @@ function lovecraft_blocks_enqueue_block_bindings_script() {
 		'copyright'          => lovecraft_blocks_get_copyright(),
 		'commentAuthorLabel' => lovecraft_blocks_get_comment_author_label_text(),
 		'dateFormat'         => get_option( 'date_format' ),
+		'imageCaption'       => _x( 'Image caption', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'postByline'         => array_merge(
 			lovecraft_blocks_get_post_byline_formats(),
 			array(
@@ -944,7 +993,7 @@ add_filter( 'render_block_core/paragraph', 'lovecraft_blocks_featured_label', 10
 /**
  * Use a separate template part for posts with a post format, if there is one, so it can be edited in the Site Editor.
  *
- * The template part's slug is post-list-item-{format}. The theme comes with one each for Aside and Quote, and users and
+ * The template part's slug is post-list-item-{format}. The theme has one each for Aside, Image and Quote, and users and
  * child themes can add their own for the other formats. They replace the Post List Item template part in lists of posts.
  *
  * Core has a function on this hook, at priority 10, that always returns null. This one has to run after it, and before
@@ -965,6 +1014,11 @@ function lovecraft_blocks_post_format_list_item( $pre_render, $parsed_block ) {
 	$format = get_post_format();
 
 	if ( ! $format ) {
+		return $pre_render;
+	}
+
+	// Image posts without an image to show look like all other posts.
+	if ( 'image' === $format && ( post_password_required() || ( ! has_post_thumbnail() && ! lovecraft_blocks_first_content_image( get_post(), 'thumbnail', array() ) ) ) ) {
 		return $pre_render;
 	}
 
@@ -992,6 +1046,45 @@ function lovecraft_blocks_post_format_list_item( $pre_render, $parsed_block ) {
 	);
 }
 add_filter( 'pre_render_block', 'lovecraft_blocks_post_format_list_item', 10, 2 );
+
+/**
+ * Show the quote in the Post List Item: Quote template part as a Pullquote block.
+ *
+ * Posts have their quote in a Quote block or a plain blockquote element. As a Pullquote block, it gets the styles for
+ * that block from theme.json, the block stylesheet and the global styles.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The filtered block content.
+ */
+function lovecraft_blocks_quote_content( $block_content, $block ) {
+
+	// Pullquote blocks are fine as they are, and quotes inside quotes are left alone.
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-quote-content' ) || str_contains( $block_content, 'wp-block-pullquote' ) || 1 !== substr_count( $block_content, '<blockquote' ) ) {
+		return $block_content;
+	}
+
+	return preg_replace_callback(
+		'#<blockquote\b[^>]*>(.*?)</blockquote>#s',
+		function ( $matches ) {
+			$html = '<figure class="wp-block-pullquote"><blockquote>' . $matches[1] . '</blockquote></figure>';
+
+			return render_block(
+				array(
+					'blockName'    => 'core/pullquote',
+					'attrs'        => array(),
+					'innerBlocks'  => array(),
+					'innerHTML'    => $html,
+					'innerContent' => array( $html ),
+				)
+			);
+		},
+		$block_content
+	);
+}
+add_filter( 'render_block_core/post-content', 'lovecraft_blocks_quote_content', 10, 2 );
 
 
 /**

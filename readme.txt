@@ -44,12 +44,13 @@ Block themes don’t have widget areas, so your Lovecraft widgets won’t show i
 In Lovecraft Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category also has more than a dozen ready-made sections for the sidebar and footer, from an About box and recent posts to tags, a featured post and a newsletter signup. The “Footer with topics, latest posts and latest comments” pattern has three columns, like Lovecraft’s Footer One, Two and Three.
 
 = Does Lovecraft Blocks support post formats? =
-Yes. The Aside and Quote formats have cards of their own, and you can add cards for the other formats. You set a post’s format under Format in the post settings in the editor. The formats change how posts look on the blog and archive pages:
+Yes. The Aside, Image and Quote formats have cards of their own, and you can add cards for the other formats. You set a post’s format under Format in the post settings in the editor. The formats change how posts look on the blog and archive pages:
 
 * Aside: the card shows the text without the title and the featured image. It’s meant for short notes.
+* Image: the card shows only the image, with its caption, the date and the comments below. The image is the post’s featured image, or the first image in the post if it doesn’t have one.
 * Quote: the card shows the quote in large, centered text, also without the title and the featured image.
 
-To change how the cards look, edit the template parts Post List Item: Aside and Post List Item: Quote in the Site Editor. The Site Editor shows the regular card for all posts in the list, but your site shows the right one for each format.
+To change how the cards look, edit the template parts Post List Item: Aside, Post List Item: Image and Post List Item: Quote in the Site Editor. The Site Editor shows the regular card for all posts in the list, but your site shows the right one for each format.
 
 Posts with the other formats look like all other posts. To give a format its own card, create a template part in the Site Editor and name it Post List Item, followed by the name of the format in English, like Post List Item: Link. Your site uses it for all posts with that format.
 

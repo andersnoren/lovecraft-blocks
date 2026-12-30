@@ -14,9 +14,7 @@
 	<div class="wp-block-group alignfull has-base-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 		<!-- wp:post-title {"metadata":{"name":"<?php echo esc_attr_x( 'Title for screen readers', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"screen-reader-text"} /-->
 
-		<!-- wp:icon {"icon":"lovecraft-blocks/quote","align":"center","style":{"dimensions":{"width":"32px"},"spacing":{"margin":{"top":"0"}}}} /-->
-
-		<!-- wp:post-content {"align":"full","style":{"css":"text-align: center; & > blockquote { background: none; font-size: var(--wp--preset--font-size--x-large); letter-spacing: -0.015em; line-height: 1.35; padding: 0; } & > blockquote p { font-style: italic; margin: 0; text-wrap: balance; } & > blockquote p + p { margin-top: 0.5em; } & > blockquote cite { display: block; margin-top: var(--wp--preset--spacing--40); }"},"layout":{"type":"constrained"}} /-->
+		<!-- wp:post-content {"align":"full","className":"lovecraft-blocks-quote-content","style":{"css":"text-align: center;","spacing":{"margin":{"top":"0"}}},"layout":{"type":"constrained"}} /-->
 
 		<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Post meta', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-post-meta","style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"top":"var:preset|spacing|60"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontStyle":"normal","fontWeight":"500"}},"textColor":"contrast-3","fontSize":"small","fontFamily":"accent","layout":{"type":"flex","justifyContent":"center"}} -->
 		<div class="wp-block-group lovecraft-blocks-post-meta has-contrast-3-color has-text-color has-link-color has-small-font-size has-accent-font-family" style="margin-top:var(--wp--preset--spacing--60);font-style:normal;font-weight:500">

@@ -60,4 +60,21 @@
 			return values;
 		},
 	} );
+
+	// Shows the caption of the featured image, or the words "Image caption" if there isn't one.
+	wp.blocks.registerBlockBindingsSource( {
+		name: 'lovecraft-blocks/post-image-caption',
+		getValues: function ( args ) {
+			var values = {};
+			var context = args.context || {};
+			var post = context.postId && context.postType ? args.select( 'core' ).getEditedEntityRecord( 'postType', context.postType, context.postId ) : null;
+			var image = post && post.featured_media ? args.select( 'core' ).getEntityRecord( 'postType', 'attachment', post.featured_media ) : null;
+			var caption = image && image.caption ? image.caption.raw : '';
+
+			Object.keys( args.bindings ).forEach( function ( attribute ) {
+				values[ attribute ] = caption || ( window.lovecraftBlocksBindings ? window.lovecraftBlocksBindings.imageCaption : '' );
+			} );
+			return values;
+		},
+	} );
 } )();
