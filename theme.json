@@ -481,7 +481,7 @@
 					"radius": "var(--wp--preset--border-radius--medium)"
 				},
 				"color": {
-					"background": "var(--wp--preset--color--base-2)",
+					"background": "color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, transparent)",
 					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"spacing": {
@@ -1051,7 +1051,7 @@
 					"radius": "var(--wp--preset--border-radius--medium)"
 				},
 				"color": {
-					"background": "var(--wp--preset--color--base-2)"
+					"background": "color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, transparent)"
 				},
 				"spacing": {
 					"margin": {
@@ -1611,6 +1611,16 @@
 			"area": "uncategorized",
 			"name": "post-list-item",
 			"title": "Post List Item"
+		},
+		{
+			"area": "uncategorized",
+			"name": "post-list-item-aside",
+			"title": "Post List Item: Aside"
+		},
+		{
+			"area": "uncategorized",
+			"name": "post-list-item-quote",
+			"title": "Post List Item: Quote"
 		}
 	],
 	"customTemplates": [

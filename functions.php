@@ -18,7 +18,7 @@ function lovecraft_blocks_setup() {
 	add_editor_style( array( 'style.css' ) );
 
 	// Aside is from Lovecraft, so posts that use it keep their format.
-	add_theme_support( 'post-formats', array( 'aside', 'quote', 'video' ) );
+	add_theme_support( 'post-formats', array( 'aside', 'audio', 'chat', 'gallery', 'image', 'link', 'quote', 'status', 'video' ) );
 }
 add_action( 'after_setup_theme', 'lovecraft_blocks_setup' );
 
@@ -794,8 +794,7 @@ add_filter( 'the_content_more_link', 'lovecraft_blocks_more_link', 10, 2 );
 /**
  * Keep track of whether blocks are rendered inside the Post List Item template part.
  *
- * The part holds each post on the blog, archives and search results. Posts with the aside, quote
- * and video formats show their content there without a featured image or a visible title.
+ * The part holds each post on the blog and archives, except those with a format that has a part of its own.
  *
  * @since Lovecraft Blocks 1.0
  *
@@ -819,12 +818,12 @@ function lovecraft_blocks_post_list_item_depth( $change = 0 ) {
  * @return string|null The unchanged pre-rendered content.
  */
 function lovecraft_blocks_post_list_item_start( $pre_render, $parsed_block ) {
-	if ( 'core/template-part' === $parsed_block['blockName'] && isset( $parsed_block['attrs']['slug'] ) && 'post-list-item' === $parsed_block['attrs']['slug'] ) {
+	if ( null === $pre_render && 'core/template-part' === $parsed_block['blockName'] && isset( $parsed_block['attrs']['slug'] ) && 'post-list-item' === $parsed_block['attrs']['slug'] ) {
 		lovecraft_blocks_post_list_item_depth( 1 );
 	}
 	return $pre_render;
 }
-add_filter( 'pre_render_block', 'lovecraft_blocks_post_list_item_start', 10, 2 );
+add_filter( 'pre_render_block', 'lovecraft_blocks_post_list_item_start', 11, 2 );
 
 /**
  * Note when the Post List Item template part is done rendering.
@@ -864,70 +863,56 @@ function lovecraft_blocks_featured_label( $block_content, $block ) {
 add_filter( 'render_block_core/paragraph', 'lovecraft_blocks_featured_label', 10, 2 );
 
 /**
- * Whether a post in a Post List Item part has one of the formats that are shown without a title and image. If so,
- * the stylesheet for these formats is loaded too.
+ * Use a separate template part for posts with a post format, if there is one, so it can be edited in the Site Editor.
+ *
+ * The template part's slug is post-list-item-{format}. The theme comes with one each for Aside and Quote, and users and
+ * child themes can add their own for the other formats. They replace the Post List Item template part in lists of posts.
+ *
+ * Core has a function on this hook, at priority 10, that always returns null. This one has to run after it, and before
+ * lovecraft_blocks_post_list_item_start(), which skips posts that are already rendered.
  *
  * @since Lovecraft Blocks 1.0
  *
- * @param WP_Block $instance The block instance.
- * @return bool True for aside, quote and video posts inside the part.
+ * @param string|null $pre_render   The pre-rendered content, or null to render the block as usual.
+ * @param array       $parsed_block The parsed block.
+ * @return string|null The rendered template part for the format, or the unchanged value.
  */
-function lovecraft_blocks_is_format_in_post_list( $instance ) {
-	if ( ! lovecraft_blocks_post_list_item_depth() || empty( $instance->context['postId'] ) ) {
-		return false;
-	}
-	if ( ! in_array( get_post_format( $instance->context['postId'] ), array( 'aside', 'quote', 'video' ), true ) ) {
-		return false;
+function lovecraft_blocks_post_format_list_item( $pre_render, $parsed_block ) {
+
+	if ( null !== $pre_render || 'core/template-part' !== $parsed_block['blockName'] || 'post-list-item' !== ( $parsed_block['attrs']['slug'] ?? '' ) ) {
+		return $pre_render;
 	}
 
-	// Block templates render before wp_head, so the stylesheet still loads in the head.
-	wp_enqueue_style( 'lovecraft-blocks-post-formats', get_template_directory_uri() . '/assets/css/post-formats.css', array(), wp_get_theme( get_template() )->get( 'Version' ) );
+	$format = get_post_format();
 
-	return true;
-}
-
-/**
- * Hide the title of aside, quote and video posts in post lists, but keep it for screen readers.
- *
- * The title keeps its heading level, without the link, so every post in the list still has a heading.
- *
- * @since Lovecraft Blocks 1.0
- *
- * @param string   $block_content The block content.
- * @param array    $block         The full block, including name and attributes.
- * @param WP_Block $instance      The block instance.
- * @return string The filtered block content.
- */
-function lovecraft_blocks_post_format_title( $block_content, $block, $instance ) {
-	if ( '' === $block_content || ! lovecraft_blocks_is_format_in_post_list( $instance ) ) {
-		return $block_content;
+	if ( ! $format ) {
+		return $pre_render;
 	}
 
-	$level = isset( $block['attrs']['level'] ) ? (int) $block['attrs']['level'] : 2;
-	$tag   = 0 === $level ? 'p' : 'h' . min( 6, max( 1, $level ) );
+	// Formats without a template part of their own look like all other posts.
+	static $has_part = array();
 
-	return sprintf(
-		'<%1$s class="wp-block-post-title screen-reader-text">%2$s</%1$s>',
-		$tag,
-		esc_html( wp_strip_all_tags( get_the_title( $instance->context['postId'] ) ) )
+	$slug = 'post-list-item-' . $format;
+
+	if ( ! isset( $has_part[ $slug ] ) ) {
+		$has_part[ $slug ] = (bool) get_block_template( get_stylesheet() . '//' . $slug, 'wp_template_part' );
+	}
+
+	if ( ! $has_part[ $slug ] ) {
+		return $pre_render;
+	}
+
+	return render_block(
+		array(
+			'blockName'    => 'core/template-part',
+			'attrs'        => array( 'slug' => $slug ),
+			'innerBlocks'  => array(),
+			'innerHTML'    => '',
+			'innerContent' => array(),
+		)
 	);
 }
-add_filter( 'render_block_core/post-title', 'lovecraft_blocks_post_format_title', 10, 3 );
-
-/**
- * Leave out the featured image of aside, quote and video posts in post lists.
- *
- * @since Lovecraft Blocks 1.0
- *
- * @param string   $block_content The block content.
- * @param array    $block         The full block, including name and attributes.
- * @param WP_Block $instance      The block instance.
- * @return string The filtered block content.
- */
-function lovecraft_blocks_post_format_featured_image( $block_content, $block, $instance ) {
-	return lovecraft_blocks_is_format_in_post_list( $instance ) ? '' : $block_content;
-}
-add_filter( 'render_block_core/post-featured-image', 'lovecraft_blocks_post_format_featured_image', 10, 3 );
+add_filter( 'pre_render_block', 'lovecraft_blocks_post_format_list_item', 10, 2 );
 
 
 /**
