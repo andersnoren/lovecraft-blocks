@@ -212,7 +212,7 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 			}
 
 			$border = function_exists( 'get_block_core_post_featured_image_border_attributes' ) ? get_block_core_post_featured_image_border_attributes( $attributes ) : array();
-			$styles = array( $border['style'] ?? '' );
+			$styles = array();
 
 			if ( ! empty( $attributes['aspectRatio'] ) && 'auto' !== $attributes['aspectRatio'] ) {
 				$styles[] = 'aspect-ratio:' . $attributes['aspectRatio'];
@@ -227,9 +227,16 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 			$wrapper_attributes = get_block_wrapper_attributes(
 				array(
 					'aria-hidden' => 'true',
-					'class'       => trim( 'is-placeholder ' . ( $border['class'] ?? '' ) ),
+					'class'       => 'is-placeholder',
 					'style'       => safecss_filter_attr( implode( ';', array_filter( $styles ) ) ),
 				)
+			);
+
+			// The block's border settings also apply to its overlay element, including those for phones and tablets.
+			$box = sprintf(
+				'<span class="%1$s" style="%2$s"></span>',
+				esc_attr( trim( 'wp-block-post-featured-image__overlay ' . ( $border['class'] ?? '' ) ) ),
+				esc_attr( safecss_filter_attr( $border['style'] ?? '' ) )
 			);
 
 			// Link the placeholder like the image, but leave it out of the tab order and to screen readers, since the
@@ -245,7 +252,7 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 				);
 			}
 
-			return "<figure {$wrapper_attributes}>{$link}</figure>";
+			return "<figure {$wrapper_attributes}>{$box}{$link}</figure>";
 		};
 
 		return $args;

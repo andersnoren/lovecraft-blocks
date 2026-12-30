@@ -71,6 +71,16 @@
 /* Posts without images. It's inside the link, and shouldn't follow its hover color. */
 .is-style-lovecraft-blocks-image-arrow .post-navigation-link__image:empty {
 	background-color: color-mix(in srgb, var(--wp--preset--color--contrast) 10%, transparent);
+	position: relative;
+}
+
+.is-style-lovecraft-blocks-image-arrow .post-navigation-link__image:empty::before {
+	background-color: var(--wp--preset--color--contrast);
+	content: "";
+	inset: 0;
+	mask: url(../../icons/placeholder.svg) center / min(40%, 2rem) no-repeat;
+	opacity: .25;
+	position: absolute;
 }
 
 .is-style-lovecraft-blocks-image-arrow > a:is(:hover, :focus-visible) {
