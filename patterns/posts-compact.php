@@ -65,5 +65,13 @@
 
 		<!-- wp:query-pagination-next /-->
 	<!-- /wp:query-pagination -->
+
+	<!-- wp:query-no-results -->
+		<!-- wp:paragraph {"fontSize":"medium"} -->
+		<p class="has-medium-font-size"><?php echo esc_html_x( 'No results. Try again, would you kindly?', 'Message when a search finds nothing', 'lovecraft-blocks' ); ?></p>
+		<!-- /wp:paragraph -->
+
+		<!-- wp:search {"label":"<?php echo esc_attr_x( 'Search', 'Search form label', 'lovecraft-blocks' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr_x( 'Search…', 'Search form placeholder', 'lovecraft-blocks' ); ?>","buttonText":"<?php echo esc_attr_x( 'Search', 'Search button text', 'lovecraft-blocks' ); ?>","buttonPosition":"button-inside","buttonUseIcon":true} /-->
+	<!-- /wp:query-no-results -->
 </div>
 <!-- /wp:query -->

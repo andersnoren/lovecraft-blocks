@@ -3,7 +3,7 @@
  * Title: Pages Full Width
  * Slug: lovecraft-blocks/hidden-page-full-width
  * Template Types: page
- * Description: A page without the sidebar, with the title and content at the wide width.
+ * Description: A page without the sidebar, with the title and content almost as wide as the card.
  * Inserter: no
  *
  * @package Lovecraft_Blocks
@@ -12,22 +12,22 @@
 ?>
 <!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
 
-<!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"margin":{"top":"var:preset|spacing|90","bottom":"var:preset|spacing|90"}}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--wide-size)"}} -->
-<main class="wp-block-group alignfull" style="margin-top:var(--wp--preset--spacing--90);margin-bottom:var(--wp--preset--spacing--90)">
-	<!-- wp:post-featured-image {"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|80"}}}} /-->
+<!-- wp:template-part {"slug":"post-header-image","area":"post-header-image"} /-->
 
-	<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|80"}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--wide-size)"}} -->
-	<div class="wp-block-group alignfull">
-		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained","contentSize":"var(--wp--style--global--wide-size)"}} -->
-		<div class="wp-block-group">
+<!-- wp:group {"align":"full","style":{"spacing":{"margin":{"top":"0","bottom":"var:preset|spacing|90"}},"@mobile":{"spacing":{"padding":{"left":"0","right":"0"}}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--90)">
+	<!-- wp:group {"tagName":"main","align":"wide","className":"is-style-lovecraft-blocks-card","style":{"spacing":{"blockGap":"0","margin":{"top":"-60px"}},"@mobile":{"spacing":{"margin":{"top":"0"}}}},"layout":{"type":"default"}} -->
+	<main class="wp-block-group alignwide is-style-lovecraft-blocks-card" style="margin-top:-60px">
+		<!-- wp:group {"align":"full","style":{"spacing":{"blockGap":"var:preset|spacing|80","padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}},"@mobile":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"}}}},"layout":{"type":"constrained","contentSize":"960px"}} -->
+		<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 			<!-- wp:post-title {"level":1} /-->
+
+			<!-- wp:post-content {"align":"full","layout":{"type":"constrained","contentSize":"960px"}} /-->
 		</div>
 		<!-- /wp:group -->
-
-		<!-- wp:post-content {"align":"full","layout":{"type":"constrained","contentSize":"var(--wp--style--global--wide-size)"}} /-->
-	</div>
+	</main>
 	<!-- /wp:group -->
-</main>
+</div>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->
