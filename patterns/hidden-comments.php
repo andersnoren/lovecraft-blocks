@@ -10,7 +10,7 @@
 ?>
 <!-- wp:comments {"align":"full","className":"wp-block-comments-query-loop","style":{"spacing":{"margin":{"top":"-1px"}}}} -->
 <div class="wp-block-comments alignfull wp-block-comments-query-loop" style="margin-top:-1px">
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Comment list', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"align":"full","className":"lovecraft-blocks-comment-list","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
+	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Comment list', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"align":"full","className":"lovecraft-blocks-comment-list","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}},"@mobile":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group alignfull lovecraft-blocks-comment-list" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 		<!-- wp:comments-title {"showPostTitle":false,"fontSize":"heading-2"} /-->
 
@@ -64,7 +64,7 @@
 	</div>
 	<!-- /wp:group -->
 
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Comment form', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"align":"full","className":"lovecraft-blocks-comment-form","style":{"border":{"top":{"color":"var:preset|color|contrast-5","width":"1px","style":"solid"}},"spacing":{"padding":{"top":"var:preset|spacing|80"},"margin":{"top":"0"}}},"layout":{"type":"constrained"}} -->
+	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Comment form', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"align":"full","className":"lovecraft-blocks-comment-form","style":{"border":{"top":{"color":"var:preset|color|contrast-5","width":"1px","style":"solid"}},"spacing":{"padding":{"top":"var:preset|spacing|80"},"margin":{"top":"0"}},"@mobile":{"spacing":{"padding":{"top":"var:preset|spacing|70"}}}},"layout":{"type":"constrained"}} -->
 	<div class="wp-block-group alignfull lovecraft-blocks-comment-form" style="border-top-color:var(--wp--preset--color--contrast-5);border-top-style:solid;border-top-width:1px;margin-top:0;padding-top:var(--wp--preset--spacing--80)">
 		<!-- wp:post-comments-form /-->
 	</div>
