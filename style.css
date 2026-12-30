@@ -62,6 +62,11 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	margin-block-start: 0;
 }
 
+/* Evens out the length of the lines, so a title doesn't end with a single word on the last line. */
+:where(h1, h2, h3, h4, h5, h6, [class*="has-heading-"], .wp-block-site-title, .wp-block-pullquote p) {
+	text-wrap: balance;
+}
+
 /* :where() keeps these below line heights set on blocks. */
 :where(.has-large-font-size) {
 	line-height: 1.4;
