@@ -518,6 +518,35 @@ add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
 
 
 /**
+ * Link the bookmark on sticky posts to the post, since the Icon block has no link setting.
+ *
+ * The link isn't in the tab order, because the title of the post links to the same place.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string   $block_content The block content.
+ * @param array    $block         The full block, including name and attributes.
+ * @param WP_Block $instance      The block instance.
+ * @return string The block content, with a link around the icon if it's a bookmark.
+ */
+function lovecraft_blocks_link_sticky_post_icon( $block_content, $block, $instance ) {
+	$source  = $block['attrs']['metadata']['bindings']['icon']['source'] ?? '';
+	$post_id = $instance->context['postId'] ?? 0;
+
+	if ( 'lovecraft-blocks/sticky-post' !== $source || ! $post_id ) {
+		return $block_content;
+	}
+
+	return str_replace(
+		array( '<svg', '</svg>' ),
+		array( '<a href="' . esc_url( get_permalink( $post_id ) ) . '" tabindex="-1"><svg', '</svg></a>' ),
+		$block_content
+	);
+}
+add_filter( 'render_block_core/icon', 'lovecraft_blocks_link_sticky_post_icon', 10, 3 );
+
+
+/**
  * Enqueue the script that shows the theme's block bindings values in the editor.
  *
  * @since Lovecraft Blocks 1.0

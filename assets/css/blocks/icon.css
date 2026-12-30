@@ -13,3 +13,19 @@
 	top: -1px;
 	z-index: 1;
 }
+
+/* With a link, the icon slides down on hover. The shadow fills the gap above it, so it looks like it gets longer. */
+.wp-block-icon.is-style-lovecraft-blocks-icon-corner a {
+	display: block;
+}
+
+.wp-block-icon.is-style-lovecraft-blocks-icon-corner a:hover svg {
+	box-shadow: 0 -3px currentColor;
+	translate: 0 3px;
+}
+
+@media ( prefers-reduced-motion: no-preference ) {
+	.wp-block-icon.is-style-lovecraft-blocks-icon-corner a svg {
+		transition: box-shadow .2s ease-in-out, translate .2s ease-in-out;
+	}
+}
