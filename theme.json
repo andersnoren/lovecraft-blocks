@@ -205,20 +205,20 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Public Sans",
+							"fontFamily": "Hanken Grotesk",
 							"fontStyle": "normal",
 							"fontWeight": "100 900",
-							"src": ["file:./assets/fonts/public-sans/public-sans.woff2"]
+							"src": ["file:./assets/fonts/hanken-grotesk/hanken-grotesk.woff2"]
 						},
 						{
-							"fontFamily": "Public Sans",
+							"fontFamily": "Hanken Grotesk",
 							"fontStyle": "italic",
 							"fontWeight": "100 900",
-							"src": ["file:./assets/fonts/public-sans/public-sans-italic.woff2"]
+							"src": ["file:./assets/fonts/hanken-grotesk/hanken-grotesk-italic.woff2"]
 						}
 					],
-					"fontFamily": "\"Public Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
-					"name": "Public Sans",
+					"fontFamily": "\"Hanken Grotesk\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif",
+					"name": "Hanken Grotesk",
 					"slug": "accent"
 				}
 			],
@@ -712,7 +712,7 @@
 			},
 			"core/list": {
 				"typography": {
-					"letterSpacing": "-0.01em"
+					"letterSpacing": "-0.005em"
 				}
 			},
 			"core/media-text": {
@@ -742,7 +742,7 @@
 			},
 			"core/paragraph": {
 				"typography": {
-					"letterSpacing": "-0.01em"
+					"letterSpacing": "-0.005em"
 				}
 			},
 			"core/playlist": {
@@ -848,7 +848,7 @@
 			"core/post-excerpt": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--medium)",
-					"letterSpacing": "-0.01em"
+					"letterSpacing": "-0.005em"
 				}
 			},
 			"core/post-featured-image": {
@@ -1096,7 +1096,7 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--medium)",
-					"letterSpacing": "-0.01em",
+					"letterSpacing": "-0.005em",
 					"textAlign": "center"
 				}
 			},
