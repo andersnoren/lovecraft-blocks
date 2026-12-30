@@ -19,7 +19,7 @@
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|80","left":"var:preset|spacing|80"},"margin":{"top":"0","bottom":"0"}}}} -->
 	<div class="wp-block-columns alignwide" style="margin-top:0;margin-bottom:0"><!-- wp:column {"width":""} -->
 		<div class="wp-block-column">
-			<!-- wp:group {"tagName":"main","className":"is-style-lovecraft-blocks-card","style":{"color":{"background":"transparent"},"spacing":{"blockGap":"0","margin":{"top":"-96px"}},"@tablet":{"spacing":{"margin":{"top":"-48px"}}},"@mobile":{"spacing":{"margin":{"top":"-32px"}}}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"tagName":"main","className":"is-style-lovecraft-blocks-card","style":{"color":{"background":"transparent"},"spacing":{"blockGap":"0","margin":{"top":"-96px"}},"@tablet":{"spacing":{"margin":{"top":"-48px"}}},"@mobile":{"spacing":{"margin":{"top":"var:preset|spacing|20"}}}},"layout":{"type":"default"}} -->
 			<main class="wp-block-group is-style-lovecraft-blocks-card has-background" style="background-color:transparent;margin-top:-96px">
 				<!-- wp:post-featured-image {"style":{"border":{"radius":"0"}}} /-->
 
