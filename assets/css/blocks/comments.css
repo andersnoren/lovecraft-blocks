@@ -19,28 +19,52 @@
 .wp-block-comment-content > *:first-child { margin-top: 0; }
 .wp-block-comment-content > *:last-child { margin-bottom: 0; }
 
-/* BLOCK STYLE: Separate each comment with a border */
+/* SECTIONS */
 
-/* Indented with padding, so the line between comments stays full width. */
-
-/* Canceled by a negative margin in styles/blocks/comments-separated.json. */
-
-.is-style-lovecraft-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) {
-	--lovecraft-blocks-comment-parent-indent: var(--lovecraft-blocks-comment-indent, 0px);
+/* The list and the form are groups of their own, which are empty without comments, when comments are closed, and when
+   the form has moved to the comment that it replies to. */
+body:not(.editor-styles-wrapper) :is(.lovecraft-blocks-comment-list:not(:has(.wp-block-comment-template)), .lovecraft-blocks-comment-form:not(:has(.comment-respond))) {
+	display: none;
 }
 
-.is-style-lovecraft-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > ol {
-	--lovecraft-blocks-comment-indent: calc( var(--lovecraft-blocks-comment-parent-indent) + min( 2.75rem, 7.2vw ) );
-	padding-inline-start: 0;
+/* Without the form below it, the list ends the card, which has padding of its own. The padding is set on the block. */
+body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) > .lovecraft-blocks-comment-list {
+	padding-bottom: 0 !important;
 }
 
-.is-style-lovecraft-blocks-comments-separated li:where(:not(.wp-block-comment-content li)) > :first-child {
-	border-top: 1px solid var(--wp--preset--color--contrast-5);
-	padding-inline-start: var(--lovecraft-blocks-comment-indent, 0px);
-	padding-top: var(--wp--preset--spacing--60);
+/* POST AUTHOR */
+
+/* A badge on the avatar. */
+.bypostauthor > :first-child .wp-block-avatar {
+	position: relative;
 }
 
-.is-style-lovecraft-blocks-comments-separated > li:first-child > :first-child {
-	border-top: none;
-	padding-top: 0;
+.bypostauthor > :first-child .wp-block-avatar::before,
+.bypostauthor > :first-child .wp-block-avatar::after {
+	background-color: var(--wp--preset--color--accent-1);
+	border-radius: 50%;
+	content: "";
+	height: 22px;
+	inset-block-start: -4px;
+	inset-inline-start: -4px;
+	position: absolute;
+	width: 22px;
+}
+
+.bypostauthor > :first-child .wp-block-avatar::after {
+	background-color: var(--wp--preset--color--base);
+	border-radius: 0;
+	mask: url(../../icons/person.svg) center / 12px no-repeat;
+}
+
+@media (max-width: 599px) {
+	.bypostauthor > :first-child .wp-block-avatar::before,
+	.bypostauthor > :first-child .wp-block-avatar::after {
+		height: 18px;
+		width: 18px;
+	}
+
+	.bypostauthor > :first-child .wp-block-avatar::after {
+		mask-size: 10px;
+	}
 }

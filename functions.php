@@ -302,6 +302,7 @@ if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 			'bookmark'    => __( 'Bookmark', 'lovecraft-blocks' ),
 			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
 			'folder'      => __( 'Folder', 'lovecraft-blocks' ),
+			'person'      => __( 'Person', 'lovecraft-blocks' ),
 			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
 			'slash'       => __( 'Slash', 'lovecraft-blocks' ),
 		);
