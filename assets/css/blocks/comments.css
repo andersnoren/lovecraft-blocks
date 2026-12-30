@@ -40,10 +40,7 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) 
 	margin-right: clamp(-48px, 12px - 4.7vw, -36px) !important;
 }
 
-/* A ring around the post author's avatar, inside its size so the avatars stay aligned. */
+/* A red glow around the post author's avatar. */
 .bypostauthor > .wp-block-group .wp-block-avatar img {
-	background-color: var(--wp--preset--color--base);
-	border: 2px solid var(--wp--preset--color--accent-1);
-	box-sizing: border-box;
-	padding: 2px;
+	box-shadow: 0 0 .875rem color-mix(in srgb, var(--wp--preset--color--accent-1) 60%, transparent);
 }
