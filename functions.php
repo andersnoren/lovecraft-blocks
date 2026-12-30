@@ -349,7 +349,6 @@ if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 			'arrow-right' => __( 'Arrow right', 'lovecraft-blocks' ),
 			'arrow-up'    => __( 'Arrow up', 'lovecraft-blocks' ),
 			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
-			'folder'      => __( 'Folder', 'lovecraft-blocks' ),
 			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
 			'slash'       => __( 'Slash', 'lovecraft-blocks' ),
 		);

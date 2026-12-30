@@ -119,7 +119,7 @@ License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 Source: https://commons.wikimedia.org/wiki/File:Vr%C5%A1i%C4%8D_2014_(2).jpg
 
 Icons (assets/icons/)
-Slash, arrow, folder, comment and quotation mark icons, made by Anders Norén.
+Slash, arrow, comment and quotation mark icons, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Placeholder images (assets/images/placeholders/)
