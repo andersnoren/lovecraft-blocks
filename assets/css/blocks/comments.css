@@ -16,6 +16,11 @@
 	margin-top: var(--wp--preset--spacing--70) !important;
 }
 
+/* When it's the last thing in the list, the card's padding is enough. */
+.wp-block-comment-template .comment-respond:last-child:not(li:has(~ li) *) {
+	margin-bottom: 0 !important;
+}
+
 .wp-block-comment-content > *:first-child { margin-top: 0; }
 .wp-block-comment-content > *:last-child { margin-bottom: 0; }
 
@@ -28,7 +33,7 @@ body:not(.editor-styles-wrapper) :is(.lovecraft-blocks-comment-list:not(:has(.wp
 }
 
 /* Without the form below it, the list ends the card, which has padding of its own. The padding is set on the block. */
-body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(.comment-respond)) > .lovecraft-blocks-comment-list {
+body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(> .lovecraft-blocks-comment-form .comment-respond)) > .lovecraft-blocks-comment-list {
 	padding-bottom: 0 !important;
 }
 
