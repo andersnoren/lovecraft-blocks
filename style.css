@@ -140,6 +140,11 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	font-weight: 400;
 }
 
+/* Post types without categories have no labels. */
+.lovecraft-blocks-post-labels:not(:has(> *)) {
+	display: none;
+}
+
 /* When comments are closed, the Comments Link block outputs nothing. */
 .lovecraft-blocks-meta-comments:not(:has(.wp-block-post-comments-link)) {
 	display: none;

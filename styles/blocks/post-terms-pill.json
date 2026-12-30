@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Pill",
+	"slug": "lovecraft-blocks-post-terms-pill",
+	"blockTypes": [
+		"core/post-terms"
+	],
+	"styles": {
+		"elements": {
+			"link": {
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					},
+					"typography": {
+						"textDecoration": "none"
+					}
+				},
+				"border": {
+					"radius": "var(--wp--preset--border-radius--large)"
+				},
+				"color": {
+					"background": "color-mix(in srgb, var(--wp--preset--color--contrast-5) 50%, transparent)",
+					"text": "var(--wp--preset--color--contrast-2)"
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "0.125em",
+						"left": "0.875em",
+						"right": "0.875em",
+						"top": "0.125em"
+					}
+				},
+				"typography": {
+					"textDecoration": "none"
+				}
+			}
+		}
+	}
+}

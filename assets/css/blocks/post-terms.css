@@ -17,6 +17,18 @@
 	width: 1.25em;
 }
 
+/* BLOCK STYLE: Pill (styles/blocks/post-terms-pill.json) */
+
+.wp-block-post-terms.is-style-lovecraft-blocks-post-terms-pill {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var( --wp--preset--spacing--20 );
+}
+
+.is-style-lovecraft-blocks-post-terms-pill .wp-block-post-terms__separator {
+	display: none;
+}
+
 /* BLOCK STYLE: Style Links as Tags */
 
 /* The editor's placeholder when there is no post. */

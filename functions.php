@@ -348,7 +348,6 @@ if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 			'arrow-left'  => __( 'Arrow left', 'lovecraft-blocks' ),
 			'arrow-right' => __( 'Arrow right', 'lovecraft-blocks' ),
 			'arrow-up'    => __( 'Arrow up', 'lovecraft-blocks' ),
-			'bookmark'    => __( 'Bookmark', 'lovecraft-blocks' ),
 			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
 			'folder'      => __( 'Folder', 'lovecraft-blocks' ),
 			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
@@ -863,7 +862,7 @@ function lovecraft_blocks_post_list_item_end( $block_content, $block ) {
 add_filter( 'render_block_core/template-part', 'lovecraft_blocks_post_list_item_end', 10, 2 );
 
 /**
- * Show the "Featured" label in the post meta only on sticky posts in post lists.
+ * Show the "Featured" label above the title only on sticky posts in post lists.
  *
  * The label is always visible in the Site Editor, so it can be selected and edited.
  *
@@ -874,13 +873,13 @@ add_filter( 'render_block_core/template-part', 'lovecraft_blocks_post_list_item_
  * @return string The block content, or an empty string.
  */
 function lovecraft_blocks_featured_label( $block_content, $block ) {
-	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-meta-featured' ) ) {
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-featured-label' ) ) {
 		return $block_content;
 	}
 
 	return lovecraft_blocks_post_list_item_depth() && is_sticky( get_the_ID() ) ? $block_content : '';
 }
-add_filter( 'render_block_core/group', 'lovecraft_blocks_featured_label', 10, 2 );
+add_filter( 'render_block_core/paragraph', 'lovecraft_blocks_featured_label', 10, 2 );
 
 /**
  * Whether a post in a Post List Item part has one of the formats that are shown without a title and image. If so,

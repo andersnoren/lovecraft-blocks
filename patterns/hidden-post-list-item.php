@@ -16,6 +16,8 @@
 	<div class="wp-block-group alignfull has-base-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 		<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 		<div class="wp-block-group">
+			<!-- wp:pattern {"slug":"lovecraft-blocks/hidden-post-labels"} /-->
+
 			<!-- wp:post-title {"isLink":true,"fontSize":"heading-1"} /-->
 
 			<!-- wp:template-part {"slug":"post-meta"} /-->
