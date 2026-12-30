@@ -22,7 +22,7 @@
 				<div class="wp-block-group" style="min-height:100%">
 					<!-- wp:site-tagline {"style":{"typography":{"fontWeight":"400"}},"textColor":"contrast-3","fontSize":"heading-4"} /-->
 
-					<!-- wp:site-title {"level":0,"fitText":true,"style":{"typography":{"letterSpacing":"0","lineHeight":"1"},"spacing":{"margin":{"bottom":"0.475rem"}},"css":"text-box: trim-end cap alphabetic;"}} /-->
+					<!-- wp:site-title {"level":0,"style":{"typography":{"letterSpacing":"0","lineHeight":"1"},"spacing":{"margin":{"bottom":"0.475rem"}},"css":"text-box: trim-end cap alphabetic;"},"fontSize":"heading-1"} /-->
 				</div>
 				<!-- /wp:group -->
 			</div>
