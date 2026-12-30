@@ -152,6 +152,14 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/post-template',
+			array(
+				'name'  => 'lovecraft-blocks-posts-separated-clickable',
+				'label' => __( 'Separated, clickable items', 'lovecraft-blocks' ),
+			)
+		);
+
+		register_block_style(
 			array( 'core/archives', 'core/categories', 'core/page-list' ),
 			array(
 				'name'  => 'lovecraft-blocks-list-separated',

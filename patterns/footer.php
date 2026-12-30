@@ -1,10 +1,10 @@
 <?php
 /**
- * Title: Footer with topics, latest posts and latest comments
+ * Title: Footer with site title, topics and pages
  * Slug: lovecraft-blocks/footer
  * Categories: lovecraft-blocks, footer
  * Block Types: core/template-part/footer
- * Description: Three columns on a white background (the most used categories, latest posts and latest comments), with a credit line in a black bar below.
+ * Description: The site tagline and a large site title on a white background, next to the five most used categories and the first five pages, with a credit line in a black bar below.
  *
  * @package Lovecraft_Blocks
  */
@@ -16,21 +16,60 @@
 	<div class="wp-block-group has-contrast-2-color has-base-background-color has-text-color has-background has-link-color has-small-font-size has-accent-font-family" style="border-top-left-radius:var(--wp--preset--border-radius--large);border-top-right-radius:var(--wp--preset--border-radius--large);padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--body-margin);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--body-margin)">
 		<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|80","left":"var:preset|spacing|grid-gutter"},"margin":{"top":"0","bottom":"0"}}}} -->
 		<div class="wp-block-columns alignwide" style="margin-top:0;margin-bottom:0">
-			<!-- wp:column -->
-			<div class="wp-block-column">
-				<!-- wp:pattern {"slug":"lovecraft-blocks/widget-topics"} /-->
+			<!-- wp:column {"width":"50%"} -->
+			<div class="wp-block-column" style="flex-basis:50%">
+				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Site title and tagline', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|60"},"dimensions":{"minHeight":"100%"},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between"}} -->
+				<div class="wp-block-group" style="min-height:100%">
+					<!-- wp:site-tagline {"textColor":"contrast-3","fontSize":"x-large"} /-->
+
+					<!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"clamp(46px, 5vw, 72px)","letterSpacing":"-0.03em","lineHeight":"1"},"css":"max-width: 6.5em;"}} /-->
+				</div>
+				<!-- /wp:group -->
 			</div>
 			<!-- /wp:column -->
 
-			<!-- wp:column -->
-			<div class="wp-block-column">
-				<!-- wp:pattern {"slug":"lovecraft-blocks/widget-recent-posts"} /-->
+			<!-- wp:column {"width":"25%"} -->
+			<div class="wp-block-column" style="flex-basis:25%">
+				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Topics', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
+				<div class="wp-block-group">
+					<!-- wp:heading {"fontSize":"heading-4"} -->
+					<h2 class="wp-block-heading has-heading-4-font-size"><?php echo esc_html_x( 'Topics', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
+					<!-- /wp:heading -->
+
+					<!-- wp:terms-query {"termQuery":{"perPage":5,"taxonomy":"category","order":"desc","orderBy":"count","include":[],"hideEmpty":true,"showNested":false,"inherit":false}} -->
+					<div class="wp-block-terms-query">
+						<!-- wp:term-template {"className":"is-style-lovecraft-blocks-terms-separated-clickable"} -->
+							<!-- wp:group {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+							<div class="wp-block-group">
+								<!-- wp:term-name {"isLink":true} /-->
+								<!-- wp:term-count {"bracketType":"none","className":"is-style-lovecraft-blocks-term-count-pill"} /-->
+							</div>
+							<!-- /wp:group -->
+						<!-- /wp:term-template -->
+					</div>
+					<!-- /wp:terms-query -->
+				</div>
+				<!-- /wp:group -->
 			</div>
 			<!-- /wp:column -->
 
-			<!-- wp:column -->
-			<div class="wp-block-column">
-				<!-- wp:pattern {"slug":"lovecraft-blocks/widget-recent-comments"} /-->
+			<!-- wp:column {"width":"25%"} -->
+			<div class="wp-block-column" style="flex-basis:25%">
+				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Pages', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
+				<div class="wp-block-group">
+					<!-- wp:heading {"fontSize":"heading-4"} -->
+					<h2 class="wp-block-heading has-heading-4-font-size"><?php echo esc_html_x( 'Pages', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
+					<!-- /wp:heading -->
+
+					<!-- wp:query {"query":{"perPage":5,"pages":0,"offset":0,"postType":"page","order":"asc","orderBy":"menu_order","author":"","search":"","exclude":[],"sticky":"","inherit":false,"parents":[0]}} -->
+					<div class="wp-block-query">
+						<!-- wp:post-template {"className":"is-style-lovecraft-blocks-posts-separated-clickable","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
+							<!-- wp:post-title {"level":0,"isLink":true,"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} /-->
+						<!-- /wp:post-template -->
+					</div>
+					<!-- /wp:query -->
+				</div>
+				<!-- /wp:group -->
 			</div>
 			<!-- /wp:column -->
 		</div>
