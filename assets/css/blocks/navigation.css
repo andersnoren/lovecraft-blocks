@@ -20,7 +20,7 @@
 	width: .5em;
 }
 
-/* A filled triangle in place of the outlined arrow, centered on the cap height so it lines up in every font. */
+/* Centered on the cap height, so the arrow lines up in every font. */
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
 	color: var(--wp--preset--color--accent-1);
 	font: inherit;
@@ -34,8 +34,6 @@
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon svg {
-	background-color: currentColor;
-	clip-path: polygon( 16% 33%, 84% 33%, 50% 67% );
 	display: inline-block;
 	height: .9em;
 	margin-top: 0;

@@ -687,6 +687,11 @@ function lovecraft_blocks_more_link( $more_link, $more_link_text ) {
 		$more_link = preg_replace( '#(<span aria-label="[^"]*">).*?(</span>)#s', '${1}' . esc_html__( 'Continue reading', 'lovecraft-blocks' ) . '${2}', $more_link, 1 );
 	}
 
+	// WordPress only adds a paragraph around the link in posts without blocks. Without one, the link isn't aligned with the text.
+	if ( has_blocks() ) {
+		$more_link = '<p>' . $more_link . '</p>';
+	}
+
 	return $more_link;
 }
 add_filter( 'the_content_more_link', 'lovecraft_blocks_more_link', 10, 2 );
