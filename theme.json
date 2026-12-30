@@ -709,11 +709,6 @@
 					"lineHeight": "1.3"
 				}
 			},
-			"core/list": {
-				"typography": {
-					"letterSpacing": "-0.005em"
-				}
-			},
 			"core/media-text": {
 				"spacing": {
 					"margin": {
@@ -740,13 +735,7 @@
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--heading)",
-					"fontSize": "calc(17rem / 16)",
-					"letterSpacing": "-0.005em"
-				}
-			},
-			"core/paragraph": {
-				"typography": {
-					"letterSpacing": "-0.005em"
+					"fontSize": "calc(17rem / 16)"
 				}
 			},
 			"core/playlist": {
@@ -851,8 +840,7 @@
 			},
 			"core/post-excerpt": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--medium)",
-					"letterSpacing": "-0.005em"
+					"fontSize": "var(--wp--preset--font-size--medium)"
 				}
 			},
 			"core/post-featured-image": {
@@ -1098,7 +1086,6 @@
 					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--medium)",
 					"fontStyle": "italic",
-					"letterSpacing": "-0.005em",
 					"textAlign": "center"
 				}
 			},
@@ -1511,6 +1498,7 @@
 			"fontSize": "var(--wp--preset--font-size--small)",
 			"fontStyle": "normal",
 			"fontWeight": "400",
+			"letterSpacing": "-0.005em",
 			"lineHeight": "1.6"
 		}
 	},
