@@ -22,7 +22,7 @@
 
 /* Centered on the cap height, so the arrow lines up in every font. */
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
-	color: var(--wp--preset--color--accent-1);
+	color: color-mix( in srgb, currentColor 60%, transparent );
 	font: inherit;
 	height: auto;
 	margin-inline-start: .4em;
@@ -69,10 +69,6 @@
 	height: var(--wp--preset--spacing--40);
 	inset: auto 0 100%;
 	position: absolute;
-}
-
-.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-icon {
-	color: inherit;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
