@@ -7,6 +7,14 @@
 	margin-top: 0;
 }
 
+/* The Cancel reply link looks like the text below the title. */
+.wp-block-post-comments-form .comment-reply-title :where( small ) {
+	font-family: var( --wp--preset--font-family--accent );
+	font-size: var( --wp--preset--font-size--small );
+	font-weight: 400;
+	letter-spacing: -0.005em;
+}
+
 .comment-reply-title small:has(#cancel-comment-reply-link[style*="display:"][style*="none"]) {
 	display: none;
 }
