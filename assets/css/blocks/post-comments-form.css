@@ -39,7 +39,7 @@
 
 .wp-block-post-comments-form .comment-form > p:not( .comment-form-cookies-consent ) > label {
 	display: block;
-	margin-bottom: var( --wp--preset--spacing--20 );
+	margin-bottom: var( --wp--preset--spacing--10 );
 }
 
 /* Name and email side by side, when both are there. */

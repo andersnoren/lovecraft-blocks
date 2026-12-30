@@ -10,8 +10,8 @@
 /* BUTTON INSIDE */
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
-	background-color: var(--wp--preset--color--base);
-	border: 1px solid color-mix(in srgb, currentColor 59%, var(--wp--preset--color--base));
+	background-color: var(--lovecraft-blocks-field-background);
+	border: 1px solid transparent;
 	border-radius: var(--wp--preset--border-radius--medium);
 	padding: 4px;
 }
@@ -51,13 +51,6 @@
 .wp-block-search__button-inside .wp-block-search__inside-wrapper .wp-block-search__button:is(:hover, :focus-visible) {
 	background-color: color-mix( in srgb, var(--wp--preset--color--accent-1) 12%, transparent );
 	color: var(--wp--preset--color--accent-1);
-}
-
-/* BLOCK STYLE: No border */
-
-/* For fields on a background of another color. The border shows on focus, and in forced colors mode. */
-.is-style-lovecraft-blocks-search-no-border :is( .wp-block-search__inside-wrapper, .wp-block-search__input ):not( :focus-within ) {
-	border-color: transparent;
 }
 
 /* BLOCK STYLE: Navigation bar */

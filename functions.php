@@ -56,14 +56,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/search',
-			array(
-				'name'  => 'lovecraft-blocks-search-no-border',
-				'label' => __( 'No border', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/query-title',
 			array(
 				'name'  => 'lovecraft-blocks-line-below',

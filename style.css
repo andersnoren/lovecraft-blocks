@@ -189,6 +189,19 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
  * Inputs
  */
 
+/* Fields have no border until they get focus. They are gray on white, and white on all other backgrounds. */
+:root {
+	--lovecraft-blocks-field-background: var(--wp--preset--color--base);
+}
+
+:where(.has-background) {
+	--lovecraft-blocks-field-background: var(--wp--preset--color--base);
+}
+
+:where(.has-base-background-color, .is-style-lovecraft-blocks-card) {
+	--lovecraft-blocks-field-background: color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, var(--wp--preset--color--base));
+}
+
 /* The placeholder color is set in theme.json. Firefox also fades placeholders. */
 ::placeholder {
 	opacity: 1;
