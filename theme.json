@@ -170,6 +170,7 @@
 		"typography": {
 			"defaultFontSizes": false,
 			"fluid": {
+				"maxViewportWidth": "1280px",
 				"minViewportWidth": "402px"
 			},
 			"fontFamilies": [
@@ -289,10 +290,10 @@
 				{
 					"fluid": {
 						"min": "32px",
-						"max": "46px"
+						"max": "56px"
 					},
 					"name": "Heading 1",
-					"size": "46px",
+					"size": "56px",
 					"slug": "heading-1"
 				},
 				{
@@ -1320,7 +1321,8 @@
 				},
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--heading-1)",
-					"letterSpacing": "-0.025em"
+					"letterSpacing": "-0.025em",
+					"lineHeight": "1.1"
 				}
 			},
 			"h2": {
