@@ -22,11 +22,11 @@
 
 /* Centered on the cap height, so the arrow lines up in every font. */
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon {
-	color: color-mix( in srgb, currentColor 60%, transparent );
+	color: inherit;
 	font: inherit;
 	height: auto;
-	margin-inline-start: .4em;
-	width: .9em;
+	margin-inline-start: .25em;
+	width: .7em;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon::before {
@@ -35,12 +35,17 @@
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon svg {
 	display: inline-block;
-	height: .9em;
+	height: .7em;
 	margin-top: 0;
 	stroke-linecap: round;
 	stroke-linejoin: round;
-	vertical-align: calc( .5cap - .45em );
-	width: .9em;
+	vertical-align: calc( .5cap - .35em );
+	width: .7em;
+}
+
+/* Core's 1.5 is made for a larger icon. */
+.is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-icon path {
+	stroke-width: 1.9;
 }
 
 /* Sub menus: a card below the header bar, with its text in line with the item above it. */
