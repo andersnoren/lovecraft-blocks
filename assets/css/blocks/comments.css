@@ -50,21 +50,59 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(> .lovecraft-blocks
 	margin-right: clamp(-48px, 12px - 4.7vw, -36px) !important;
 }
 
+/* WIDTH */
+
+/* Long names and links wrap, instead of making the comment wider than the box around it. */
+.wp-block-comment-template .wp-block-group {
+	min-width: 0;
+}
+
 /* AUTHOR AND DATE */
 
 .lovecraft-blocks-comment-byline strong {
 	color: var(--wp--preset--color--contrast-2);
 	font-weight: 600;
+	overflow-wrap: anywhere;
 }
 
 .lovecraft-blocks-comment-byline strong a {
 	color: inherit;
 }
 
-/* One row each on phones, without the words between them. */
+/* On phones, the author and the label share the first row, and the date has the whole second row, so the label doesn't take
+   space from it. The words between the author and the date are left out. */
 @media (max-width: 599px) {
+	.wp-block-group:has(> .lovecraft-blocks-comment-byline) {
+		display: grid;
+		gap: 0;
+		grid-template-columns: auto minmax(0, 1fr) auto;
+	}
+
+	.wp-block-group:has(> .lovecraft-blocks-comment-byline) > .wp-block-avatar {
+		grid-row: span 2;
+		margin-inline-end: var(--wp--preset--spacing--30);
+	}
+
+	.lovecraft-blocks-comment-author-label {
+		margin-inline-start: var(--wp--preset--spacing--30);
+	}
+
+	.lovecraft-blocks-comment-byline {
+		display: contents;
+	}
+
 	.lovecraft-blocks-comment-byline strong {
-		display: block;
+		grid-column: 2;
+	}
+
+	.lovecraft-blocks-comment-byline > a {
+		grid-column: 2 / -1;
+		grid-row: 2;
+	}
+
+	/* Dates stay on one line (see style.css), but have to wrap in the narrowest replies. */
+	.lovecraft-blocks-comment-byline time {
+		white-space: normal;
 	}
 
 	.lovecraft-blocks-comment-byline-text {
