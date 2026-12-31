@@ -58,9 +58,10 @@
 /* A button-only Search block whose field opens in a band below the bar. */
 
 .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar {
+	--lovecraft-blocks-search-band-gap: var( --wp--preset--spacing--10 );
 	--lovecraft-blocks-search-band-padding: var( --wp--preset--spacing--50 );
 	--lovecraft-blocks-search-field-height: 3rem;
-	--lovecraft-blocks-search-band-height: calc( var( --lovecraft-blocks-search-field-height ) + 2 * var( --lovecraft-blocks-search-band-padding ) );
+	--lovecraft-blocks-search-band-height: calc( var( --lovecraft-blocks-search-band-gap ) + var( --lovecraft-blocks-search-field-height ) + var( --lovecraft-blocks-search-band-padding ) );
 }
 
 .wp-block-group:has( > .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar ) {
@@ -86,7 +87,6 @@
 
 .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar::after {
 	background-color: inherit;
-	background-image: linear-gradient( color-mix( in srgb, currentColor 6%, transparent ), color-mix( in srgb, currentColor 6%, transparent ) );
 	content: "";
 	height: var( --lovecraft-blocks-search-band-height );
 	left: calc( 50% - 50vw );
@@ -98,13 +98,11 @@
 }
 
 .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__input {
-	background-color: var( --wp--preset--color--base );
 	box-sizing: border-box;
-	color: var( --wp--preset--color--contrast-2 );
 	height: var( --lovecraft-blocks-search-field-height );
 	left: 0;
 	position: absolute;
-	top: calc( 100% + var( --lovecraft-blocks-search-band-padding ) );
+	top: calc( 100% + var( --lovecraft-blocks-search-band-gap ) );
 	transition: none;
 	width: 100%;
 	z-index: 11;
@@ -132,9 +130,8 @@
 	}
 }
 
-/* The button has the outline. A darker border marks the field. */
+/* The field has a tabindex, so it would get the outline of buttons too. Like other fields, it has a ring from theme.json. */
 .wp-block-search.is-style-lovecraft-blocks-search-navigation-bar .wp-block-search__input:focus-visible {
-	border-color: var( --wp--preset--color--contrast-2 );
 	outline: none;
 }
 
