@@ -671,9 +671,56 @@ function lovecraft_blocks_get_post_image_caption( $source_args, $block_instance 
 
 
 /**
+ * Get the type of archive for the label above the archive title, like "Category" or "Month".
+ *
+ * It's the prefix of the archive title, without the colon, so it follows the site's language and changes made with the
+ * get_the_archive_title_prefix filter. Archives without a prefix don't have a label.
+ *
+ * @since Lovecraft Blocks 1.0
+ * @return string
+ */
+function lovecraft_blocks_get_archive_label() {
+	if ( ! is_archive() ) {
+		return '';
+	}
+
+	$label = '';
+	$save  = function ( $prefix ) use ( &$label ) {
+		$label = (string) $prefix;
+		return $prefix;
+	};
+
+	add_filter( 'get_the_archive_title_prefix', $save, PHP_INT_MAX );
+	get_the_archive_title();
+	remove_filter( 'get_the_archive_title_prefix', $save, PHP_INT_MAX );
+
+	// Some languages have a space before the colon.
+	return (string) preg_replace( '/(?:\s|&nbsp;)*[:\x{FF1A}]\s*$/u', '', $label );
+}
+
+
+/**
+ * Get the search term for the title of the search results, in quotation marks.
+ *
+ * @since Lovecraft Blocks 1.0
+ * @return string
+ */
+function lovecraft_blocks_get_search_term() {
+	$search_term = get_search_query();
+
+	if ( '' === trim( $search_term ) ) {
+		return __( 'All posts', 'lovecraft-blocks' );
+	}
+
+	/* translators: %s: The search term. */
+	return sprintf( _x( '“%s”', 'Search term', 'lovecraft-blocks' ), $search_term );
+}
+
+
+/**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
- * is edited, the label on the post author's comments, the author and date of a post as one sentence, and the caption of the
- * post's image.
+ * is edited, the label on the post author's comments, the author and date of a post as one sentence, the caption of the
+ * post's image, the type of archive and the search term.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -713,6 +760,22 @@ function lovecraft_blocks_register_block_bindings() {
 			'uses_context'       => array( 'postId', 'postType' ),
 		)
 	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/archive-label',
+		array(
+			'label'              => __( 'Type of archive', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_archive_label',
+		)
+	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/search-term',
+		array(
+			'label'              => __( 'Search term', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_search_term',
+		)
+	);
 }
 add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
 
@@ -726,10 +789,12 @@ add_action( 'init', 'lovecraft_blocks_register_block_bindings' );
 function lovecraft_blocks_enqueue_block_bindings_script() {
 	wp_enqueue_script( 'lovecraft-blocks-block-bindings', get_template_directory_uri() . '/assets/js/block-bindings.js', array( 'wp-blocks', 'wp-date', 'wp-escape-html' ), wp_get_theme( get_template() )->get( 'Version' ), true );
 	$values = array(
+		'archiveLabel'       => _x( 'Type of archive', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'copyright'          => lovecraft_blocks_get_copyright(),
 		'commentAuthorLabel' => lovecraft_blocks_get_comment_author_label_text(),
 		'dateFormat'         => get_option( 'date_format' ),
 		'imageCaption'       => _x( 'Image caption', 'Placeholder in the editor', 'lovecraft-blocks' ),
+		'searchTerm'         => _x( '“Search term”', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'postByline'         => array_merge(
 			lovecraft_blocks_get_post_byline_formats(),
 			array(
@@ -1026,6 +1091,26 @@ function lovecraft_blocks_featured_label( $block_content, $block ) {
 	return lovecraft_blocks_post_list_item_depth() && is_sticky( get_the_ID() ) ? $block_content : '';
 }
 add_filter( 'render_block_core/paragraph', 'lovecraft_blocks_featured_label', 10, 2 );
+
+/**
+ * Show the author's biography in the archive header only on author archives.
+ *
+ * On other archives, the block would show the biography of the author of the first post.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The block content, or an empty string.
+ */
+function lovecraft_blocks_archive_author_biography( $block_content, $block ) {
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-archive-author-biography' ) ) {
+		return $block_content;
+	}
+
+	return is_author() ? $block_content : '';
+}
+add_filter( 'render_block_core/post-author-biography', 'lovecraft_blocks_archive_author_biography', 10, 2 );
 
 /**
  * Use a separate template part for posts with a post format, if there is one, so it can be edited in the Site Editor.
