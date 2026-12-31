@@ -17,8 +17,8 @@
 
 	<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 	<div class="wp-block-group">
-		<!-- wp:paragraph {"textColor":"contrast-3","fontSize":"heading-6"} -->
-		<p class="has-contrast-3-color has-text-color has-heading-6-font-size"><?php echo esc_html_x( 'Written by', 'Author box label', 'lovecraft-blocks' ); ?></p>
+		<!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"small","fontFamily":"accent"} -->
+		<p class="has-contrast-3-color has-text-color has-accent-font-family has-small-font-size" style="font-weight:500"><?php echo esc_html_x( 'Written by', 'Author box label', 'lovecraft-blocks' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:post-author-name {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"spacing":{"margin":{"top":"var:preset|spacing|20"}}},"fontSize":"heading-5"} /-->

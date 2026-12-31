@@ -23,14 +23,14 @@
 	<p><?php echo esc_html_x( 'Use this page to tell readers how to reach you and what kind of messages you welcome. If you work with clients or take on collaborations, this is a good place to say so.', 'Contact page pattern placeholder text', 'lovecraft-blocks' ); ?></p>
 	<!-- /wp:paragraph -->
 
-	<!-- wp:columns {"className":"is-style-lovecraft-blocks-columns-stack-tablets","metadata":{"name":"<?php echo esc_attr_x( 'Contact details', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":{"top":"0","left":"0"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}},"border":{"radius":"var(--wp--preset--border-radius--small)"},"css":"overflow: hidden;"},"fontSize":"small","fontFamily":"accent"} -->
-	<div class="wp-block-columns is-style-lovecraft-blocks-columns-stack-tablets has-custom-css has-accent-font-family has-small-font-size" style="border-radius:var(--wp--preset--border-radius--small);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70)">
+	<!-- wp:columns {"className":"is-style-lovecraft-blocks-columns-stack-tablets","metadata":{"name":"<?php echo esc_attr_x( 'Contact details', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":{"top":"0","left":"0"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}},"border":{"radius":"var:preset|border-radius|medium"},"css":"overflow: hidden;"},"fontSize":"small","fontFamily":"accent"} -->
+	<div class="wp-block-columns is-style-lovecraft-blocks-columns-stack-tablets has-custom-css has-accent-font-family has-small-font-size" style="border-radius:var(--wp--preset--border-radius--medium);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70)">
 		<!-- wp:column {"width":"33.33%","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|60"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
 		<div class="wp-block-column has-base-color has-contrast-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60);flex-basis:33.33%">
 			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
-				<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"fontSize":"heading-6"} -->
-				<h2 class="wp-block-heading has-heading-6-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Contact Details', 'Contact page pattern heading', 'lovecraft-blocks' ); ?></h2>
+				<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"fontSize":"heading-5"} -->
+				<h2 class="wp-block-heading has-heading-5-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Contact Details', 'Contact page pattern heading', 'lovecraft-blocks' ); ?></h2>
 				<!-- /wp:heading -->
 
 				<!-- wp:group {"style":{"spacing":{"blockGap":"0px"}},"layout":{"type":"default"}} -->
@@ -65,18 +65,18 @@
 
 		<!-- wp:column {"width":"","backgroundColor":"contrast-2"} -->
 		<div class="wp-block-column has-contrast-2-background-color has-background">
-			<!-- wp:cover {"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/black-3x4.png","dimRatio":0,"overlayColor":"contrast-2","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/4"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"@tablet":{"css":"aspect-ratio: 1 !important;"},"@mobile":{"css":"aspect-ratio: 1 !important;"}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-cover has-custom-css" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/black-3x4.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-contrast-2-background-color has-background-dim-0 has-background-dim"></span><div class="wp-block-cover__inner-container"></div></div>
+			<!-- wp:cover {"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/image-3x4.png","dimRatio":0,"overlayColor":"contrast-2","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/4"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"@tablet":{"css":"aspect-ratio: 1 !important;"},"@mobile":{"css":"aspect-ratio: 1 !important;"}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-cover has-custom-css" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/image-3x4.png" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-contrast-2-background-color has-background-dim-0 has-background-dim"></span><div class="wp-block-cover__inner-container"></div></div>
 			<!-- /wp:cover -->
 		</div>
 		<!-- /wp:column -->
 	</div>
 	<!-- /wp:columns -->
 
-	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Contact form', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"border":{"color":"var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-4))","width":"1px","style":"solid","radius":"var(--wp--preset--border-radius--small)"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"default"}} -->
-	<div class="wp-block-group has-border-color" style="border-color:var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-4));border-style:solid;border-width:1px;border-radius:var(--wp--preset--border-radius--small);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-		<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0"}}},"fontSize":"heading-6"} -->
-		<h2 class="wp-block-heading has-heading-6-font-size" style="margin-top:0"><?php echo esc_html_x( 'Send a Message', 'Contact page pattern heading', 'lovecraft-blocks' ); ?></h2>
+	<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Contact form', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"border":{"color":"var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-4))","width":"1px","style":"solid","radius":"var:preset|border-radius|medium"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group has-border-color" style="border-color:var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-4));border-style:solid;border-width:1px;border-radius:var(--wp--preset--border-radius--medium);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
+		<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0"}}},"fontSize":"heading-5"} -->
+		<h2 class="wp-block-heading has-heading-5-font-size" style="margin-top:0"><?php echo esc_html_x( 'Send a Message', 'Contact page pattern heading', 'lovecraft-blocks' ); ?></h2>
 		<!-- /wp:heading -->
 
 		<!-- wp:paragraph -->

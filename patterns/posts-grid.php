@@ -13,8 +13,8 @@
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Latest posts', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
-	<!-- wp:heading {"fontSize":"heading-6"} -->
-	<h2 class="wp-block-heading has-heading-6-font-size"><?php echo esc_html_x( 'Latest Posts', 'Latest posts grid pattern heading', 'lovecraft-blocks' ); ?></h2>
+	<!-- wp:heading {"fontSize":"heading-3"} -->
+	<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'Latest Posts', 'Latest posts grid pattern heading', 'lovecraft-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
 	<!-- wp:query {"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false}} -->

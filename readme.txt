@@ -152,7 +152,7 @@ Slash, arrow, comment, image and quotation mark icons, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Placeholder images (assets/images/placeholders/)
-Black placeholder images with an image icon, made by Anders Norén.
+Placeholder images with an image icon, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
 Avatar placeholder image (assets/images/placeholders/avatar.png)
