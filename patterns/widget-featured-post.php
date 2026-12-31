@@ -15,8 +15,8 @@
 	<!-- wp:post-template {"layout":{"type":"default"}} -->
 		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 		<div class="wp-block-group">
-			<!-- wp:heading {"style":{"typography":{"fontStyle":"italic","fontWeight":"400"}},"fontSize":"heading-4"} -->
-			<h2 class="wp-block-heading has-heading-4-font-size" style="font-style:italic;font-weight:400"><?php echo esc_html_x( 'Featured Post', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
+			<!-- wp:heading {"className":"is-style-lovecraft-blocks-heading-widget-title"} -->
+			<h2 class="wp-block-heading is-style-lovecraft-blocks-heading-widget-title"><?php echo esc_html_x( 'Featured Post', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 			<!-- /wp:heading -->
 
 			<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
