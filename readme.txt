@@ -184,6 +184,25 @@ Avatar placeholder image (assets/images/placeholders/avatar.png)
 A gray placeholder with a head and shoulders figure, made by Anders Norén.
 License: CC0 Public Domain, https://creativecommons.org/publicdomain/zero/1.0/
 
+=== Images in screenshot.jpg ===
+
+Header image: the default header image, credited above.
+
+The images below are from the WordPress.org Photo Directory, and show as small, cropped images in the sidebar.
+License: CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+“An old typewriter” by Ivan Tsoma
+https://wordpress.org/photos/photo/526651a304/
+
+A stack of four books on a wooden desk, by Faisal Ahammad
+https://wordpress.org/photos/photo/667aedd41a/
+
+“Train seats” by Paal Joachim Romdahl
+https://wordpress.org/photos/photo/47063503d6/
+
+A narrow, wet street between white buildings, by Imoto Hiroki
+https://wordpress.org/photos/photo/66669d0b36/
+
 == Changelog ==
 
 Version 1.0.0 (XXXX-XX-XX)
