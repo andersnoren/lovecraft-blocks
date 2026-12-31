@@ -60,3 +60,15 @@
 	margin-top: .5em;
 	padding-top: .5em;
 }
+
+
+/* KEEP READING: Only show the fourth post on tablets, where there are two columns */
+
+/* The widths are the same as in theme.json, except that WordPress stacks grids of posts up to and including 600px. With any other
+number of posts, all of them are shown. The editor has a hidden copy of one of the posts, so the fourth post is the fifth item. */
+@media (max-width: 600px), (min-width: 1024px) {
+	.lovecraft-blocks-fourth-post-tablets > .wp-block-post:nth-child(4):last-child,
+	.is-root-container .lovecraft-blocks-fourth-post-tablets > .wp-block-post:nth-child(5):last-child {
+		display: none;
+	}
+}
