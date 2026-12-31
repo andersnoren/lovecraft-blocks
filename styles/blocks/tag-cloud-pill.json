@@ -1,0 +1,53 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Pill",
+	"slug": "lovecraft-blocks-tag-cloud-pill",
+	"blockTypes": [
+		"core/tag-cloud"
+	],
+	"styles": {
+		"elements": {
+			"link": {
+				":focus": {
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--accent-1)",
+						"text": "var(--wp--preset--color--base)"
+					},
+					"typography": {
+						"textDecoration": "none"
+					}
+				},
+				"border": {
+					"radius": "var(--wp--preset--border-radius--large)"
+				},
+				"color": {
+					"background": "var(--wp--preset--color--contrast-5)",
+					"text": "var(--wp--preset--color--contrast-2)"
+				},
+				"spacing": {
+					"padding": {
+						"bottom": "0.125em",
+						"left": "0.875em",
+						"right": "0.875em",
+						"top": "0.125em"
+					}
+				},
+				"typography": {
+					"textDecoration": "none"
+				}
+			}
+		},
+		"typography": {
+			"fontSize": "var(--wp--preset--font-size--small)",
+			"fontWeight": "500",
+			"lineHeight": "1.6"
+		}
+	}
+}

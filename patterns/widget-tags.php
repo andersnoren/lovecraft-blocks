@@ -2,7 +2,7 @@
 /**
  * Title: Tags
  * Slug: lovecraft-blocks/widget-tags
- * Description: The fifteen most used tags as outlined pills. Takes its colors from where it's placed.
+ * Description: The fifteen most used tags as pills, like the tags below posts.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: tags, tag cloud, terms, widget, sidebar
  *
@@ -16,6 +16,6 @@
 	<h2 class="wp-block-heading is-style-lovecraft-blocks-heading-widget-title"><?php echo esc_html_x( 'Tags', 'Widget heading', 'lovecraft-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
-	<!-- wp:tag-cloud {"numberOfTags":15,"className":"is-style-outline"} /-->
+	<!-- wp:tag-cloud {"numberOfTags":15,"className":"is-style-lovecraft-blocks-tag-cloud-pill"} /-->
 </div>
 <!-- /wp:group -->

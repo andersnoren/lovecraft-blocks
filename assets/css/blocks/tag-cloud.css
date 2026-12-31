@@ -8,3 +8,17 @@
 		transition: border-color .15s ease, color .15s ease;
 	}
 }
+
+/* BLOCK STYLE: Pill (styles/blocks/tag-cloud-pill.json) */
+
+.wp-block-tag-cloud.is-style-lovecraft-blocks-tag-cloud-pill {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .375em;
+}
+
+/* WordPress sets a font size on each link. */
+.is-style-lovecraft-blocks-tag-cloud-pill a {
+	font-size: inherit !important;
+	margin-right: 0;
+}

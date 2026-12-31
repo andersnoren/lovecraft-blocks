@@ -2,7 +2,7 @@
 /**
  * Title: About
  * Slug: lovecraft-blocks/widget-about
- * Description: A short introduction with a round image, a few lines about you and social links. Takes its colors from where it's placed.
+ * Description: A short introduction with a picture, a few lines about you and social links. Takes its colors from where it's placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: about, bio, author, introduction, text, widget, sidebar
  *
@@ -18,8 +18,8 @@
 
 	<!-- wp:group {"style":{"spacing":{"blockGap":"1.25rem"}},"layout":{"type":"default"}} -->
 	<div class="wp-block-group">
-		<!-- wp:image {"width":"96px","height":"96px","scale":"cover","sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"100%"}}} -->
-		<figure class="wp-block-image size-full is-resized has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/avatar.png" alt="" style="border-radius:100%;object-fit:cover;width:96px;height:96px"/></figure>
+		<!-- wp:image {"width":"96px","height":"96px","scale":"cover","sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"var:preset|border-radius|medium"}}} -->
+		<figure class="wp-block-image size-full is-resized has-custom-border"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/assets/images/placeholders/avatar.png" alt="" style="border-radius:var(--wp--preset--border-radius--medium);object-fit:cover;width:96px;height:96px"/></figure>
 		<!-- /wp:image -->
 
 		<!-- wp:paragraph -->

@@ -2,7 +2,7 @@
 /**
  * Title: Featured post
  * Slug: lovecraft-blocks/widget-featured-post
- * Description: Your newest sticky post, with its image, title, excerpt, date and comment count. Shows nothing when no post is sticky. Takes its colors from where it's placed.
+ * Description: Your newest sticky post, with its image, categories, title, excerpt and date. Shows nothing when no post is sticky. Takes its colors from where it's placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets, posts
  * Keywords: featured, sticky, post, highlight, widget, sidebar
  *
@@ -21,25 +21,15 @@
 
 			<!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
-				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2","sizeSlug":"medium_large","useFirstImageFromPost":true,"className":"is-style-lovecraft-blocks-featured-image-placeholder is-style-lovecraft-blocks-featured-image-zoom","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} /-->
+				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2","sizeSlug":"medium_large","useFirstImageFromPost":true,"className":"is-style-lovecraft-blocks-featured-image-placeholder is-style-lovecraft-blocks-featured-image-zoom","style":{"border":{"radius":"var:preset|border-radius|medium"},"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}}} /-->
+
+				<!-- wp:post-terms {"term":"category","separator":" ","className":"is-style-lovecraft-blocks-post-terms-pill","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|30"}},"typography":{"fontWeight":"500","lineHeight":"1.6"}},"fontSize":"x-small","fontFamily":"accent"} /-->
 
 				<!-- wp:post-title {"level":3,"isLink":true,"style":{"elements":{"link":{"typography":{"textDecoration":"none"}}},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"heading-5"} /-->
 
 				<!-- wp:post-excerpt {"excerptLength":20,"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}},"fontSize":"small"} /-->
 
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"top":"var:preset|spacing|30"}},"elements":{"link":{"color":{"text":"currentColor"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}}},"fontSize":"x-small","fontFamily":"accent","layout":{"type":"flex","flexWrap":"nowrap"}} -->
-				<div class="wp-block-group has-link-color has-accent-font-family has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--30)">
-					<!-- wp:post-date {"format":"M j, Y","isLink":true} /-->
-
-					<!-- wp:group {"metadata":{"name":"Comments link"},"className":"lovecraft-blocks-meta-comments","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-					<div class="wp-block-group lovecraft-blocks-meta-comments">
-						<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-4","style":{"dimensions":{"width":"0.5em"}}} /-->
-
-						<!-- wp:post-comments-link {"className":"is-style-lovecraft-blocks-comments-link-count"} /-->
-					</div>
-					<!-- /wp:group -->
-				</div>
-				<!-- /wp:group -->
+				<!-- wp:post-date {"isLink":true,"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"x-small"} /-->
 			</div>
 			<!-- /wp:group -->
 		</div>
