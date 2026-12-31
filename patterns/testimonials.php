@@ -21,8 +21,8 @@
 	<div class="wp-block-columns is-style-lovecraft-blocks-columns-stack-tablets" style="margin-top:var(--wp--preset--spacing--50);margin-bottom:0">
 		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var:preset|border-radius|medium"}},"backgroundColor":"contrast-5","textColor":"contrast-2","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
 		<div class="wp-block-column has-contrast-2-color has-contrast-5-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--medium);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"large"} -->
-			<figure class="wp-block-pullquote has-text-align-left has-large-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'The only newsletter I read the day it arrives. Short, clear and always worth the time.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
+			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"medium"} -->
+			<figure class="wp-block-pullquote has-text-align-left has-medium-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'The only newsletter I read the day it arrives. Short, clear and always worth the time.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
 			<!-- /wp:pullquote -->
 
 			<!-- wp:paragraph {"fontSize":"heading-6"} -->
@@ -33,8 +33,8 @@
 
 		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var:preset|border-radius|medium"}},"backgroundColor":"contrast-5","textColor":"contrast-2","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
 		<div class="wp-block-column has-contrast-2-color has-contrast-5-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--medium);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"large"} -->
-			<figure class="wp-block-pullquote has-text-align-left has-large-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'Every post leaves me with one idea I can use the same afternoon.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
+			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"medium"} -->
+			<figure class="wp-block-pullquote has-text-align-left has-medium-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'Every post leaves me with one idea I can use the same afternoon.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
 			<!-- /wp:pullquote -->
 
 			<!-- wp:paragraph {"fontSize":"heading-6"} -->
