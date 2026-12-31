@@ -160,11 +160,6 @@
 					"name": "Grid Gutter",
 					"size": "clamp(24px, 2.8vw, 40px)",
 					"slug": "grid-gutter"
-				},
-				{
-					"name": "Hero Padding",
-					"size": "clamp( 30px, 10vw, 100px )",
-					"slug": "hero-padding"
 				}
 			],
 			"units": ["%", "px", "em", "rem", "vh", "vw"]

@@ -2,7 +2,7 @@
 /**
  * Title: Pages
  * Slug: lovecraft-blocks/widget-pages
- * Description: A list of your pages, with a line between them. Takes its colors from where it's placed.
+ * Description: A list of your pages, with a line between them. Takes its colors from where it’s placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: pages, menu, links, list, widget, sidebar
  *

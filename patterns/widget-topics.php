@@ -2,7 +2,7 @@
 /**
  * Title: Topics
  * Slug: lovecraft-blocks/widget-topics
- * Description: The eight most used categories with their post counts, as in the footer. Takes its colors from where it's placed.
+ * Description: The eight most used categories with their post counts, as in the footer. Takes its colors from where it’s placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: categories, topics, terms, widget, sidebar
  *

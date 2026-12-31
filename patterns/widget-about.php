@@ -2,7 +2,7 @@
 /**
  * Title: About
  * Slug: lovecraft-blocks/widget-about
- * Description: A short introduction with a picture, a few lines about you and social links. Takes its colors from where it's placed.
+ * Description: A short introduction with a picture, a few lines about you and social links. Takes its colors from where it’s placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: about, bio, author, introduction, text, widget, sidebar
  *

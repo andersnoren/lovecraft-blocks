@@ -2,7 +2,7 @@
 /**
  * Title: Featured post
  * Slug: lovecraft-blocks/widget-featured-post
- * Description: Your newest sticky post, with its image, categories, title, excerpt and date. Shows nothing when no post is sticky. Takes its colors from where it's placed.
+ * Description: Your newest sticky post, with its image, categories, title, excerpt and date. Shows nothing when no post is sticky. Takes its colors from where it’s placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets, posts
  * Keywords: featured, sticky, post, highlight, widget, sidebar
  *

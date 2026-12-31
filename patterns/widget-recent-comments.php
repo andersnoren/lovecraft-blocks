@@ -2,7 +2,7 @@
 /**
  * Title: Recent comments
  * Slug: lovecraft-blocks/widget-recent-comments
- * Description: The latest comments with avatars, as in the sidebar and footer. Takes its colors from where it's placed.
+ * Description: The latest comments with avatars, as in the sidebar and footer. Takes its colors from where it’s placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets
  * Keywords: comments, recent, latest, widget, sidebar
  *

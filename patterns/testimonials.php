@@ -4,7 +4,7 @@
  * Slug: lovecraft-blocks/testimonials
  * Description: A heading and two short quotes from readers or clients, with names and roles, side by side in gray boxes.
  * Categories: lovecraft-blocks, testimonials
- * Keywords: testimonials, quotes, reviews, praise, readers, clients, cards, dark
+ * Keywords: testimonials, quotes, reviews, praise, readers, clients, cards
  * Viewport Width: 1200
  *
  * @package Lovecraft_Blocks

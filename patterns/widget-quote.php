@@ -2,7 +2,7 @@
 /**
  * Title: Quote
  * Slug: lovecraft-blocks/widget-quote
- * Description: A short quote with a citation, sized for a sidebar or a footer column. Takes its colors from where it's placed.
+ * Description: A short quote with a citation, sized for a sidebar or a footer column. Takes its colors from where it’s placed.
  * Categories: lovecraft-blocks, lovecraft-blocks-widgets, text
  * Keywords: quote, pullquote, citation, words, widget, sidebar
  *
