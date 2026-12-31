@@ -1,6 +1,6 @@
 /* Set on each part: in Firefox, cells inherited the row's missing border color. */
 .wp-block-table table:not( .has-border-color ) :is( thead, tbody, tfoot, tr, td, th ) {
-	border-color: var( --lovecraft-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	border-color: var( --lovecraft-blocks-line-color, var( --wp--preset--color--contrast-4 ) );
 }
 
 .wp-block-table table:not( .has-border-color ) thead {
@@ -23,4 +23,13 @@
 /* Heading 6 typography from functions.php, since theme.json can't target header cells. */
 .wp-block-table th {
 	font-size: 0.875em;
+}
+
+/* Stripes in the theme's gray instead of the fixed one from WordPress. */
+.wp-block-table.is-style-stripes {
+	border-bottom-color: var( --wp--preset--color--contrast-5 );
+}
+
+.wp-block-table.is-style-stripes tbody tr:nth-child( odd ) {
+	background-color: var( --wp--preset--color--contrast-5 );
 }

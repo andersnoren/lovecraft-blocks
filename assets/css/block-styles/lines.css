@@ -9,7 +9,7 @@
 }
 
 .is-style-lovecraft-blocks-line-below::after {
-	background-color: var( --wp--preset--color--contrast-5 );
+	background-color: var( --wp--preset--color--contrast-4 );
 	border-radius: 2px;
 	content: "";
 	height: 4px;

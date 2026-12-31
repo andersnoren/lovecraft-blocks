@@ -28,7 +28,7 @@
 					"radius": "var(--wp--preset--border-radius--large)"
 				},
 				"color": {
-					"background": "color-mix(in srgb, var(--wp--preset--color--contrast-5) 50%, transparent)",
+					"background": "var(--wp--preset--color--contrast-5)",
 					"text": "var(--wp--preset--color--contrast-2)"
 				},
 				"spacing": {

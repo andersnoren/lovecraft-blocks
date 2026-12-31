@@ -11,7 +11,8 @@
 			"radius": "var(--wp--preset--border-radius--large)"
 		},
 		"color": {
-			"background": "color-mix(in srgb, currentColor 15%, transparent)"
+			"background": "var(--wp--preset--color--contrast-5)",
+			"text": "var(--wp--preset--color--contrast-2)"
 		},
 		"dimensions": {
 			"minWidth": "2em"

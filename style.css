@@ -226,7 +226,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 /* Thin lines take a palette color from the background, or a mix of the text color. */
 :where(.has-base-background-color) {
-	--lovecraft-blocks-line-color: var(--wp--preset--color--contrast-5);
+	--lovecraft-blocks-line-color: var(--wp--preset--color--contrast-4);
 }
 
 :where(.has-contrast-background-color) {
@@ -265,7 +265,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 }
 
 :where(.has-base-background-color, .is-style-lovecraft-blocks-card) {
-	--lovecraft-blocks-field-background: color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, var(--wp--preset--color--base));
+	--lovecraft-blocks-field-background: var(--wp--preset--color--contrast-5);
 }
 
 /* Tables and captions in posts from the classic editor, to match the blocks. */

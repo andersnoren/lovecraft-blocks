@@ -9,7 +9,7 @@
 	"styles": {
 		"border": {
 			"top": {
-				"color": "var(--wp--preset--color--contrast-5)",
+				"color": "var(--wp--preset--color--contrast-4)",
 				"style": "solid",
 				"width": "1px"
 			}

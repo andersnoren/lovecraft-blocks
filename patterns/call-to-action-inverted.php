@@ -11,8 +11,8 @@
  */
 
 ?>
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Call to action', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|70","right":"var:preset|spacing|70"}},"border":{"radius":"var(--wp--preset--border-radius--small)"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"backgroundColor":"contrast","textColor":"contrast-5","layout":{"type":"default"}} -->
-<div class="wp-block-group has-contrast-5-color has-contrast-background-color has-text-color has-background has-link-color" style="border-radius:var(--wp--preset--border-radius--small);padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--70)">
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Call to action', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70","left":"var:preset|spacing|70","right":"var:preset|spacing|70"}},"border":{"radius":"var(--wp--preset--border-radius--small)"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"backgroundColor":"contrast","textColor":"contrast-4","layout":{"type":"default"}} -->
+<div class="wp-block-group has-contrast-4-color has-contrast-background-color has-text-color has-background has-link-color" style="border-radius:var(--wp--preset--border-radius--small);padding-top:var(--wp--preset--spacing--70);padding-right:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70);padding-left:var(--wp--preset--spacing--70)">
 	<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"textColor":"base","fontSize":"heading-3"} -->
 	<h2 class="wp-block-heading has-base-color has-text-color has-heading-3-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'Never Miss a Post', 'Call to action pattern placeholder text', 'lovecraft-blocks' ); ?></h2>
 	<!-- /wp:heading -->

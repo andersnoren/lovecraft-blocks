@@ -47,5 +47,5 @@
 }
 
 .wp-block-button:not( .is-style-outline ) > .wp-block-button__link:is( .has-base-background-color, .has-base-2-background-color ):is( .has-contrast-color, .has-contrast-2-color ):is( :hover, :focus-visible ) {
-	background-color: var(--wp--preset--color--contrast-5) !important;
+	background-color: var(--wp--preset--color--contrast-4) !important;
 }

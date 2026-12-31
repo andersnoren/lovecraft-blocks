@@ -18,7 +18,7 @@
 }
 
 .lovecraft-blocks-post-navigation > .wp-block-post-navigation-link:has(a) ~ .wp-block-post-navigation-link:has(a) {
-	border-top: 1px solid var(--wp--preset--color--contrast-5);
+	border-top: 1px solid var(--wp--preset--color--contrast-4);
 }
 
 .lovecraft-blocks-post-navigation > .wp-block-post-navigation-link:not(:has(a)),
@@ -71,12 +71,12 @@
 
 /* Posts without images. It's inside the link, and shouldn't follow its hover color. */
 .is-style-lovecraft-blocks-image-arrow .post-navigation-link__image:empty {
-	background-color: color-mix(in srgb, var(--wp--preset--color--contrast-5) 50%, transparent);
+	background-color: var(--wp--preset--color--contrast-5);
 	position: relative;
 }
 
 .is-style-lovecraft-blocks-image-arrow .post-navigation-link__image:empty::before {
-	background-color: var(--wp--preset--color--contrast);
+	background-color: var(--wp--preset--color--contrast-2);
 	content: "";
 	inset: 0;
 	mask: url(../../icons/placeholder.svg) center / min(40%, 2rem) no-repeat;

@@ -4,7 +4,7 @@
 }
 
 .wp-block-calendar table:not( .has-text-color ) :is( th, td ) {
-	border-color: var( --lovecraft-blocks-line-color, var( --wp--preset--color--contrast-5 ) );
+	border-color: var( --lovecraft-blocks-line-color, var( --wp--preset--color--contrast-4 ) );
 }
 
 .wp-block-calendar table:not( .has-background ) th {
