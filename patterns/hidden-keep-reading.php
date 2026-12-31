@@ -31,9 +31,9 @@
 					</div>
 					<!-- /wp:group -->
 
-					<!-- wp:post-title {"level":3,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"heading-3"} /-->
+					<!-- wp:post-title {"level":3,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"heading-3"} /-->
 
-					<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"lovecraft-blocks/post-byline"}},"name":"<?php echo esc_attr_x( 'Post author and date', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"x-small","fontFamily":"accent"} -->
+					<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"lovecraft-blocks/post-byline"}},"name":"<?php echo esc_attr_x( 'Post author and date', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"margin":{"top":"var:preset|spacing|20"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"x-small","fontFamily":"accent"} -->
 					<p class="has-contrast-3-color has-text-color has-link-color has-accent-font-family has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--20);font-weight:500"></p>
 					<!-- /wp:paragraph -->
 				</div>

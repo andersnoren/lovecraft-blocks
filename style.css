@@ -252,6 +252,28 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 }
 
 /*
+ * Hover
+ */
+
+/* Links without an underline get a color on hover, from the background they're on: red, or the lighter red on dark. On other
+   colors, and on images, they keep their color and get an underline instead, since red might not be readable there. */
+:where(.has-background, .wp-block-cover) {
+	--lovecraft-blocks-hover-color: currentColor;
+	--lovecraft-blocks-hover-decoration: underline;
+}
+
+:root,
+:where(.has-base-background-color, .has-base-2-background-color, .has-contrast-4-background-color, .has-contrast-5-background-color, .is-style-lovecraft-blocks-card) {
+	--lovecraft-blocks-hover-color: var(--wp--preset--color--accent-1);
+	--lovecraft-blocks-hover-decoration: none;
+}
+
+:where(.has-contrast-background-color, .has-contrast-2-background-color) {
+	--lovecraft-blocks-hover-color: var(--wp--preset--color--accent-2);
+	--lovecraft-blocks-hover-decoration: none;
+}
+
+/*
  * Inputs
  */
 

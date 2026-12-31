@@ -18,6 +18,10 @@
 	width: .5em;
 }
 
+.wp-block-details > summary:hover {
+	color: var( --lovecraft-blocks-hover-color );
+}
+
 .wp-block-details > summary:dir( rtl )::before {
 	transform: scaleX( -1 );
 }

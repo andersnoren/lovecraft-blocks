@@ -21,7 +21,8 @@
 }
 
 .is-style-lovecraft-blocks-terms-separated-clickable > li .wp-block-term-name a:is( :hover, :focus-visible ) {
-	text-decoration: underline;
+	color: var(--lovecraft-blocks-hover-color);
+	text-decoration: var(--lovecraft-blocks-hover-decoration);
 }
 
 .is-style-lovecraft-blocks-terms-separated-clickable > li .wp-block-term-name a::after {

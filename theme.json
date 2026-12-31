@@ -423,8 +423,11 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"color": {
@@ -540,8 +543,11 @@
 							"textDecoration": "none"
 						},
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						}
 					}
@@ -570,10 +576,10 @@
 						},
 						":hover": {
 							"color": {
-								"text": "var(--wp--preset--color--accent-1)"
+								"text": "var(--lovecraft-blocks-hover-color)"
 							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						}
 					}
@@ -596,10 +602,10 @@
 					"link": {
 						":hover": {
 							"color": {
-								"text": "var(--wp--preset--color--accent-1)"
+								"text": "var(--lovecraft-blocks-hover-color)"
 							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"color": {
@@ -791,8 +797,11 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"typography": {
@@ -831,9 +840,15 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
+						},
+						"color": {
+							"text": "inherit"
 						},
 						"typography": {
 							"textDecoration": "none"
@@ -919,9 +934,15 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
+						},
+						"color": {
+							"text": "inherit"
 						},
 						"typography": {
 							"textDecoration": "none"
@@ -949,8 +970,11 @@
 							"textDecoration": "none"
 						},
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						}
 					}
@@ -966,9 +990,15 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
+						},
+						"color": {
+							"text": "inherit"
 						},
 						"typography": {
 							"textDecoration": "none"
@@ -993,8 +1023,11 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"color": {
@@ -1056,8 +1089,11 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"color": {
@@ -1189,8 +1225,11 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "none"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"typography": {
@@ -1250,8 +1289,11 @@
 				"elements": {
 					"link": {
 						":hover": {
+							"color": {
+								"text": "var(--lovecraft-blocks-hover-color)"
+							},
 							"typography": {
-								"textDecoration": "underline"
+								"textDecoration": "var(--lovecraft-blocks-hover-decoration)"
 							}
 						},
 						"color": {

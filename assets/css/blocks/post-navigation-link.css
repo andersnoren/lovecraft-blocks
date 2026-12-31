@@ -88,10 +88,6 @@
 	text-decoration: none;
 }
 
-.is-style-lovecraft-blocks-image-arrow > a:is(:hover, :focus-visible) .post-navigation-link__title {
-	text-decoration: underline;
-}
-
 @media (prefers-reduced-motion: no-preference) {
 	.is-style-lovecraft-blocks-image-arrow .post-navigation-link__image > img {
 		transition: scale .5s cubic-bezier(.2, .7, .3, 1);

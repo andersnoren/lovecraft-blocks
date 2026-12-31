@@ -28,5 +28,6 @@
 }
 
 .is-style-lovecraft-blocks-list-separated a:is( :hover, :focus-visible ) {
-	text-decoration: underline;
+	color: var(--lovecraft-blocks-hover-color);
+	text-decoration: var(--lovecraft-blocks-hover-decoration);
 }

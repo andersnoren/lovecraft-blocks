@@ -1,3 +1,10 @@
+/* WordPress repeats the class to keep the menu's color, also on hover. The arrow of a submenu follows the link before it. */
+.wp-block-navigation .wp-block-navigation-item__content.wp-block-navigation-item__content:hover,
+.wp-block-navigation .wp-block-navigation-item__content:hover + .wp-block-navigation__submenu-icon.wp-block-navigation__submenu-icon,
+.wp-block-navigation .wp-block-navigation__submenu-icon.wp-block-navigation__submenu-icon:hover {
+	color: var(--lovecraft-blocks-hover-color);
+}
+
 /*
  * BLOCK STYLE: Separate desktop menu items with slash
  *

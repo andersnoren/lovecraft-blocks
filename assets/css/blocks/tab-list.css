@@ -8,9 +8,12 @@
 	transition: color .15s ease;
 }
 
-.wp-block-tab-list button:hover,
 .wp-block-tab-list button[aria-selected="true"] {
 	color: var( --wp--preset--color--contrast-2 );
+}
+
+.wp-block-tab-list button:hover {
+	color: var( --lovecraft-blocks-hover-color );
 }
 
 .wp-block-tab-list button[aria-selected="true"]::before {

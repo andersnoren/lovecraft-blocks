@@ -47,3 +47,7 @@
 		content: none;
 	}
 }
+
+.wp-block-accordion-heading__toggle:hover {
+	color: var( --lovecraft-blocks-hover-color );
+}

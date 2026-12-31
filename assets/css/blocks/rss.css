@@ -14,7 +14,8 @@
 }
 
 .wp-block-rss .wp-block-rss__item-title a:hover {
-	text-decoration: underline;
+	color: var(--lovecraft-blocks-hover-color);
+	text-decoration: var(--lovecraft-blocks-hover-decoration);
 }
 
 :is( .wp-block-rss__item-publish-date, .wp-block-rss__item-author ) {

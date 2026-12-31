@@ -10,7 +10,8 @@
 }
 
 .wp-block-latest-posts .wp-block-latest-posts__post-title:hover {
-	text-decoration: underline;
+	color: var(--lovecraft-blocks-hover-color);
+	text-decoration: var(--lovecraft-blocks-hover-decoration);
 }
 
 :is( .wp-block-latest-posts__post-date, .wp-block-latest-posts__post-author ) {
