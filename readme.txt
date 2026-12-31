@@ -65,9 +65,16 @@ On tablets and computers, the navigation bar stays at the top of the screen whil
 To change it, open the Site Editor (Appearance → Editor), select the navigation bar, choose “Edit original”, and select the Group block that holds the menu. To make it scroll away on all screens, set Position to Default in the block settings. To make it stick on phones too, pick Mobile in the device preview menu in the top toolbar, make sure “Responsive styles” is checked, and set Position to Sticky.
 
 = Why don’t I see the sidebar on phones and tablets? =
-The sidebar only shows on screens that are wide enough to have it next to the content, from 1024 pixels. On smaller screens, visitors would have to scroll past it to get to the links to more posts. The search is still in the header, and the topics and pages are in the footer.
+The sidebar only shows on screens that are wide enough to have it next to the content, from 1024 pixels. On smaller screens, visitors would have to scroll past it to get to the links to more posts. The topics and pages are in the footer.
 
 To show it below the content on phones and tablets too, open the Site Editor (Appearance → Editor), select the sidebar, choose “Edit original”, and select the Sidebar group. Then select the Hidden button in the block toolbar, uncheck “Hide on Tablet” and “Hide on Mobile”, select Apply, and save. This changes it in all templates. If you only want to show one thing there, like a newsletter signup, you can add it to the footer instead.
+
+= How do I add a search field on phones and tablets? =
+The search field is in the sidebar, which only shows on wide screens. There are three ways to add one for smaller screens, all in the Site Editor (Appearance → Editor):
+
+* On phones: Use the “Header with centered title” pattern, which has a search button on phones.
+* On phones and tablets: Add a Search block to the footer. Select the footer, choose “Edit original”, and add the block where you want it.
+* On phones and tablets: Show the sidebar below the content. See the question above.
 
 = How do I stop the sidebar from staying in view when I scroll? =
 Open the Site Editor (Appearance → Editor), select the sidebar, choose “Edit original”, select the Sidebar group, and change Position to Default in its settings.
