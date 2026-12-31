@@ -180,20 +180,20 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Brygada 1918",
+							"fontFamily": "Gelasio",
 							"fontStyle": "normal",
 							"fontWeight": "400 700",
-							"src": ["file:./assets/fonts/brygada-1918/brygada-1918.woff2"]
+							"src": ["file:./assets/fonts/gelasio/gelasio.woff2"]
 						},
 						{
-							"fontFamily": "Brygada 1918",
+							"fontFamily": "Gelasio",
 							"fontStyle": "italic",
 							"fontWeight": "400 700",
-							"src": ["file:./assets/fonts/brygada-1918/brygada-1918-italic.woff2"]
+							"src": ["file:./assets/fonts/gelasio/gelasio-italic.woff2"]
 						}
 					],
-					"fontFamily": "\"Brygada 1918\", Georgia, \"Times New Roman\", serif",
-					"name": "Brygada 1918",
+					"fontFamily": "Gelasio, Georgia, \"Times New Roman\", serif",
+					"name": "Gelasio",
 					"slug": "body"
 				},
 				{
@@ -257,10 +257,10 @@
 				{
 					"fluid": {
 						"min": "17px",
-						"max": "19px"
+						"max": "18px"
 					},
 					"name": "Medium",
-					"size": "19px",
+					"size": "18px",
 					"slug": "medium"
 				},
 				{
@@ -1074,7 +1074,7 @@
 					}
 				},
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--body)",
+					"fontFamily": "var(--wp--preset--font-family--heading)",
 					"fontSize": "var(--wp--preset--font-size--x-large)",
 					"fontStyle": "italic",
 					"fontWeight": "400",
@@ -1650,7 +1650,7 @@
 			"fontSize": "var(--wp--preset--font-size--small)",
 			"fontStyle": "normal",
 			"fontWeight": "400",
-			"letterSpacing": "-0.005em",
+			"letterSpacing": "0",
 			"lineHeight": "1.6"
 		}
 	},
