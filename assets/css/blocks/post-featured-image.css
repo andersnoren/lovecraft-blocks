@@ -2,7 +2,7 @@
 
 /* Posts without a featured image get a figure with a gray box and an icon (see functions.php). */
 .wp-block-post-featured-image.is-style-lovecraft-blocks-featured-image-placeholder.is-placeholder > .wp-block-post-featured-image__overlay {
-	background-color: var( --lovecraft-blocks-line-color, color-mix( in srgb, currentColor 10%, transparent ) );
+	background-color: var( --lovecraft-blocks-line-color, color-mix( in srgb, var( --wp--preset--color--contrast-5 ) 50%, transparent ) );
 	border-radius: var( --wp--preset--border-radius--small );
 	inset: 0;
 	pointer-events: none;

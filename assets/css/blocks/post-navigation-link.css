@@ -71,7 +71,7 @@
 
 /* Posts without images. It's inside the link, and shouldn't follow its hover color. */
 .is-style-lovecraft-blocks-image-arrow .post-navigation-link__image:empty {
-	background-color: color-mix(in srgb, var(--wp--preset--color--contrast) 10%, transparent);
+	background-color: color-mix(in srgb, var(--wp--preset--color--contrast-5) 50%, transparent);
 	position: relative;
 }
 
