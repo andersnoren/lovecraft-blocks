@@ -148,7 +148,8 @@
 			}
 		},
 		"typography": {
-			"letterSpacing": "0"
+			"letterSpacing": "0",
+			"lineHeight": "1.6"
 		}
 	}
 }
