@@ -2,7 +2,7 @@
 /**
  * Title: Testimonials
  * Slug: lovecraft-blocks/testimonials
- * Description: A heading and two short quotes from readers or clients, with names and roles, side by side on cards in the text color.
+ * Description: A heading and two short quotes from readers or clients, with names and roles, side by side in gray boxes.
  * Categories: lovecraft-blocks, testimonials
  * Keywords: testimonials, quotes, reviews, praise, readers, clients, cards, dark
  * Viewport Width: 1200
@@ -19,10 +19,10 @@
 
 	<!-- wp:columns {"className":"is-style-lovecraft-blocks-columns-stack-tablets","style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"0"},"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}}} -->
 	<div class="wp-block-columns is-style-lovecraft-blocks-columns-stack-tablets" style="margin-top:var(--wp--preset--spacing--50);margin-bottom:0">
-		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var:preset|border-radius|medium"},"css":"aspect-ratio: 1;","@tablet":{"css":"aspect-ratio: auto;"},"@mobile":{"css":"aspect-ratio: auto;"}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
-		<div class="wp-block-column has-custom-css has-base-color has-contrast-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--medium);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"medium"} -->
-			<figure class="wp-block-pullquote has-text-align-left has-medium-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'The only newsletter I read the day it arrives. Short, clear and always worth the time.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
+		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var:preset|border-radius|medium"}},"backgroundColor":"contrast-5","textColor":"contrast-2","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
+		<div class="wp-block-column has-contrast-2-color has-contrast-5-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--medium);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
+			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"large"} -->
+			<figure class="wp-block-pullquote has-text-align-left has-large-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'The only newsletter I read the day it arrives. Short, clear and always worth the time.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
 			<!-- /wp:pullquote -->
 
 			<!-- wp:paragraph {"fontSize":"heading-6"} -->
@@ -31,10 +31,10 @@
 		</div>
 		<!-- /wp:column -->
 
-		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var:preset|border-radius|medium"},"css":"aspect-ratio: 1;","@tablet":{"css":"aspect-ratio: auto;"},"@mobile":{"css":"aspect-ratio: auto;"}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
-		<div class="wp-block-column has-custom-css has-base-color has-contrast-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--medium);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
-			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"medium"} -->
-			<figure class="wp-block-pullquote has-text-align-left has-medium-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'Every post leaves me with one idea I can use the same afternoon.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
+		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var:preset|border-radius|medium"}},"backgroundColor":"contrast-5","textColor":"contrast-2","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
+		<div class="wp-block-column has-contrast-2-color has-contrast-5-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--medium);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
+			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"large"} -->
+			<figure class="wp-block-pullquote has-text-align-left has-large-font-size" style="margin-top:0;margin-bottom:0"><blockquote><p><?php echo esc_html_x( 'Every post leaves me with one idea I can use the same afternoon.', 'Testimonials pattern quote', 'lovecraft-blocks' ); ?></p></blockquote></figure>
 			<!-- /wp:pullquote -->
 
 			<!-- wp:paragraph {"fontSize":"heading-6"} -->
