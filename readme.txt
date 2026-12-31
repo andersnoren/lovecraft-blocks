@@ -12,7 +12,7 @@ A blog theme, rebuilt from the classic Lovecraft theme as a block theme.
 
 == Description ==
 
-Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. It’s built with accessibility in mind.
+Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, one of them dark, and five font pairings to choose from. It’s built with accessibility in mind.
 
 == Accessibility ==
 
@@ -22,7 +22,7 @@ Lovecraft Blocks is built with accessibility in mind. This is what the theme doe
 * Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard, and Escape closes submenus and the mobile menu. Links, buttons and form fields show a visible focus indicator.
 * Headings: The site title is the main heading on the front page and the blog page. On other pages, the title of the post, page or archive is the main heading, and the headings below it follow in order. The Page No Title template has no title, so add a main heading yourself when you use it.
 * Landmarks: Every page has header, navigation, main content and footer landmarks. The sidebar and the “Keep reading” section are marked as complementary content.
-* Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors. Link underlines and focus indicators have at least 3:1.
+* Color contrast: Text has a contrast ratio of at least 4.5:1 against its background, in the default colors and in all color schemes. Link underlines and focus indicators have at least 3:1.
 * Links: Links in text are underlined, so they don’t rely on color alone.
 * Forms: The fields in the comment form have visible labels, and the search fields have labels for screen readers.
 * Motion: The transitions on links, buttons and form fields, the zoom on images and the movement of arrows are turned off when your device is set to reduce motion.
@@ -94,7 +94,9 @@ Yes. To change all posts or all pages, open the Single Posts or Pages template i
 * Page No Title: an empty page without a title, for building your own page with patterns. You can only pick this one in the page’s settings.
 
 = How do I change the colors and fonts? =
-Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. The default fonts are Brygada 1918 for titles, Newsreader for text, and Hanken Grotesk for menus and details. To get the look of the original Lovecraft theme back, pick “Lovecraft” under both colors and fonts. The font pairing has the original’s fonts, with Gelasio in place of Georgia. Its Lato font doesn’t have all the letters in some languages, like Czech, Hungarian, Romanian and Turkish.
+Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. There are six color schemes and five font pairings to pick from, named after H. P. Lovecraft and his stories. “The Haunter of the Dark” is a dark color scheme.
+
+The default fonts are Brygada 1918 for titles, Newsreader for text, and Hanken Grotesk for menus and details. To get the look of the original Lovecraft theme back, pick “Lovecraft” under both colors and fonts. The font pairing has the original’s fonts, with Gelasio in place of Georgia. Its Lato font doesn’t have all the letters in some languages, like Czech, Hungarian, Romanian and Turkish.
 
 = Where can I get support? =
 Post your question in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/
@@ -132,6 +134,18 @@ Lovecraft Blocks bundles the following third-party resources:
 Brygada 1918 font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Brygada+1918
+
+Courier Prime font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Courier+Prime
+
+EB Garamond font (without the characters and features the theme doesn’t need)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/EB+Garamond
+
+Fraunces font (without the “Soft” and “Wonky” axes)
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Fraunces
 
 Gelasio font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1

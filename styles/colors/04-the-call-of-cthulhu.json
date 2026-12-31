@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "The Call of Cthulhu",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#fdfefb",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#e5ede5",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#0f241d",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#23392f",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#4d655a",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#c8d6cb",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#dae5dc",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#0e6b54",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#62cfb0",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}

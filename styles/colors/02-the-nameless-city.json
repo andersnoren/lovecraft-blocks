@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "The Nameless City",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#fffdf7",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#efe6d4",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#271c10",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#43331f",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#6f5b40",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#dccdb0",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#e8dcc5",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#8c4a0b",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#eaa85c",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}

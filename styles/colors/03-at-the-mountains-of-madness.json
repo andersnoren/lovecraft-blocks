@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "At the Mountains of Madness",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#ffffff",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#e9f0f5",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#12202c",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#263847",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#536779",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#cddae4",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#dee8ef",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#1d5f94",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#7dbdec",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}

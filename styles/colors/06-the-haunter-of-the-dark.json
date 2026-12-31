@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "The Haunter of the Dark",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#24211e",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#171513",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#f3efe8",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#d6d0c6",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#a8a096",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#48433d",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#35312c",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#f0796c",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#a8231a",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}

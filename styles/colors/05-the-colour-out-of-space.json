@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "The Colour Out of Space",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"color": "#ffffff",
+					"name": "Base",
+					"slug": "base"
+				},
+				{
+					"color": "#f3ecf5",
+					"name": "Base 2",
+					"slug": "base-2"
+				},
+				{
+					"color": "#241529",
+					"name": "Contrast",
+					"slug": "contrast"
+				},
+				{
+					"color": "#3c2a44",
+					"name": "Contrast 2",
+					"slug": "contrast-2"
+				},
+				{
+					"color": "#6b5874",
+					"name": "Contrast 3",
+					"slug": "contrast-3"
+				},
+				{
+					"color": "#dccfe2",
+					"name": "Contrast 4",
+					"slug": "contrast-4"
+				},
+				{
+					"color": "#e8ddec",
+					"name": "Contrast 5",
+					"slug": "contrast-5"
+				},
+				{
+					"color": "#a01a72",
+					"name": "Accent 1",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#f283c2",
+					"name": "Accent 2",
+					"slug": "accent-2"
+				}
+			]
+		}
+	}
+}
