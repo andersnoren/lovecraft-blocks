@@ -26,13 +26,15 @@
 
 /* In the row above the title, a line separates the button from the categories, if there are any. */
 .lovecraft-blocks-post-top > .wp-block-post-comments-link:has(+ .wp-block-post-terms) {
-	column-gap: var(--wp--preset--spacing--20);
+	align-items: center;
+	column-gap: var(--wp--preset--spacing--30);
 	display: flex;
-	margin-inline-end: var(--wp--preset--spacing--10);
+	margin-inline-end: var(--wp--preset--spacing--20);
 }
 
 .lovecraft-blocks-post-top > .wp-block-post-comments-link:has(+ .wp-block-post-terms)::after {
 	background-color: color-mix(in srgb, var(--wp--preset--color--contrast-5) 75%, transparent);
 	content: "";
+	height: 1.125em;
 	width: 1px;
 }
