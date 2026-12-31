@@ -27,7 +27,7 @@
 
 				<!-- wp:post-title {"level":3,"isLink":true,"style":{"elements":{"link":{"typography":{"textDecoration":"none"}}},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"heading-5"} /-->
 
-				<!-- wp:post-excerpt {"excerptLength":20,"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}},"fontSize":"small"} /-->
+				<!-- wp:post-excerpt {"excerptLength":25,"className":"is-style-lovecraft-blocks-clamp-lines-3","style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}},"fontSize":"small"} /-->
 
 				<!-- wp:post-date {"isLink":true,"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"x-small"} /-->
 			</div>
