@@ -83,8 +83,9 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 /* Sticky sidebar: a template part in a column, with a group that's set to sticky in the editor. The setting sticks the group
    to the top, which hides the end of a sidebar that's taller than the window. With this, the column sticks to the bottom
-   instead: a tall sidebar scrolls with the page until its end shows. The minimum height keeps a short sidebar at the top,
-   32px below the header. The columns are stacked below 1024px (see columns.css). */
+   instead: a tall sidebar scrolls with the page until its end shows. The column is at least as tall as the window, and a short
+   sidebar sticks to the top inside it, 32px below the header, until it reaches the end of the content. The columns are stacked
+   below 1024px (see columns.css). */
 @media (min-width: 1024px) {
 	.wp-block-column:has(> .wp-block-template-part > .is-position-sticky) {
 		align-self: flex-end;
@@ -95,7 +96,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	}
 
 	.wp-block-column > .wp-block-template-part > .is-position-sticky {
-		position: static;
+		top: calc(var(--lovecraft-blocks-header-height) + var(--wp-admin--admin-bar--position-offset, 0px) + 32px);
 	}
 }
 
