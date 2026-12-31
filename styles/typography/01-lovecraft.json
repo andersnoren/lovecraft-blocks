@@ -105,9 +105,7 @@
 			},
 			"core/site-title": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--heading)",
-					"fontWeight": "700",
-					"letterSpacing": "-0.01em"
+					"fontWeight": "700"
 				}
 			},
 			"core/term-count": {

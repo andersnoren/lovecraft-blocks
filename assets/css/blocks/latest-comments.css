@@ -54,3 +54,11 @@
 .wp-block-latest-comments__comment-excerpt > *:last-child {
 	margin-bottom: 0;
 }
+
+.wp-block-latest-comments .wp-block-latest-comments__comment-date {
+	font-size: var(--wp--preset--font-size--x-small);
+}
+
+.wp-block-latest-comments .wp-block-latest-comments__comment-excerpt p {
+	font-size: inherit;
+}

@@ -248,6 +248,20 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	--lovecraft-blocks-field-background: color-mix(in srgb, var(--wp--preset--color--contrast-5) 40%, var(--wp--preset--color--base));
 }
 
+/* Tables and captions in posts from the classic editor, to match the blocks. */
+:where(table) {
+	font-family: var(--wp--preset--font-family--accent);
+	font-size: var(--wp--preset--font-size--small);
+	line-height: 1.4;
+}
+
+:where(.wp-caption-text, .gallery-caption) {
+	color: var(--wp--preset--color--contrast-3);
+	font-family: var(--wp--preset--font-family--accent);
+	font-size: var(--wp--preset--font-size--x-small);
+	line-height: 1.4;
+}
+
 /* The placeholder color is set in theme.json. Firefox also fades placeholders. */
 ::placeholder {
 	opacity: 1;

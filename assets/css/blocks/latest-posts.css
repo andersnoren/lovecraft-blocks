@@ -1,5 +1,5 @@
 .wp-block-latest-posts__post-title {
-	font-family: var( --wp--preset--font-family--accent );
+	font-family: var( --wp--preset--font-family--heading );
 	font-size: var( --wp--preset--font-size--medium );
 	line-height: 1.3;
 }
