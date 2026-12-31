@@ -29,8 +29,8 @@
 		</div>
 		<!-- /wp:column -->
 
-		<!-- wp:column {"width":"26.25%","style":{"spacing":{"padding":{"top":"60px"}},"@tablet":{"spacing":{"padding":{"top":"0"}}},"@mobile":{"spacing":{"padding":{"top":"0","left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}}} -->
-		<div class="wp-block-column" style="padding-top:60px;flex-basis:26.25%">
+		<!-- wp:column {"width":"22.8%","style":{"spacing":{"padding":{"top":"60px"}},"@tablet":{"spacing":{"padding":{"top":"0"}}},"@mobile":{"spacing":{"padding":{"top":"0","left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}}} -->
+		<div class="wp-block-column" style="padding-top:60px;flex-basis:22.8%">
 			<!-- wp:template-part {"slug":"sidebar","area":"uncategorized"} /--></div>
 		<!-- /wp:column -->
 	</div>

@@ -25,8 +25,8 @@
 		</div>
 		<!-- /wp:column -->
 
-		<!-- wp:column {"width":"26.25%","style":{"@mobile":{"spacing":{"padding":{"left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}}} -->
-		<div class="wp-block-column" style="flex-basis:26.25%">
+		<!-- wp:column {"width":"22.8%","style":{"@mobile":{"spacing":{"padding":{"left":"var:preset|spacing|body-margin","right":"var:preset|spacing|body-margin"}}}}} -->
+		<div class="wp-block-column" style="flex-basis:22.8%">
 			<!-- wp:template-part {"slug":"sidebar","area":"uncategorized"} /--></div>
 		<!-- /wp:column -->
 	</div>
