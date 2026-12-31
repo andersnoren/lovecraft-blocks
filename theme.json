@@ -1163,7 +1163,7 @@
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
-					"fontSize": "clamp(24px, 1.5rem, 48px)",
+					"fontSize": "var(--wp--preset--font-size--heading-4)",
 					"fontWeight": "600",
 					"letterSpacing": "-0.02em",
 					"lineHeight": { "ref": "styles.elements.heading.typography.lineHeight" }
