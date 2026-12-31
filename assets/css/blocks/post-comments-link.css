@@ -23,18 +23,3 @@
 .is-style-lovecraft-blocks-comments-link-button a::before {
 	margin-inline-end: .35em;
 }
-
-/* In the row above the title, a line separates the button from the categories, if there are any. */
-.lovecraft-blocks-post-top > .wp-block-post-comments-link:has(+ .wp-block-post-terms) {
-	align-items: center;
-	column-gap: var(--wp--preset--spacing--30);
-	display: flex;
-	margin-inline-end: var(--wp--preset--spacing--20);
-}
-
-.lovecraft-blocks-post-top > .wp-block-post-comments-link:has(+ .wp-block-post-terms)::after {
-	background-color: var(--wp--preset--color--contrast-4);
-	content: "";
-	height: 1.125em;
-	width: 1px;
-}
