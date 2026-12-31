@@ -12,20 +12,20 @@ A blog theme, rebuilt from the classic Lovecraft theme as a block theme.
 
 == Description ==
 
-Lovecraft Blocks is a blog theme, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind.
+Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. It’s built with accessibility in mind.
 
 == Accessibility ==
 
 Lovecraft Blocks is built with accessibility in mind. This is what the theme does:
 
 * Skip link: A “Skip to content” link is the first focusable element on every page, and takes you past the header and the menu to the main content.
-* Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard. Links, buttons and form fields show a visible focus indicator.
-* Headings: The site title is the main heading on the front page and the blog page. On other pages, the post or page title is the main heading, and the headings below it follow in order.
-* Landmarks: Every page has header, navigation, main content and footer landmarks. The sidebar is marked as complementary content.
+* Keyboard navigation: Menus, submenus, the mobile menu and all forms work with a keyboard, and Escape closes submenus and the mobile menu. Links, buttons and form fields show a visible focus indicator.
+* Headings: The site title is the main heading on the front page and the blog page. On other pages, the title of the post, page or archive is the main heading, and the headings below it follow in order. The Page No Title template has no title, so add a main heading yourself when you use it.
+* Landmarks: Every page has header, navigation, main content and footer landmarks. The sidebar and the “Keep reading” section are marked as complementary content.
 * Color contrast: Text has a contrast ratio of at least 4.5:1 against its background in the default colors. Link underlines and focus indicators have at least 3:1.
 * Links: Links in text are underlined, so they don’t rely on color alone.
 * Forms: The fields in the comment form have visible labels, and the search fields have labels for screen readers.
-* Motion: The transitions on links, buttons and form fields are turned off when your device is set to reduce motion.
+* Motion: The transitions on links, buttons and form fields, the zoom on images and the movement of arrows are turned off when your device is set to reduce motion.
 * Icons: The theme’s decorative icons are hidden from screen readers.
 
 If you find an accessibility issue in the theme, please report it in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/
@@ -59,6 +59,11 @@ To list only posts with a certain format, use the format filter of the Query Loo
 = How do I change the header? =
 Open the Site Editor (Appearance → Editor), select the header, choose “Edit original”, and pick a header layout under Design in the sidebar.
 
+= How do I change the header image? =
+Open the Site Editor (Appearance → Editor), select the header image, choose “Edit original”, select the image, and replace it. This changes it everywhere it’s shown.
+
+Posts and pages show their featured image there instead, or the header image if they don’t have one. To always show the header image, open the Single Posts template in the Site Editor, select the image at the top, choose “Edit original”, and pick the header image under Design in the sidebar. This changes both posts and pages.
+
 = How do I change whether the navigation bar sticks to the top? =
 On tablets and computers, the navigation bar stays at the top of the screen while you scroll. On phones it scrolls away with the page, so it doesn’t take up space you need for reading.
 
@@ -79,11 +84,17 @@ The search field is in the sidebar, which only shows on wide screens. There are 
 = How do I stop the sidebar from staying in view when I scroll? =
 Open the Site Editor (Appearance → Editor), select the sidebar, choose “Edit original”, select the Sidebar group, and change Position to Default in its settings.
 
-= Can I use the layout without the sidebar by default? =
-Yes. In the Site Editor, open the Pages or Single Posts template, and pick a layout under Design in the sidebar. Pages can be set to Pages No Sidebar or Pages Full Width, and posts to Single Posts No Sidebar. To change the layout of a single post or page, pick the Post No Sidebar, Page No Sidebar or Page Full Width template in its settings instead.
+= Can I use another layout for posts and pages? =
+Yes. To change all posts or all pages, open the Single Posts or Pages template in the Site Editor, and pick a layout under Design in the sidebar. To change a single post or page, pick a template in its settings instead. These are the layouts:
+
+* No Sidebar: the content is centered, without the sidebar.
+* Image in Content: the header image is at the top, and the featured image is in the post or page.
+* No Image: there’s no image at the top. You can only pick this one in the Site Editor, for all posts or all pages.
+* Full Width: there’s no sidebar, and the content can be wider. This one is only for pages.
+* Page No Title: an empty page without a title, for building your own page with patterns. You can only pick this one in the page’s settings.
 
 = How do I change the colors and fonts? =
-Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. To get the look of the original Lovecraft theme back, pick “Lovecraft” under both colors and fonts. The font pairing has the original’s fonts, with Gelasio in place of Georgia. Its Lato font doesn’t have all the letters in some languages, like Czech, Hungarian, Romanian and Turkish.
+Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. The default fonts are Brygada 1918 for titles, Newsreader for text, and Hanken Grotesk for menus and details. To get the look of the original Lovecraft theme back, pick “Lovecraft” under both colors and fonts. The font pairing has the original’s fonts, with Gelasio in place of Georgia. Its Lato font doesn’t have all the letters in some languages, like Czech, Hungarian, Romanian and Turkish.
 
 = Where can I get support? =
 Post your question in the theme’s support forum on WordPress.org: https://wordpress.org/support/theme/lovecraft-blocks/

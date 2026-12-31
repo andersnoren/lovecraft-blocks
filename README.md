@@ -4,12 +4,12 @@
 [![WordPress 7.2+](https://img.shields.io/badge/WordPress-7.2%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
 
-Lovecraft Blocks is a blog theme, rebuilt from the classic [Lovecraft](https://wordpress.org/themes/lovecraft/) theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, post lists, sidebar and footer widgets, and About, Archives and Contact pages, along with post and page layouts with and without the sidebar that you can make the default. It’s built with accessibility in mind.
+Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic [Lovecraft](https://wordpress.org/themes/lovecraft/) theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. It’s built with accessibility in mind.
 
 Lovecraft Blocks is in development, and hasn’t been released yet.
 
 ## Switching from Lovecraft
-Lovecraft Blocks is a new theme, not an update to [Lovecraft](https://wordpress.org/themes/lovecraft/), so you can try it without changing anything in Lovecraft. Block themes don’t have widget areas, so your Lovecraft widgets won’t show in Lovecraft Blocks. They aren’t deleted, though, and they come back if you switch back to Lovecraft. In Lovecraft Blocks, you edit the sidebar and footer with blocks in the Site Editor, and the Widgets pattern category has ready-made sections for both. The FAQ in [readme.txt](readme.txt) has more on widgets, post formats, the header and the layouts.
+Lovecraft Blocks is a new theme, not an update to [Lovecraft](https://wordpress.org/themes/lovecraft/), so you can try it without changing anything in Lovecraft. Block themes don’t have widget areas, so your Lovecraft widgets won’t show in Lovecraft Blocks. They aren’t deleted, though, and they come back if you switch back to Lovecraft. In Lovecraft Blocks, you edit the sidebar and footer with blocks in the Site Editor, and the Widgets pattern category has ready-made sections for both. The FAQ in [readme.txt](readme.txt) has more on widgets, post formats, the header, the header image and the layouts.
 
 ## Contributing
 Do you have a bug report or feature request? Feel free to create an issue, and I’ll take a look at it. You can also create a pull request if you have a solution ready.
