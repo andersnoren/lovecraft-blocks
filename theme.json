@@ -76,7 +76,6 @@
 			"typography": {
 				"letter-spacing": {
 					"large": "-0.01em",
-					"uppercase": "0.05em",
 					"x-large": "-0.0125em",
 					"xx-large": "-0.015em"
 				},
@@ -338,7 +337,7 @@
 				{
 					"fluid": false,
 					"name": "Heading 6",
-					"size": "14px",
+					"size": "16px",
 					"slug": "heading-6"
 				}
 			]
@@ -1517,9 +1516,9 @@
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
-					"fontWeight": "700",
-					"letterSpacing": "var(--wp--custom--typography--letter-spacing--uppercase)",
-					"textTransform": "uppercase"
+					"fontWeight": "600",
+					"letterSpacing": "0",
+					"textTransform": "none"
 				}
 			},
 			"heading": {

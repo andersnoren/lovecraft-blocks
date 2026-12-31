@@ -941,8 +941,8 @@ function lovecraft_blocks_heading_font_size_styles() {
 			}
 
 			// The header cells of tables and calendars, and the calendar caption, get the Heading 6 typography except the font
-			// size, which table.css and calendar.css set in em, so it follows the font size of the table. The calendar selector
-			// is stronger than :where(), to override the font weight from Core.
+			// size, which follows the font size of the block. The calendar selector is stronger than :where(), to override the
+			// font weight from Core.
 			$table_styles = wp_style_engine_get_styles(
 				array( 'typography' => array_diff_key( $typography, array( 'fontSize' => true ) ) ),
 				array( 'selector' => ':root :where(.wp-block-calendar caption, .wp-block-table th), .wp-block-calendar table th' )

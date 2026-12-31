@@ -20,9 +20,10 @@
 	font-variant-numeric: tabular-nums;
 }
 
-/* Heading 6 typography from functions.php, since theme.json can't target header cells. */
-.wp-block-table th {
-	font-size: 0.875em;
+/* In line with the cells below, unless the column has an alignment. The Heading 6 typography comes from functions.php, since
+   theme.json can't target header cells. */
+:where( .wp-block-table th ) {
+	text-align: start;
 }
 
 /* Stripes in the theme's gray instead of the fixed one from WordPress. */

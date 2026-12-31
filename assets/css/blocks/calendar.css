@@ -16,11 +16,6 @@
 	padding-bottom: 0.75em;
 }
 
-/* Relative to the Small size, so it scales with the block's font size. */
-.wp-block-calendar :is( caption, th ) {
-	font-size: 0.875em;
-}
-
 .wp-block-calendar th,
 .wp-block-calendar td {
 	padding: 0.5em 0.25em;
