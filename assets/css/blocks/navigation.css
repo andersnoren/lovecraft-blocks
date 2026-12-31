@@ -162,3 +162,10 @@
 .is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open {
 	--lovecraft-blocks-line-color: color-mix( in srgb, currentColor 15%, transparent );
 }
+
+/* Core uses the page margins as padding for the overlay. These line it up with the header bar on phones. */
+.is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open {
+	--wp--style--root--padding-left: calc( var(--wp--preset--spacing--20) + var(--wp--preset--spacing--body-margin) );
+	--wp--style--root--padding-right: calc( var(--wp--preset--spacing--20) + var(--wp--preset--spacing--body-margin) );
+	--wp--style--root--padding-top: calc( var(--wp--preset--spacing--10) + var(--wp--preset--spacing--40) );
+}
