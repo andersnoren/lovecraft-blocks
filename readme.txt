@@ -64,6 +64,9 @@ On tablets and computers, the navigation bar stays at the top of the screen whil
 
 To change it, open the Site Editor (Appearance → Editor), select the navigation bar, choose “Edit original”, and select the Group block that holds the menu. To make it scroll away on all screens, set Position to Default in the block settings. To make it stick on phones too, pick Mobile in the device preview menu in the top toolbar, make sure “Responsive styles” is checked, and set Position to Sticky.
 
+= How do I stop the sidebar from staying in view when I scroll? =
+Open the Site Editor (Appearance → Editor), select the sidebar, choose “Edit original”, select the Sidebar group, and change Position to Default in its settings.
+
 = Can I use the layout without the sidebar by default? =
 Yes. In the Site Editor, open the Pages or Single Posts template, and pick a layout under Design in the sidebar. Pages can be set to Pages No Sidebar or Pages Full Width, and posts to Single Posts No Sidebar. To change the layout of a single post or page, pick the Post No Sidebar, Page No Sidebar or Page Full Width template in its settings instead.
 
