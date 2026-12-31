@@ -16,7 +16,7 @@
 
 	<!-- wp:query {"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false,"excludeCurrent":true}} -->
 	<div class="wp-block-query">
-		<!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|grid-gutter"},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|20"},"layout":{"columnCount":1,"minimumColumnWidth":null}}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"12rem"}} -->
+		<!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|grid-gutter"},"@mobile":{"layout":{"columnCount":1,"minimumColumnWidth":null}}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"12rem"}} -->
 			<!-- wp:group {"className":"is-style-lovecraft-blocks-card","style":{"dimensions":{"minHeight":"100%"},"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group is-style-lovecraft-blocks-card" style="min-height:100%">
 				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2","sizeSlug":"medium_large","useFirstImageFromPost":true,"className":"is-style-lovecraft-blocks-featured-image-placeholder is-style-lovecraft-blocks-featured-image-zoom","style":{"border":{"radius":"0"}}} /-->
