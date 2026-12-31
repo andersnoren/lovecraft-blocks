@@ -14,7 +14,7 @@
 /* DESKTOP */
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item {
-	padding: 1.15em 0;
+	padding: .65em 0;
 }
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) :where( .wp-block-navigation__container, .wp-block-navigation__container > .wp-block-page-list ) > .wp-block-navigation-item + .wp-block-navigation-item::before {
@@ -58,13 +58,14 @@
 /* Sub menus: a card below the header bar, with its text in line with the item above it. */
 
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container {
+	--lovecraft-blocks-submenu-gap: calc( var(--wp--preset--spacing--40) + var(--wp--preset--spacing--20) );
 	--lovecraft-blocks-submenu-padding: 20px;
 	border: 0;
 	border-radius: var(--wp--preset--border-radius--medium);
 	box-shadow: 0 4px 24px color-mix( in srgb, var(--wp--preset--color--contrast) 14%, transparent );
 	inset-inline-start: calc( -1 * var(--lovecraft-blocks-submenu-padding) );
 	padding: var(--wp--preset--spacing--30) 0;
-	top: calc( 100% + var(--wp--preset--spacing--40) );
+	top: calc( 100% + var(--lovecraft-blocks-submenu-gap) );
 }
 
 /* All items but the first start with a slash. */
@@ -80,7 +81,7 @@
 /* Bridges the gap, so the sub menu stays open on the way to it. */
 .is-style-lovecraft-blocks-navigation-slash-separator .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__submenu-container::before {
 	content: "";
-	height: var(--wp--preset--spacing--40);
+	height: var(--lovecraft-blocks-submenu-gap);
 	inset: auto 0 100%;
 	position: absolute;
 }
