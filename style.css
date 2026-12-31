@@ -209,8 +209,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	display: none;
 }
 
-/* Hide the slash when comments are closed, or when there are no categories. The blocks output nothing then. */
-.lovecraft-blocks-meta-comments:not(:has(.wp-block-post-comments-link)),
+/* Hide the slash when there are no categories. The block outputs nothing then. */
 .lovecraft-blocks-meta-categories:not(:has(.wp-block-post-terms)) {
 	display: none;
 }

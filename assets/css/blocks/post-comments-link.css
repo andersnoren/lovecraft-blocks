@@ -1,25 +1,21 @@
-/* BLOCK STYLES: Icon and Count, Button With Icon and Count */
+/* BLOCK STYLE: Button With Icon and Count */
 
-.wp-block-post-comments-link:is(.is-style-lovecraft-blocks-comments-link-count, .is-style-lovecraft-blocks-comments-link-button) {
+.is-style-lovecraft-blocks-comments-link-button {
 	white-space: nowrap;
-}
-
-/* Inside the link, so it follows the link color. Centered on the cap height. */
-:is(.is-style-lovecraft-blocks-comments-link-count, .is-style-lovecraft-blocks-comments-link-button) a::before {
-	background-color: currentColor;
-	content: "";
-	display: inline-block;
-	height: 1.125em;
-	margin-inline-end: .5em;
-	mask: url(../../icons/comment.svg) center / contain no-repeat;
-	vertical-align: calc((1cap - 1.125em) / 2);
-	width: 1.125em;
 }
 
 .is-style-lovecraft-blocks-comments-link-button a {
 	display: block;
 }
 
+/* Inside the link, so it follows the link color. Centered on the cap height. */
 .is-style-lovecraft-blocks-comments-link-button a::before {
+	background-color: currentColor;
+	content: "";
+	display: inline-block;
+	height: 1.125em;
 	margin-inline-end: .35em;
+	mask: url(../../icons/comment.svg) center / contain no-repeat;
+	vertical-align: calc((1cap - 1.125em) / 2);
+	width: 1.125em;
 }

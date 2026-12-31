@@ -120,15 +120,3 @@
 		padding-block-start: 1em;
 	}
 }
-
-/* BLOCK STYLE: Line above */
-
-/* Keeps the link to the next page to the right on the first page. */
-.is-style-lovecraft-blocks-pagination-line-above > .wp-block-query-pagination-next {
-	margin-block: 0;
-	margin-inline-start: auto;
-}
-
-.is-style-lovecraft-blocks-pagination-line-above > .wp-block-query-pagination-previous {
-	margin-block: 0;
-}

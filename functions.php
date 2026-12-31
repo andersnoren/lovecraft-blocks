@@ -109,14 +109,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/post-comments-link',
-			array(
-				'name'  => 'lovecraft-blocks-comments-link-count',
-				'label' => __( 'Icon and count', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/post-excerpt',
 			array(
 				'name'  => 'lovecraft-blocks-clamp-lines-2',
@@ -161,14 +153,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 			array(
 				'name'  => 'lovecraft-blocks-posts-separated',
 				'label' => __( 'Separate each item with a bar', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
-			'core/post-template',
-			array(
-				'name'  => 'lovecraft-blocks-posts-lined',
-				'label' => __( 'Separate each item with a line', 'lovecraft-blocks' ),
 			)
 		);
 
@@ -1040,7 +1024,7 @@ add_filter( 'comment_form_defaults', 'lovecraft_blocks_comment_form_title' );
 
 
 /**
- * Show only the number in the Comments Link block with the "Icon and count" and "Button with icon and count" styles.
+ * Show only the number in the Comments Link block with the "Button with icon and count" style.
  *
  * The block's own text, like "2 comments on Post title", moves into screen reader text, so screen readers still hear
  * the full link text. The icon is drawn by the block style's stylesheet. The button is hidden when there are no comments.
@@ -1054,10 +1038,7 @@ add_filter( 'comment_form_defaults', 'lovecraft_blocks_comment_form_title' );
  */
 function lovecraft_blocks_comments_link_count( $block_content, $block, $instance ) {
 
-	$class_name = $block['attrs']['className'] ?? '';
-	$is_button  = str_contains( $class_name, 'is-style-lovecraft-blocks-comments-link-button' );
-
-	if ( '' === $block_content || ( ! $is_button && ! str_contains( $class_name, 'is-style-lovecraft-blocks-comments-link-count' ) ) ) {
+	if ( '' === $block_content || ! str_contains( $block['attrs']['className'] ?? '', 'is-style-lovecraft-blocks-comments-link-button' ) ) {
 		return $block_content;
 	}
 
@@ -1067,7 +1048,7 @@ function lovecraft_blocks_comments_link_count( $block_content, $block, $instance
 
 	$comments_number = (int) get_comments_number( $instance->context['postId'] );
 
-	if ( $is_button && ! $comments_number ) {
+	if ( ! $comments_number ) {
 		return '';
 	}
 
