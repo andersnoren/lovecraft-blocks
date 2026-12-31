@@ -950,10 +950,11 @@ add_action( 'enqueue_block_assets', 'lovecraft_blocks_heading_font_size_styles' 
 
 
 /**
- * Render the site title as a paragraph instead of a heading on all pages except the front page and the blog index.
+ * Render the site title as a paragraph instead of a heading on all pages except the blog.
  *
- * On other pages, the page has its own main heading, like the post title or the archive title. Only applies when the
- * Site Title block uses its default heading level (H1), so a level chosen in the editor is respected.
+ * On other pages, a static front page included, the page has its own main heading, like the post title or the archive
+ * title. Only applies when the Site Title block uses its default heading level (H1), so a level chosen in the editor is
+ * respected.
  *
  * @since Lovecraft Blocks 1.0
  *
@@ -963,7 +964,7 @@ add_action( 'enqueue_block_assets', 'lovecraft_blocks_heading_font_size_styles' 
  */
 function lovecraft_blocks_site_title_tag( $block_content, $block ) {
 
-	if ( is_front_page() || is_home() ) {
+	if ( is_home() ) {
 		return $block_content;
 	}
 
