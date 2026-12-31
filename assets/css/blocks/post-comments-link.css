@@ -33,7 +33,6 @@
 
 .lovecraft-blocks-post-top > .wp-block-post-comments-link:has(+ .wp-block-post-terms)::after {
 	background-color: color-mix(in srgb, var(--wp--preset--color--contrast-5) 75%, transparent);
-	border-radius: 2px;
 	content: "";
-	width: 2px;
+	width: 1px;
 }
