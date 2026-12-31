@@ -561,8 +561,8 @@
 			},
 			"core/comment-content": {
 				"typography": {
-					"fontFamily": "var(--wp--preset--font-family--accent)",
-					"fontSize": "var(--wp--preset--font-size--small)"
+					"fontFamily": "var(--wp--preset--font-family--body)",
+					"fontSize": "clamp(18px, 1.125rem, 20px)"
 				}
 			},
 			"core/comment-date": {
