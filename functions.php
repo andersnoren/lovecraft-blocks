@@ -978,6 +978,33 @@ add_filter( 'render_block_core/site-title', 'lovecraft_blocks_site_title_tag', 1
 
 
 /**
+ * Make the site logo the main heading on the blog when it replaces the site title in the header.
+ *
+ * WordPress sets the site title as the image's alternative text, if it has none, so the heading has the same text as
+ * the site title. A site title that is hidden on desktop doesn't count, since the centered header has one for phones.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The filtered block content.
+ */
+function lovecraft_blocks_site_logo_heading( $block_content, $block ) {
+
+	if ( ! is_home() || 'header' !== ( $block['attrs']['area'] ?? $block['attrs']['tagName'] ?? '' ) ) {
+		return $block_content;
+	}
+
+	if ( preg_match( '/<h1\b(?![^>]*\bwp-block-hidden-desktop\b)/', $block_content ) ) {
+		return $block_content;
+	}
+
+	return preg_replace( '/<div\b([^>]*\bwp-block-site-logo\b[^>]*)>(.*?)<\/div>/s', '<h1$1>$2</h1>', $block_content );
+}
+add_filter( 'render_block_core/template-part', 'lovecraft_blocks_site_logo_heading', 10, 2 );
+
+
+/**
  * Make the comment form title an H2.
  *
  * WordPress renders it as an H3, which skips a level on posts without an H2 in the content and no comments yet. As an
