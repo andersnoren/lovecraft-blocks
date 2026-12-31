@@ -27,32 +27,32 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Courier Prime",
+							"fontFamily": "Zilla Slab",
 							"fontStyle": "normal",
 							"fontWeight": "400",
-							"src": ["file:./assets/fonts/courier-prime/courier-prime-regular.woff2"]
+							"src": ["file:./assets/fonts/zilla-slab/zilla-slab-regular.woff2"]
 						},
 						{
-							"fontFamily": "Courier Prime",
+							"fontFamily": "Zilla Slab",
 							"fontStyle": "italic",
 							"fontWeight": "400",
-							"src": ["file:./assets/fonts/courier-prime/courier-prime-italic.woff2"]
+							"src": ["file:./assets/fonts/zilla-slab/zilla-slab-italic.woff2"]
 						},
 						{
-							"fontFamily": "Courier Prime",
+							"fontFamily": "Zilla Slab",
 							"fontStyle": "normal",
-							"fontWeight": "700",
-							"src": ["file:./assets/fonts/courier-prime/courier-prime-bold.woff2"]
+							"fontWeight": "600",
+							"src": ["file:./assets/fonts/zilla-slab/zilla-slab-semibold.woff2"]
 						},
 						{
-							"fontFamily": "Courier Prime",
+							"fontFamily": "Zilla Slab",
 							"fontStyle": "italic",
-							"fontWeight": "700",
-							"src": ["file:./assets/fonts/courier-prime/courier-prime-bold-italic.woff2"]
+							"fontWeight": "600",
+							"src": ["file:./assets/fonts/zilla-slab/zilla-slab-semibold-italic.woff2"]
 						}
 					],
-					"fontFamily": "\"Courier Prime\", \"Courier New\", Courier, monospace",
-					"name": "Courier Prime",
+					"fontFamily": "\"Zilla Slab\", Rockwell, Georgia, serif",
+					"name": "Zilla Slab",
 					"slug": "heading"
 				},
 				{
@@ -81,36 +81,34 @@
 		"blocks": {
 			"core/post-navigation-link": {
 				"typography": {
-					"letterSpacing": "-0.04em"
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"core/pullquote": {
 				"typography": {
-					"letterSpacing": "-0.04em"
+					"letterSpacing": "-0.01em"
 				}
 			},
 			"core/site-title": {
 				"typography": {
-					"fontWeight": "700",
-					"letterSpacing": "-0.04em"
+					"letterSpacing": "-0.015em"
 				}
 			}
 		},
 		"elements": {
 			"h1": {
 				"typography": {
-					"letterSpacing": "-0.04em"
+					"letterSpacing": "-0.02em"
 				}
 			},
 			"h2": {
 				"typography": {
-					"letterSpacing": "-0.04em"
+					"letterSpacing": "-0.02em"
 				}
 			},
 			"heading": {
 				"typography": {
-					"fontWeight": "700",
-					"letterSpacing": "-0.04em"
+					"letterSpacing": "-0.015em"
 				}
 			}
 		}

@@ -135,10 +135,6 @@ Brygada 1918 font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Brygada+1918
 
-Courier Prime font
-License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
-Source: https://fonts.google.com/specimen/Courier+Prime
-
 EB Garamond font (without the characters and features the theme doesn’t need)
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/EB+Garamond
@@ -166,6 +162,10 @@ Source: https://fonts.google.com/specimen/Newsreader
 Playfair Display font
 License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
 Source: https://fonts.google.com/specimen/Playfair+Display
+
+Zilla Slab font
+License: SIL Open Font License, 1.1, https://opensource.org/licenses/OFL-1.1
+Source: https://fonts.google.com/specimen/Zilla+Slab
 
 Header image (assets/images/header.webp)
 A cropped version of "Vršič 2014 (2).jpg" by Aleš Krivec.
