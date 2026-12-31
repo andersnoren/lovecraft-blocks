@@ -113,6 +113,11 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	}
 }
 
+/* The header bar and the sub menus. Black at 14% on a white base color, and up to 50% on a dark one, where a weaker shadow wouldn't show. */
+:root {
+	--lovecraft-blocks-shadow: 0 4px 24px lab(from var(--wp--preset--color--base) 0 0 0 / calc(.56 - l * .0042));
+}
+
 /* A shadow that fades in as the page scrolls below the sticky bar. Browsers without scroll-driven animations don't show it. */
 @supports (animation-timeline: scroll()) {
 	@media (min-width: 600px) {
@@ -144,7 +149,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 		}
 
 		to {
-			box-shadow: 0 4px 24px color-mix(in srgb, var(--wp--preset--color--contrast) 14%, transparent);
+			box-shadow: var(--lovecraft-blocks-shadow);
 		}
 	}
 }

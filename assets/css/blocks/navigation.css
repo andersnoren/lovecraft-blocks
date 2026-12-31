@@ -62,7 +62,7 @@
 	--lovecraft-blocks-submenu-padding: 20px;
 	border: 0;
 	border-radius: var(--wp--preset--border-radius--medium);
-	box-shadow: 0 4px 24px color-mix( in srgb, var(--wp--preset--color--contrast) 14%, transparent );
+	box-shadow: var(--lovecraft-blocks-shadow);
 	inset-inline-start: calc( -1 * var(--lovecraft-blocks-submenu-padding) );
 	padding: var(--wp--preset--spacing--30) 0;
 	top: calc( 100% + var(--lovecraft-blocks-submenu-gap) );
