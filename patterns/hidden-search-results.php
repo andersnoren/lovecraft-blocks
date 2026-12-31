@@ -17,11 +17,17 @@
 
 			<!-- wp:post-excerpt {"excerptLength":25,"className":"is-style-lovecraft-blocks-clamp-lines-3","style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}},"typography":{"lineHeight":"1.4"}}} /-->
 
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Date and categories', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|10","margin":{"top":"var:preset|spacing|40"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"x-small","fontFamily":"accent","layout":{"type":"flex","flexWrap":"wrap"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Date and categories', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30","margin":{"top":"var:preset|spacing|40"}},"elements":{"link":{"color":{"text":"var:preset|color|contrast-3"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"},"typography":{"textDecoration":"underline"}}}},"typography":{"fontWeight":"500"}},"textColor":"contrast-3","fontSize":"x-small","fontFamily":"accent","layout":{"type":"flex","flexWrap":"nowrap"}} -->
 			<div class="wp-block-group has-contrast-3-color has-text-color has-link-color has-accent-font-family has-x-small-font-size" style="margin-top:var(--wp--preset--spacing--40);font-weight:500">
-				<!-- wp:post-date /-->
+				<!-- wp:post-date {"isLink":true,"style":{"layout":{"selfStretch":"fixedNoShrink","flexSize":"max-content"}}} /-->
 
-				<!-- wp:post-terms {"term":"category","prefix":"/ ","fontSize":"x-small"} /-->
+				<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Categories', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"className":"lovecraft-blocks-meta-categories","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<div class="wp-block-group lovecraft-blocks-meta-categories">
+					<!-- wp:icon {"icon":"lovecraft-blocks/slash","textColor":"contrast-4","style":{"dimensions":{"width":"0.5em"}}} /-->
+
+					<!-- wp:post-terms {"term":"category","fontSize":"x-small"} /-->
+				</div>
+				<!-- /wp:group -->
 			</div>
 			<!-- /wp:group -->
 		</div>

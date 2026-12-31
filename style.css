@@ -175,8 +175,9 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	display: none;
 }
 
-/* When comments are closed, the Comments Link block outputs nothing. */
-.lovecraft-blocks-meta-comments:not(:has(.wp-block-post-comments-link)) {
+/* Hide the slash when comments are closed, or when there are no categories. The blocks output nothing then. */
+.lovecraft-blocks-meta-comments:not(:has(.wp-block-post-comments-link)),
+.lovecraft-blocks-meta-categories:not(:has(.wp-block-post-terms)) {
 	display: none;
 }
 
