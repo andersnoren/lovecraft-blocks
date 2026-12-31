@@ -40,3 +40,58 @@
 .wp-block-query-pagination-next:not(:has(.wp-block-query-pagination-next-arrow)):dir(rtl)::after {
 	mask-image: url(../../icons/arrow-left.svg);
 }
+
+/* BLOCK STYLE: Cards */
+
+/* The links share the width, and a single link fills it. The text sits next to its arrow, at the outer edge. */
+.is-style-lovecraft-blocks-pagination-cards > :is(.wp-block-query-pagination-previous, .wp-block-query-pagination-next) {
+	align-items: center;
+	box-sizing: border-box;
+	display: flex;
+	flex: 1 1 0;
+	margin-block: 0;
+}
+
+.is-style-lovecraft-blocks-pagination-cards > .wp-block-query-pagination-next {
+	justify-content: flex-end;
+	text-align: end;
+}
+
+.is-style-lovecraft-blocks-pagination-cards > a::before,
+.is-style-lovecraft-blocks-pagination-cards > a::after {
+	flex-shrink: 0;
+}
+
+/* Page numbers aren't in the pattern, but can be added between the links. On phones, they get a row of their own below. */
+.is-style-lovecraft-blocks-pagination-cards > .wp-block-query-pagination-numbers {
+	align-items: center;
+	align-self: center;
+	font-family: var(--wp--preset--font-family--accent);
+	font-size: var(--wp--preset--font-size--small);
+	gap: 1em;
+	margin-block: 0;
+}
+
+.is-style-lovecraft-blocks-pagination-cards > .wp-block-query-pagination-numbers > a:where(:not(:hover)) {
+	color: inherit;
+}
+
+.is-style-lovecraft-blocks-pagination-cards > .wp-block-query-pagination-numbers > a {
+	background: none;
+	padding: 0;
+}
+
+.is-style-lovecraft-blocks-pagination-cards > .wp-block-query-pagination-numbers > .current {
+	color: var(--wp--preset--color--contrast);
+	text-decoration: underline;
+	text-underline-offset: .3em;
+}
+
+@media (max-width: 599px) {
+	.is-style-lovecraft-blocks-pagination-cards > .wp-block-query-pagination-numbers {
+		flex-basis: 100%;
+		justify-content: center;
+		order: 1;
+		padding-block-start: 1em;
+	}
+}
