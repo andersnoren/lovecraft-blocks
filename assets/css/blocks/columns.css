@@ -1,0 +1,12 @@
+/* BLOCK STYLE: Stack on tablets */
+
+/* WordPress stacks columns up to 781px, and there's no setting for it. The width is the same as the tablet width in theme.json. */
+@media (max-width: 1023px) {
+	.wp-block-columns.is-style-lovecraft-blocks-columns-stack-tablets {
+		flex-wrap: wrap !important;
+	}
+
+	.wp-block-columns.is-style-lovecraft-blocks-columns-stack-tablets > .wp-block-column {
+		flex-basis: 100% !important;
+	}
+}

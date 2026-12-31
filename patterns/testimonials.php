@@ -17,8 +17,8 @@
 	<h2 class="wp-block-heading has-heading-6-font-size" style="margin-bottom:0"><?php echo esc_html_x( 'What Readers Say', 'Testimonials pattern heading', 'lovecraft-blocks' ); ?></h2>
 	<!-- /wp:heading -->
 
-	<!-- wp:columns {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"0"},"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}}} -->
-	<div class="wp-block-columns" style="margin-top:var(--wp--preset--spacing--50);margin-bottom:0">
+	<!-- wp:columns {"className":"is-style-lovecraft-blocks-columns-stack-tablets","style":{"spacing":{"margin":{"top":"var:preset|spacing|50","bottom":"0"},"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|50"}}}} -->
+	<div class="wp-block-columns is-style-lovecraft-blocks-columns-stack-tablets" style="margin-top:var(--wp--preset--spacing--50);margin-bottom:0">
 		<!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"},"border":{"radius":"var(--wp--preset--border-radius--small)"},"css":"aspect-ratio: 1;","@tablet":{"css":"aspect-ratio: auto;"},"@mobile":{"css":"aspect-ratio: auto;"}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
 		<div class="wp-block-column has-custom-css has-base-color has-contrast-background-color has-text-color has-background" style="border-radius:var(--wp--preset--border-radius--small);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
 			<!-- wp:pullquote {"textAlign":"left","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"medium"} -->

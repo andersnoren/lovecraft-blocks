@@ -93,6 +93,14 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
+			'core/columns',
+			array(
+				'name'  => 'lovecraft-blocks-columns-stack-tablets',
+				'label' => __( 'Stack on tablets', 'lovecraft-blocks' ),
+			)
+		);
+
+		register_block_style(
 			'core/navigation',
 			array(
 				'name'  => 'lovecraft-blocks-navigation-slash-separator',
@@ -443,6 +451,7 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 			'core/breadcrumbs'          => 'breadcrumbs',
 			'core/button'               => 'button',
 			'core/calendar'             => 'calendar',
+			'core/columns'              => 'columns',
 			'core/comments'             => 'comments',
 			'core/comments-pagination'  => 'comments-pagination',
 			'core/details'              => 'details',
