@@ -1,19 +1,3 @@
-/* BLOCK STYLE: Separate each item with a bar */
-
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated > li + li {
-	margin-top: var(--wp--preset--spacing--80);
-}
-
-.wp-block-post-template.is-style-lovecraft-blocks-posts-separated > li + li::before {
-	background-color: var( --wp--preset--color--contrast-4 );
-	border-radius: 2px;
-	content: "";
-	display: block;
-	height: 4px;
-	margin-bottom: var(--wp--preset--spacing--80);
-}
-
-
 /* BLOCK STYLES: Clickable items, and Separated, clickable items */
 
 /* Not for posts with full content, since the overlay covers the whole post. */

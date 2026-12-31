@@ -77,14 +77,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/query-title',
-			array(
-				'name'  => 'lovecraft-blocks-line-below',
-				'label' => __( 'Line below', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
 			'core/term-template',
 			array(
 				'name'  => 'lovecraft-blocks-terms-separated-clickable',
@@ -145,14 +137,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 			array(
 				'name'  => 'lovecraft-blocks-featured-image-header-image',
 				'label' => __( 'Header image when empty', 'lovecraft-blocks' ),
-			)
-		);
-
-		register_block_style(
-			'core/post-template',
-			array(
-				'name'  => 'lovecraft-blocks-posts-separated',
-				'label' => __( 'Separate each item with a bar', 'lovecraft-blocks' ),
 			)
 		);
 
@@ -498,18 +482,6 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 					'handle' => 'lovecraft-blocks-list-separated',
 					'src'    => get_template_directory_uri() . '/assets/css/block-styles/list-separated.css',
 					'path'   => get_template_directory() . '/assets/css/block-styles/list-separated.css',
-					'ver'    => $theme_version,
-				)
-			);
-		}
-
-		foreach ( array( 'core/query-title' ) as $block_name_with_namespace ) {
-			wp_enqueue_block_style(
-				$block_name_with_namespace,
-				array(
-					'handle' => 'lovecraft-blocks-lines',
-					'src'    => get_template_directory_uri() . '/assets/css/block-styles/lines.css',
-					'path'   => get_template_directory() . '/assets/css/block-styles/lines.css',
 					'ver'    => $theme_version,
 				)
 			);
