@@ -22,14 +22,14 @@
 		<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'Latest Posts', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
 		<!-- /wp:heading -->
 
-		<!-- wp:query {"query":{"perPage":30,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+		<!-- wp:query {"query":{"perPage":30,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"ignore","inherit":false}} -->
 		<div class="wp-block-query">
-			<!-- wp:post-template {"style":{"spacing":{"blockGap":"0.5em"}},"layout":{"type":"default"}} -->
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40","padding":{"bottom":"0.5em"}},"border":{"bottom":{"color":"var:preset|color|contrast-4","width":"1px","style":"solid"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
-				<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--contrast-4);border-bottom-style:solid;border-bottom-width:1px;padding-bottom:0.5em">
-					<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"typography":{"lineHeight":"1.5"}},"fontSize":"small","fontFamily":"body"} /-->
+			<!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40","padding":{"bottom":"var:preset|spacing|30"}},"border":{"bottom":{"color":"var:preset|color|contrast-4","width":"1px","style":"solid"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+				<div class="wp-block-group" style="border-bottom-color:var(--wp--preset--color--contrast-4);border-bottom-style:solid;border-bottom-width:1px;padding-bottom:var(--wp--preset--spacing--30)">
+					<!-- wp:post-title {"level":0,"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|contrast-2"},"typography":{"textDecoration":"none"},":hover":{"color":{"text":"var:preset|color|accent-1"}}}},"typography":{"fontSize":"calc(17rem / 16)","fontWeight":"600","letterSpacing":"-0.01em","lineHeight":"1.3"}},"fontFamily":"heading"} /-->
 
-					<!-- wp:post-date {"style":{"typography":{"lineHeight":"1.5","textAlign":"right"},"layout":{"selfStretch":"fixedNoShrink","flexSize":"max-content"}},"textColor":"contrast-3","fontSize":"x-small"} /-->
+					<!-- wp:post-date {"style":{"typography":{"lineHeight":"1.3","textAlign":"right"},"layout":{"selfStretch":"fixedNoShrink","flexSize":"max-content"}},"textColor":"contrast-3","fontSize":"x-small"} /-->
 				</div>
 				<!-- /wp:group -->
 			<!-- /wp:post-template -->
@@ -42,7 +42,7 @@
 	<div class="wp-block-columns">
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by year', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by year', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-3"} -->
 				<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'By Year', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
@@ -56,7 +56,7 @@
 
 		<!-- wp:column -->
 		<div class="wp-block-column">
-			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by month', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
+			<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Archives by month', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group">
 				<!-- wp:heading {"fontSize":"heading-3"} -->
 				<h2 class="wp-block-heading has-heading-3-font-size"><?php echo esc_html_x( 'By Month', 'Archives page heading', 'lovecraft-blocks' ); ?></h2>
