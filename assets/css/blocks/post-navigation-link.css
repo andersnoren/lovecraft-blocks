@@ -131,3 +131,20 @@
 		transform: scaleX(-1);
 	}
 }
+
+/* The arrow moves a little in its direction. */
+@media (prefers-reduced-motion: no-preference) {
+	.is-style-lovecraft-blocks-image-arrow > a::before {
+		transition: translate .3s cubic-bezier(.2, .7, .3, 1);
+	}
+
+	.post-navigation-link-next.is-style-lovecraft-blocks-image-arrow > a:is(:hover, :focus-visible)::before,
+	.post-navigation-link-previous.is-style-lovecraft-blocks-image-arrow:dir(rtl) > a:is(:hover, :focus-visible)::before {
+		translate: .25em;
+	}
+
+	.post-navigation-link-previous.is-style-lovecraft-blocks-image-arrow > a:is(:hover, :focus-visible)::before,
+	.post-navigation-link-next.is-style-lovecraft-blocks-image-arrow:dir(rtl) > a:is(:hover, :focus-visible)::before {
+		translate: -.25em;
+	}
+}

@@ -27,3 +27,21 @@
 .wp-block-comments-pagination-next:not(:has(.wp-block-comments-pagination-next-arrow)):dir(rtl)::after {
 	mask-image: url(../../icons/arrow-left.svg);
 }
+
+/* The arrows move a little in their direction. */
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-comments-pagination-previous::before,
+	.wp-block-comments-pagination-next::after {
+		transition: translate .3s cubic-bezier(.2, .7, .3, 1);
+	}
+
+	.wp-block-comments-pagination-previous:is(:hover, :focus-visible)::before,
+	.wp-block-comments-pagination-next:is(:hover, :focus-visible):dir(rtl)::after {
+		translate: -.25em;
+	}
+
+	.wp-block-comments-pagination-next:is(:hover, :focus-visible)::after,
+	.wp-block-comments-pagination-previous:is(:hover, :focus-visible):dir(rtl)::before {
+		translate: .25em;
+	}
+}
