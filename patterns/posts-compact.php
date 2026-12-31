@@ -12,8 +12,8 @@
  */
 
 ?>
-<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"metadata":{"name":"<?php echo esc_attr_x( 'Compact post list', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"layout":{"type":"default"}} -->
-<div class="wp-block-query">
+<!-- wp:query {"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"align":"full","metadata":{"name":"<?php echo esc_attr_x( 'Compact post list', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-query alignfull">
 	<!-- wp:post-template {"className":"is-style-lovecraft-blocks-posts-lined","layout":{"type":"default"}} -->
 		<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"stretch"}} -->
 		<div class="wp-block-group">
@@ -60,10 +60,10 @@
 		<!-- /wp:group -->
 	<!-- /wp:post-template -->
 
-	<!-- wp:query-pagination {"className":"is-style-lovecraft-blocks-lines-above-below","style":{"spacing":{"margin":{"top":"var:preset|spacing|90"}}},"fontFamily":"accent","layout":{"type":"flex","justifyContent":"space-between"}} -->
-		<!-- wp:query-pagination-previous /-->
+	<!-- wp:query-pagination {"align":"full","className":"is-style-lovecraft-blocks-pagination-line-above","style":{"spacing":{"margin":{"top":"var:preset|spacing|80"}},"@mobile":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
+		<!-- wp:query-pagination-previous {"label":"<?php echo esc_attr_x( 'Previous page', 'Pagination link', 'lovecraft-blocks' ); ?>"} /-->
 
-		<!-- wp:query-pagination-next /-->
+		<!-- wp:query-pagination-next {"label":"<?php echo esc_attr_x( 'Next page', 'Pagination link', 'lovecraft-blocks' ); ?>"} /-->
 	<!-- /wp:query-pagination -->
 
 	<!-- wp:query-no-results -->
