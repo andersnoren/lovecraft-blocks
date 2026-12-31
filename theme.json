@@ -180,20 +180,20 @@
 				{
 					"fontFace": [
 						{
-							"fontFamily": "Gelasio",
+							"fontFamily": "Newsreader",
 							"fontStyle": "normal",
 							"fontWeight": "400 700",
-							"src": ["file:./assets/fonts/gelasio/gelasio.woff2"]
+							"src": ["file:./assets/fonts/newsreader/newsreader.woff2"]
 						},
 						{
-							"fontFamily": "Gelasio",
+							"fontFamily": "Newsreader",
 							"fontStyle": "italic",
 							"fontWeight": "400 700",
-							"src": ["file:./assets/fonts/gelasio/gelasio-italic.woff2"]
+							"src": ["file:./assets/fonts/newsreader/newsreader-italic.woff2"]
 						}
 					],
-					"fontFamily": "Gelasio, Georgia, \"Times New Roman\", serif",
-					"name": "Gelasio",
+					"fontFamily": "Newsreader, Georgia, \"Times New Roman\", serif",
+					"name": "Newsreader",
 					"slug": "body"
 				},
 				{
@@ -256,11 +256,11 @@
 				},
 				{
 					"fluid": {
-						"min": "17px",
-						"max": "18px"
+						"min": "18px",
+						"max": "20px"
 					},
 					"name": "Medium",
-					"size": "18px",
+					"size": "20px",
 					"slug": "medium"
 				},
 				{
