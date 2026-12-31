@@ -36,6 +36,27 @@ add_action( 'wp_enqueue_scripts', 'lovecraft_blocks_styles' );
 
 
 /**
+ * Enqueue the script that keeps the height of the sticky header in a CSS variable.
+ *
+ * @since Lovecraft Blocks 1.0
+ * @return void
+ */
+function lovecraft_blocks_scripts() {
+	wp_enqueue_script(
+		'lovecraft-blocks-header-height',
+		get_template_directory_uri() . '/assets/js/header-height.js',
+		array(),
+		wp_get_theme( get_template() )->get( 'Version' ),
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
+}
+add_action( 'wp_enqueue_scripts', 'lovecraft_blocks_scripts' );
+
+
+/**
  * Register block styles.
  */
 if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
