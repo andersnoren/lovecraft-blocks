@@ -29,6 +29,32 @@
 		},
 	} );
 
+	// Shows the author and date of the comment, or the words "Author" and "Date" for the placeholder comments in templates.
+	wp.blocks.registerBlockBindingsSource( {
+		name: 'lovecraft-blocks/comment-byline',
+		getValues: function ( args ) {
+			var values = {};
+			var settings = window.lovecraftBlocksBindings;
+			var id = args.context ? parseInt( args.context.commentId, 10 ) : 0;
+			var comment = id > 0 ? args.select( 'core' ).getEntityRecord( 'root', 'comment', id ) : null;
+
+			Object.keys( args.bindings ).forEach( function ( attribute ) {
+				if ( ! settings ) {
+					values[ attribute ] = '';
+					return;
+				}
+
+				var author = wp.escapeHtml.escapeHTML( comment && comment.author_name ? comment.author_name : settings.postByline.authorPlaceholder );
+				var date = wp.escapeHtml.escapeHTML( comment && comment.date ? wp.date.dateI18n( settings.dateFormat, comment.date ) : settings.postByline.datePlaceholder );
+
+				values[ attribute ] = settings.commentByline
+					.replace( '%1$s', function () { return author; } )
+					.replace( '%2$s', function () { return '<a href="#">' + date + '</a>'; } );
+			} );
+			return values;
+		},
+	} );
+
 	// Shows the author and date of the post. In templates without a post to show, it has the words "Author" and "Date" instead.
 	wp.blocks.registerBlockBindingsSource( {
 		name: 'lovecraft-blocks/post-byline',

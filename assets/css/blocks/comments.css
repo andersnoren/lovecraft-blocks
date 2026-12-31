@@ -50,6 +50,28 @@ body:not(.editor-styles-wrapper) .wp-block-comments:not(:has(> .lovecraft-blocks
 	margin-right: clamp(-48px, 12px - 4.7vw, -36px) !important;
 }
 
+/* AUTHOR AND DATE */
+
+.lovecraft-blocks-comment-byline strong {
+	color: var(--wp--preset--color--contrast-2);
+	font-weight: 600;
+}
+
+.lovecraft-blocks-comment-byline strong a {
+	color: inherit;
+}
+
+/* One row each on phones, without the words between them. */
+@media (max-width: 599px) {
+	.lovecraft-blocks-comment-byline strong {
+		display: block;
+	}
+
+	.lovecraft-blocks-comment-byline-text {
+		display: none;
+	}
+}
+
 /* AUTHOR LABEL */
 
 .lovecraft-blocks-comment-author-label {

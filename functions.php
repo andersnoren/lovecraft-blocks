@@ -738,8 +738,65 @@ function lovecraft_blocks_get_search_term() {
 
 
 /**
+ * Get the author and date of a comment as one sentence, with links to the author's website and to the comment.
+ *
+ * The words around the author and date are in an element of their own. They're hidden on phones, where the author and the
+ * date are on separate rows (see comments.css).
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $author The author, as HTML.
+ * @param string $date   The date, as HTML.
+ * @return string The sentence.
+ */
+function lovecraft_blocks_format_comment_byline( $author, $date ) {
+	/* translators: 1: Name of the comment author, 2: Date of the comment. */
+	$format = _x( '%1$s on %2$s', 'Comment author and date', 'lovecraft-blocks' );
+	$format = preg_replace( '/(?:^|(?<=\$s))((?:(?!%\d\$s).)+)/su', '<span class="lovecraft-blocks-comment-byline-text">$1</span>', esc_html( $format ) );
+
+	return sprintf( $format, '<strong>' . $author . '</strong>', $date );
+}
+
+
+/**
+ * Get the author and date of the current comment, for the block binding.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param array    $source_args    The arguments of the binding.
+ * @param WP_Block $block_instance The block instance.
+ * @return string The byline.
+ */
+function lovecraft_blocks_get_comment_byline( $source_args, $block_instance ) {
+	$comment = get_comment( $block_instance->context['commentId'] ?? 0 );
+
+	if ( ! $comment ) {
+		return '';
+	}
+
+	$author     = esc_html( wp_strip_all_tags( get_comment_author( $comment ) ) );
+	$author_url = get_comment_author_url( $comment );
+	$commenter  = wp_get_current_commenter();
+
+	// Like the Comment Author Name block, comments that wait for approval only have a link for those who have commented.
+	if ( $author_url && ( '0' !== $comment->comment_approved || ! empty( $commenter['comment_author'] ) ) ) {
+		$author = sprintf( '<a rel="external nofollow ugc" href="%1$s">%2$s</a>', esc_url( $author_url ), $author );
+	}
+
+	$date = sprintf(
+		'<a href="%1$s"><time datetime="%2$s">%3$s</time></a>',
+		esc_url( get_comment_link( $comment ) ),
+		esc_attr( get_comment_date( 'c', $comment ) ),
+		esc_html( get_comment_date( '', $comment ) )
+	);
+
+	return lovecraft_blocks_format_comment_byline( $author, $date );
+}
+
+
+/**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
- * is edited, the label on the post author's comments, the author and date of a post as one sentence, the caption of the
+ * is edited, the label on the post author's comments, the author and date of posts and comments as one sentence, the caption of the
  * post's image, the type of archive, the number of search results and the search term.
  *
  * @since Lovecraft Blocks 1.0
@@ -759,6 +816,15 @@ function lovecraft_blocks_register_block_bindings() {
 		array(
 			'label'              => __( 'Label on the post author’s comments', 'lovecraft-blocks' ),
 			'get_value_callback' => 'lovecraft_blocks_get_comment_author_label',
+			'uses_context'       => array( 'commentId' ),
+		)
+	);
+
+	register_block_bindings_source(
+		'lovecraft-blocks/comment-byline',
+		array(
+			'label'              => __( 'Comment author and date', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_comment_byline',
 			'uses_context'       => array( 'commentId' ),
 		)
 	);
@@ -820,6 +886,7 @@ function lovecraft_blocks_enqueue_block_bindings_script() {
 		'archiveLabel'       => _x( 'Type of archive', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'copyright'          => lovecraft_blocks_get_copyright(),
 		'commentAuthorLabel' => lovecraft_blocks_get_comment_author_label_text(),
+		'commentByline'      => lovecraft_blocks_format_comment_byline( '%1$s', '%2$s' ),
 		'dateFormat'         => get_option( 'date_format' ),
 		'imageCaption'       => _x( 'Image caption', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'searchResultsCount' => _x( 'Number of search results', 'Placeholder in the editor', 'lovecraft-blocks' ),
