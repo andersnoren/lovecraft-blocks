@@ -700,6 +700,26 @@ function lovecraft_blocks_get_archive_label() {
 
 
 /**
+ * Get the number of search results for the label above the search term, like "5 search results".
+ *
+ * @since Lovecraft Blocks 1.0
+ * @return string
+ */
+function lovecraft_blocks_get_search_results_count() {
+	global $wp_query;
+
+	$count = is_search() ? (int) $wp_query->found_posts : 0;
+
+	if ( ! $count ) {
+		return __( 'No search results', 'lovecraft-blocks' );
+	}
+
+	/* translators: %s: The number of search results. */
+	return sprintf( _n( '%s search result', '%s search results', $count, 'lovecraft-blocks' ), number_format_i18n( $count ) );
+}
+
+
+/**
  * Get the search term for the title of the search results, in quotation marks.
  *
  * @since Lovecraft Blocks 1.0
@@ -720,7 +740,7 @@ function lovecraft_blocks_get_search_term() {
 /**
  * Register the theme's block bindings sources: the copyright text, so the year in the footer stays current after the footer
  * is edited, the label on the post author's comments, the author and date of a post as one sentence, the caption of the
- * post's image, the type of archive and the search term.
+ * post's image, the type of archive, the number of search results and the search term.
  *
  * @since Lovecraft Blocks 1.0
  * @return void
@@ -770,6 +790,14 @@ function lovecraft_blocks_register_block_bindings() {
 	);
 
 	register_block_bindings_source(
+		'lovecraft-blocks/search-results-count',
+		array(
+			'label'              => __( 'Number of search results', 'lovecraft-blocks' ),
+			'get_value_callback' => 'lovecraft_blocks_get_search_results_count',
+		)
+	);
+
+	register_block_bindings_source(
 		'lovecraft-blocks/search-term',
 		array(
 			'label'              => __( 'Search term', 'lovecraft-blocks' ),
@@ -794,6 +822,7 @@ function lovecraft_blocks_enqueue_block_bindings_script() {
 		'commentAuthorLabel' => lovecraft_blocks_get_comment_author_label_text(),
 		'dateFormat'         => get_option( 'date_format' ),
 		'imageCaption'       => _x( 'Image caption', 'Placeholder in the editor', 'lovecraft-blocks' ),
+		'searchResultsCount' => _x( 'Number of search results', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'searchTerm'         => _x( '“Search term”', 'Placeholder in the editor', 'lovecraft-blocks' ),
 		'postByline'         => array_merge(
 			lovecraft_blocks_get_post_byline_formats(),

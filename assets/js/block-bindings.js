@@ -78,13 +78,24 @@
 		},
 	} );
 
-	// The archive and search templates have no archive or search to show in the editor, so these two show a placeholder.
+	// The archive and search templates have no archive or search to show in the editor, so these three show a placeholder.
 	wp.blocks.registerBlockBindingsSource( {
 		name: 'lovecraft-blocks/archive-label',
 		getValues: function ( args ) {
 			var values = {};
 			Object.keys( args.bindings ).forEach( function ( attribute ) {
 				values[ attribute ] = window.lovecraftBlocksBindings ? window.lovecraftBlocksBindings.archiveLabel : '';
+			} );
+			return values;
+		},
+	} );
+
+	wp.blocks.registerBlockBindingsSource( {
+		name: 'lovecraft-blocks/search-results-count',
+		getValues: function ( args ) {
+			var values = {};
+			Object.keys( args.bindings ).forEach( function ( attribute ) {
+				values[ attribute ] = window.lovecraftBlocksBindings ? window.lovecraftBlocksBindings.searchResultsCount : '';
 			} );
 			return values;
 		},
