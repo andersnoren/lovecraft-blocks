@@ -9,7 +9,7 @@
 
 ?>
 
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( '404', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( '404', 'Block name in the editor', 'lovecraft-blocks' ); ?>"},"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group">
 	<!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"contrast-4","fontSize":"small","fontFamily":"accent"} -->
 	<p class="has-contrast-4-color has-text-color has-accent-font-family has-small-font-size" style="font-weight:500"><?php echo esc_html_x( 'Error 404', 'Label above the heading for a page that is not found', 'lovecraft-blocks' ); ?></p>
