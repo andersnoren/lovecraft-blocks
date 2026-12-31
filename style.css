@@ -121,6 +121,21 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 			animation-range: 0 120px;
 			animation-timeline: scroll();
 		}
+
+		/* With something above it in the header, the bar isn't sticky until that has scrolled out of view. */
+		body:has(* + .is-position-sticky.lovecraft-blocks-header-bar) {
+			timeline-scope: --lovecraft-blocks-above-header-bar;
+		}
+
+		:has(+ .is-position-sticky.lovecraft-blocks-header-bar) {
+			view-timeline: --lovecraft-blocks-above-header-bar;
+			view-timeline-inset: var(--wp-admin--admin-bar--position-offset, 0px) auto;
+		}
+
+		* + .is-position-sticky.lovecraft-blocks-header-bar {
+			animation-range: exit 100% exit calc(100% + 120px);
+			animation-timeline: --lovecraft-blocks-above-header-bar;
+		}
 	}
 
 	@keyframes lovecraft-blocks-header-shadow {
