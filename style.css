@@ -125,6 +125,11 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	text-wrap: balance;
 }
 
+/* Keeps the date on one line in "Posted by Name on Date". */
+:where(p) time {
+	white-space: nowrap;
+}
+
 /* Tighter lines and letters for text in the larger sizes. The values are in theme.json, so font pairings can change them.
    :where() keeps these below values set on blocks. */
 :where(.has-large-font-size) {

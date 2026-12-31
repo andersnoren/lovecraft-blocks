@@ -3,7 +3,7 @@
 .wp-block-post-terms.is-style-lovecraft-blocks-post-terms-pill {
 	display: flex;
 	flex-wrap: wrap;
-	gap: var( --wp--preset--spacing--20 );
+	gap: var( --wp--preset--spacing--10 );
 }
 
 .is-style-lovecraft-blocks-post-terms-pill .wp-block-post-terms__separator {
