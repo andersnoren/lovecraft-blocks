@@ -1005,6 +1005,21 @@ add_filter( 'render_block_core/template-part', 'lovecraft_blocks_site_logo_headi
 
 
 /**
+ * Bring the right menu along from a classic theme, like Lovecraft.
+ *
+ * Without menu locations, WordPress shows the newest menu in the Navigation block, and not the one the old theme used.
+ * The location is only registered right after the switch, before WordPress maps the old theme's menus to it at the
+ * default priority, so it doesn't add a Menus page to the admin.
+ *
+ * @since Lovecraft Blocks 1.0
+ */
+function lovecraft_blocks_map_classic_menu() {
+	register_nav_menus( array( 'primary' => __( 'Primary Menu', 'lovecraft-blocks' ) ) );
+}
+add_action( 'after_switch_theme', 'lovecraft_blocks_map_classic_menu', 1 );
+
+
+/**
  * Make the comment form title an H2.
  *
  * WordPress renders it as an H3, which skips a level on posts without an H2 in the content and no comments yet. As an

@@ -43,7 +43,7 @@ Block themes don’t have widget areas, so your Lovecraft widgets won’t show i
 
 In Lovecraft Blocks, the sidebar and the footer are template parts that you edit with blocks in the Site Editor (Appearance → Editor). Most widgets have a matching block, like Search, Latest Posts, Categories, Archives, Tag Cloud, Paragraph and Custom HTML. The Widgets pattern category also has more than a dozen ready-made sections for the sidebar and footer, from an About box and recent posts to tags, a featured post and a newsletter signup. The “Footer with topics, latest posts and latest comments” pattern has three columns, like Lovecraft’s Footer One, Two and Three.
 
-Your menu comes along. If you have more than one, WordPress picks the newest, which may not be the one you want. To change it, select the menu in the Site Editor, choose “Edit original”, and select the menu again. Then open the options menu next to its name in the sidebar, and pick another one under “Import Classic Menus”.
+Your menu comes along. To use another one, select the menu in the Site Editor, choose “Edit original”, and select the menu again. Then open the options menu next to its name in the sidebar, and pick a menu under “Import Classic Menus”.
 
 WordPress saves the header image for each theme, so you need to add yours again. See “How do I change the header image?” below. Your logo is saved, and shows when you add a Site Logo block. See “How do I use a logo?”.
 
