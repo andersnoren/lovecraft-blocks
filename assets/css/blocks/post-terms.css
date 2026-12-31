@@ -9,3 +9,9 @@
 .is-style-lovecraft-blocks-post-terms-pill .wp-block-post-terms__separator {
 	display: none;
 }
+
+/* In the row above the title, the pills wrap together with the Featured label and the comments button. Not in the editor,
+   where the block needs a box of its own to be selected. */
+.lovecraft-blocks-post-top > .is-style-lovecraft-blocks-post-terms-pill:not([data-block]) {
+	display: contents;
+}
