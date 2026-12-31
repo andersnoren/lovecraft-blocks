@@ -4,7 +4,7 @@
 [![WordPress 7.2+](https://img.shields.io/badge/WordPress-7.2%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
 [![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
 
-Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic [Lovecraft](https://wordpress.org/themes/lovecraft/) theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, one of them dark, and five font pairings to choose from. It’s built with accessibility in mind.
+Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic [Lovecraft](https://wordpress.org/themes/lovecraft/) theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, two of them dark, and five font pairings to choose from. It’s built with accessibility in mind.
 
 Lovecraft Blocks is in development, and hasn’t been released yet.
 

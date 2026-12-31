@@ -12,7 +12,7 @@ A blog theme, rebuilt from the classic Lovecraft theme as a block theme.
 
 == Description ==
 
-Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, one of them dark, and five font pairings to choose from. It’s built with accessibility in mind.
+Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, two of them dark, and five font pairings to choose from. It’s built with accessibility in mind.
 
 == Accessibility ==
 
@@ -94,7 +94,7 @@ Yes. To change all posts or all pages, open the Single Posts or Pages template i
 * Page No Title: an empty page without a title, for building your own page with patterns. You can only pick this one in the page’s settings.
 
 = How do I change the colors and fonts? =
-Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. There are six color schemes and five font pairings to pick from, named after H. P. Lovecraft and his stories. “The Haunter of the Dark” is a dark color scheme.
+Open the Site Editor and go to Styles. You can change the colors and fonts for the whole site, or for one type of block at a time. There are six color schemes and five font pairings to pick from, named after H. P. Lovecraft and his stories. “The Colour Out of Space” and “The Haunter of the Dark” are dark color schemes.
 
 The default fonts are Brygada 1918 for titles, Newsreader for text, and Hanken Grotesk for menus and details. To get the look of the original Lovecraft theme back, pick “Lovecraft” under both colors and fonts. The font pairing has the original’s fonts, with Gelasio in place of Georgia. Its Lato font doesn’t have all the letters in some languages, like Czech, Hungarian, Romanian and Turkish.
 

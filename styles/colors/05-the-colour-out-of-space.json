@@ -6,47 +6,47 @@
 		"color": {
 			"palette": [
 				{
-					"color": "#ffffff",
+					"color": "#2c1a33",
 					"name": "Base",
 					"slug": "base"
 				},
 				{
-					"color": "#f3ecf5",
+					"color": "#1e1024",
 					"name": "Base 2",
 					"slug": "base-2"
 				},
 				{
-					"color": "#241529",
+					"color": "#f6eef8",
 					"name": "Contrast",
 					"slug": "contrast"
 				},
 				{
-					"color": "#3c2a44",
+					"color": "#dccfe2",
 					"name": "Contrast 2",
 					"slug": "contrast-2"
 				},
 				{
-					"color": "#6b5874",
+					"color": "#b09bb9",
 					"name": "Contrast 3",
 					"slug": "contrast-3"
 				},
 				{
-					"color": "#dccfe2",
+					"color": "#553b60",
 					"name": "Contrast 4",
 					"slug": "contrast-4"
 				},
 				{
-					"color": "#e8ddec",
+					"color": "#3e2847",
 					"name": "Contrast 5",
 					"slug": "contrast-5"
 				},
 				{
-					"color": "#a01a72",
+					"color": "#f58ac8",
 					"name": "Accent 1",
 					"slug": "accent-1"
 				},
 				{
-					"color": "#f283c2",
+					"color": "#99176c",
 					"name": "Accent 2",
 					"slug": "accent-2"
 				}
