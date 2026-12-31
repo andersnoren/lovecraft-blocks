@@ -99,6 +99,19 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	}
 }
 
+/* When the sidebar is hidden with the visibility setting in the editor, hide its column too, or it leaves an empty gap. */
+@media (max-width: 599px) {
+	.wp-block-column:has(> .wp-block-template-part > .wp-block-hidden-mobile:only-child) {
+		display: none;
+	}
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+	.wp-block-column:has(> .wp-block-template-part > .wp-block-hidden-tablet:only-child) {
+		display: none;
+	}
+}
+
 /* A shadow that fades in as the page scrolls below the sticky bar. Browsers without scroll-driven animations don't show it. */
 @supports (animation-timeline: scroll()) {
 	@media (min-width: 600px) {
