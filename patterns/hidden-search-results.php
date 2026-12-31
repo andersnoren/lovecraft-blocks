@@ -42,11 +42,7 @@
 		<!-- /wp:group -->
 	<!-- /wp:post-template -->
 
-	<!-- wp:query-pagination {"className":"is-style-lovecraft-blocks-pagination-cards","style":{"spacing":{"blockGap":"var:preset|spacing|grid-gutter","margin":{"top":"var:preset|spacing|90"}}},"layout":{"type":"flex","justifyContent":"space-between","verticalAlignment":"stretch"}} -->
-		<!-- wp:query-pagination-previous {"label":"<?php echo esc_attr_x( 'Previous page', 'Pagination link', 'lovecraft-blocks' ); ?>"} /-->
-
-		<!-- wp:query-pagination-next {"label":"<?php echo esc_attr_x( 'Next page', 'Pagination link', 'lovecraft-blocks' ); ?>"} /-->
-	<!-- /wp:query-pagination -->
+	<?php get_template_part( 'patterns/hidden-query-pagination' ); // A Pattern block loses the query on the front end. ?>
 
 	<!-- wp:query-no-results -->
 		<!-- wp:group {"className":"is-style-lovecraft-blocks-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}},"@mobile":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}},"layout":{"type":"constrained"}} -->
