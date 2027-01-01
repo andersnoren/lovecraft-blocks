@@ -13,9 +13,9 @@
 	background-color: currentColor;
 	content: "";
 	display: inline-block;
-	height: 1.125em;
+	height: 1em;
 	margin-inline-end: .35em;
 	mask: url(../../icons/comment.svg) center / contain no-repeat;
-	vertical-align: calc((1cap - 1.125em) / 2);
-	width: 1.125em;
+	vertical-align: calc((1cap - 1em) / 2);
+	width: 1em;
 }
