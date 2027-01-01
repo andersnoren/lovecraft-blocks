@@ -296,15 +296,15 @@
 				{
 					"fluid": {
 						"min": "26px",
-						"max": "34px"
+						"max": "36px"
 					},
 					"name": "Heading 2",
-					"size": "34px",
+					"size": "36px",
 					"slug": "heading-2"
 				},
 				{
 					"fluid": {
-						"min": "22px",
+						"min": "23px",
 						"max": "28px"
 					},
 					"name": "Heading 3",
@@ -313,20 +313,20 @@
 				},
 				{
 					"fluid": {
-						"min": "20px",
-						"max": "24px"
+						"min": "21px",
+						"max": "25px"
 					},
 					"name": "Heading 4",
-					"size": "24px",
+					"size": "25px",
 					"slug": "heading-4"
 				},
 				{
 					"fluid": {
-						"min": "18px",
-						"max": "21px"
+						"min": "19px",
+						"max": "22px"
 					},
 					"name": "Heading 5",
-					"size": "21px",
+					"size": "22px",
 					"slug": "heading-5"
 				},
 				{

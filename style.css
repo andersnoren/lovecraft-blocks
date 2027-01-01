@@ -72,7 +72,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 @media (min-width: 600px) {
 	:root {
-		--lovecraft-blocks-header-height: 77px;
+		--lovecraft-blocks-header-height: 78px;
 	}
 }
 
