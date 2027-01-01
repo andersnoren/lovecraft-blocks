@@ -416,6 +416,7 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 
 		$lovecraft_blocks_styled_blocks = array(
 			'core/accordion-heading'    => 'accordion-heading',
+			'core/avatar'               => 'avatar',
 			'core/breadcrumbs'          => 'breadcrumbs',
 			'core/button'               => 'button',
 			'core/calendar'             => 'calendar',
