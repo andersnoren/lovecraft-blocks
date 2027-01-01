@@ -148,17 +148,23 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
    wouldn't show. */
 @supports (animation-timeline: scroll()) {
 	@media (min-width: 600px) {
+		/* Starts when the top of the site reaches the top of the window, so bars that plugins add above the site don't matter. */
+		.wp-site-blocks {
+			view-timeline: --lovecraft-blocks-site;
+			view-timeline-inset: var(--wp-admin--admin-bar--height, 0px) auto;
+		}
+
 		:where(body:not(.editor-styles-wrapper)) .is-position-sticky.lovecraft-blocks-header-bar {
 			animation: lovecraft-blocks-header-shadow linear both;
-			animation-range: 0 120px;
-			animation-timeline: scroll();
+			animation-range: exit-crossing 0% exit-crossing calc(0% + 120px);
+			animation-timeline: --lovecraft-blocks-site;
 		}
 
 		/* The card loses its top corners when it reaches the top, after the 24px above it. */
 		:where(body:not(.editor-styles-wrapper)) .is-position-sticky.lovecraft-blocks-header-card > * {
 			animation: lovecraft-blocks-header-corners linear both, lovecraft-blocks-header-shadow linear both;
-			animation-range: 8px 24px, 24px 144px;
-			animation-timeline: scroll();
+			animation-range: exit-crossing calc(0% + 8px) exit-crossing calc(0% + 24px), exit-crossing calc(0% + 24px) exit-crossing calc(0% + 144px);
+			animation-timeline: --lovecraft-blocks-site;
 		}
 
 		/* With something above it, in the header or in the template, the header isn't sticky until that has scrolled out of view. */
