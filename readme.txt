@@ -230,9 +230,6 @@ https://wordpress.org/photos/photo/526651a304/
 A stack of four books on a wooden desk, by Faisal Ahammad
 https://wordpress.org/photos/photo/667aedd41a/
 
-“Train seats” by Paal Joachim Romdahl
-https://wordpress.org/photos/photo/47063503d6/
-
 == Changelog ==
 
 Version 1.0.0 (XXXX-XX-XX)
