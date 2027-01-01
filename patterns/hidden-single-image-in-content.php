@@ -21,7 +21,7 @@
 		<div class="wp-block-column">
 			<!-- wp:group {"tagName":"main","className":"is-style-lovecraft-blocks-card","style":{"color":{"background":"transparent"},"spacing":{"blockGap":"0","margin":{"top":"-96px"}},"@tablet":{"spacing":{"margin":{"top":"-48px"}}},"@mobile":{"spacing":{"margin":{"top":"-48px"}}}},"layout":{"type":"default"}} -->
 			<main class="wp-block-group is-style-lovecraft-blocks-card has-background" style="background-color:transparent;margin-top:-96px">
-				<!-- wp:post-featured-image {"style":{"border":{"radius":"0"}}} /-->
+				<!-- wp:post-featured-image {"sizeSlug":"large","style":{"border":{"radius":"0"}}} /-->
 
 				<!-- wp:pattern {"slug":"lovecraft-blocks/hidden-post-card"} /-->
 			</main>
