@@ -149,6 +149,14 @@
 	padding: var(--wp--preset--spacing--40) 0 var(--wp--preset--spacing--40) var(--lovecraft-blocks-menu-indent, 0px);
 }
 
+/* Other blocks in the menu, like Search, Social Icons or a dark mode toggle. WordPress puts some in the list and some after it. */
+.is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content .wp-block-navigation-item:not( :has( > .wp-block-navigation-item__content ) ),
+.is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__responsive-container-content > :not( ul ) {
+	box-sizing: border-box;
+	padding-block: var(--wp--preset--spacing--40);
+	width: 100%;
+}
+
 /* Each level adds a step to the indent of the level above. */
 .is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open .wp-block-navigation__submenu-container {
 	--lovecraft-blocks-menu-indent: calc( var(--lovecraft-blocks-menu-parent-indent, 0px) + var(--wp--preset--spacing--50) );
