@@ -233,9 +233,6 @@ https://wordpress.org/photos/photo/667aedd41a/
 “Train seats” by Paal Joachim Romdahl
 https://wordpress.org/photos/photo/47063503d6/
 
-A narrow, wet street between white buildings, by Imoto Hiroki
-https://wordpress.org/photos/photo/66669d0b36/
-
 == Changelog ==
 
 Version 1.0.0 (XXXX-XX-XX)
