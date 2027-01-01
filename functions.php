@@ -347,6 +347,7 @@ if ( ! function_exists( 'lovecraft_blocks_icons' ) ) :
 			'comment'     => __( 'Comment', 'lovecraft-blocks' ),
 			'quote'       => __( 'Quotation mark', 'lovecraft-blocks' ),
 			'slash'       => __( 'Slash', 'lovecraft-blocks' ),
+			'star'        => __( 'Star', 'lovecraft-blocks' ),
 		);
 
 		foreach ( $lovecraft_blocks_icons as $icon_name => $label ) {
