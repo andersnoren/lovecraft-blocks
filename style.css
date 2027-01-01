@@ -161,19 +161,26 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
 			animation-timeline: scroll();
 		}
 
-		/* With something above it in the header, the bar isn't sticky until that has scrolled out of view. */
-		body:has(* + .is-position-sticky.lovecraft-blocks-header-bar) {
-			timeline-scope: --lovecraft-blocks-above-header-bar;
+		/* With something above it, in the header or in the template, the header isn't sticky until that has scrolled out of view. */
+		body:has(* + .is-position-sticky:is(.lovecraft-blocks-header-bar, .lovecraft-blocks-header-card), * + .wp-block-template-part > .is-position-sticky:is(.lovecraft-blocks-header-bar, .lovecraft-blocks-header-card):first-child) {
+			timeline-scope: --lovecraft-blocks-above-header;
 		}
 
-		:has(+ .is-position-sticky.lovecraft-blocks-header-bar) {
-			view-timeline: --lovecraft-blocks-above-header-bar;
+		:has(+ .is-position-sticky:is(.lovecraft-blocks-header-bar, .lovecraft-blocks-header-card), + .wp-block-template-part > .is-position-sticky:is(.lovecraft-blocks-header-bar, .lovecraft-blocks-header-card):first-child) {
+			view-timeline: --lovecraft-blocks-above-header;
 			view-timeline-inset: var(--wp-admin--admin-bar--height, 0px) auto;
 		}
 
-		* + .is-position-sticky.lovecraft-blocks-header-bar {
+		* + .is-position-sticky.lovecraft-blocks-header-bar,
+		* + .wp-block-template-part > .is-position-sticky.lovecraft-blocks-header-bar:first-child {
 			animation-range: exit 100% exit calc(100% + 120px);
-			animation-timeline: --lovecraft-blocks-above-header-bar;
+			animation-timeline: --lovecraft-blocks-above-header;
+		}
+
+		* + .is-position-sticky.lovecraft-blocks-header-card > *,
+		* + .wp-block-template-part > .is-position-sticky.lovecraft-blocks-header-card:first-child > * {
+			animation-range: exit calc(100% + 8px) exit calc(100% + 24px), exit calc(100% + 24px) exit calc(100% + 144px);
+			animation-timeline: --lovecraft-blocks-above-header;
 		}
 	}
 
