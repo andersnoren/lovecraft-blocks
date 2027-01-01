@@ -147,6 +147,14 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
    The Soft shadow in theme.json is black at 14% on a white base color, and up to 50% on a dark one, where a weaker shadow
    wouldn't show. */
 @supports (animation-timeline: scroll()) {
+	/* The space for the admin bar, as padding and not a margin. Safari leaves the margin out of view timelines, so they start too early. */
+	@media screen {
+		html:has(> .admin-bar) {
+			margin-top: 0 !important;
+			padding-top: var(--wp-admin--admin-bar--height, 0px);
+		}
+	}
+
 	@media (min-width: 600px) {
 		/* Starts when the top of the site reaches the top of the window, so bars that plugins add above the site don't matter. */
 		.wp-site-blocks {
