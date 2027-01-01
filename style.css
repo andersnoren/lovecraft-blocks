@@ -82,7 +82,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 }
 
 /* Simple header: a card on top of the image that follows it. Without an image, it takes up space like any other block.
-   The group around the card keeps the card's margins inside it, and sticks that much higher, so the card reaches the top. */
+   The group around the card keeps the card's margins inside it. It sticks 24px above the top, so the card reaches it. */
 .lovecraft-blocks-header-card {
 	display: flow-root;
 }
@@ -94,6 +94,12 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + figure, + .wp-block-cover) > .lovecraft-blocks-header-card {
 	height: 0;
+}
+
+@media (min-width: 600px) {
+	.wp-block-group.is-position-sticky.lovecraft-blocks-header-card {
+		top: calc(-24px + var(--wp-admin--admin-bar--position-offset, 0px));
+	}
 }
 
 /* In the editor, clicks go to the template part, so it needs to have the same size as the card. */
