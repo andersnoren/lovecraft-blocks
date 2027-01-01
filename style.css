@@ -251,9 +251,9 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
 	content: "";
 	display: inline-block;
 	height: 1em;
-	margin-inline-end: .3em;
+	margin-inline-end: .35em;
 	mask: url(assets/icons/star.svg) center / contain no-repeat;
-	vertical-align: -.12em;
+	vertical-align: -.125em;
 	width: 1em;
 }
 
@@ -270,6 +270,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
 		inset: 0;
 		margin: auto;
 		position: absolute;
+		translate: 0 -.03em; /* The star is drawn to line up with the text. */
 	}
 }
 
