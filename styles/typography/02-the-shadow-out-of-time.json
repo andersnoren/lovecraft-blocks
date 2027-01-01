@@ -62,6 +62,113 @@
 					"name": "Hanken Grotesk",
 					"slug": "accent"
 				}
+			],
+			"fontSizes": [
+				{
+					"fluid": false,
+					"name": "XX-Small",
+					"size": "13px",
+					"slug": "xx-small"
+				},
+				{
+					"fluid": false,
+					"name": "X-Small",
+					"size": "14px",
+					"slug": "x-small"
+				},
+				{
+					"fluid": false,
+					"name": "Small",
+					"size": "16px",
+					"slug": "small"
+				},
+				{
+					"fluid": {
+						"min": "17px",
+						"max": "18px"
+					},
+					"name": "Medium",
+					"size": "18px",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"min": "18px",
+						"max": "21px"
+					},
+					"name": "Large",
+					"size": "21px",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"min": "21px",
+						"max": "24px"
+					},
+					"name": "Extra Large",
+					"size": "24px",
+					"slug": "x-large"
+				},
+				{
+					"fluid": {
+						"min": "25px",
+						"max": "29px"
+					},
+					"name": "Extra Extra Large",
+					"size": "29px",
+					"slug": "xx-large"
+				},
+				{
+					"fluid": {
+						"min": "32px",
+						"max": "50px"
+					},
+					"name": "Heading 1",
+					"size": "50px",
+					"slug": "heading-1"
+				},
+				{
+					"fluid": {
+						"min": "26px",
+						"max": "36px"
+					},
+					"name": "Heading 2",
+					"size": "36px",
+					"slug": "heading-2"
+				},
+				{
+					"fluid": {
+						"min": "23px",
+						"max": "28px"
+					},
+					"name": "Heading 3",
+					"size": "28px",
+					"slug": "heading-3"
+				},
+				{
+					"fluid": {
+						"min": "21px",
+						"max": "25px"
+					},
+					"name": "Heading 4",
+					"size": "25px",
+					"slug": "heading-4"
+				},
+				{
+					"fluid": {
+						"min": "19px",
+						"max": "22px"
+					},
+					"name": "Heading 5",
+					"size": "22px",
+					"slug": "heading-5"
+				},
+				{
+					"fluid": false,
+					"name": "Heading 6",
+					"size": "16px",
+					"slug": "heading-6"
+				}
 			]
 		}
 	},
@@ -75,24 +182,16 @@
 			},
 			"core/post-content": {
 				"typography": {
-					"fontSize": "clamp(17px, 1.0625rem, 19px)",
 					"lineHeight": "1.55"
 				}
 			},
 			"core/post-excerpt": {
 				"typography": {
-					"fontSize": "clamp(17px, 1.0625rem, 19px)",
 					"lineHeight": "1.55"
-				}
-			},
-			"core/quote": {
-				"typography": {
-					"fontSize": "clamp(17px, 1.0625rem, 19px)"
 				}
 			},
 			"core/term-description": {
 				"typography": {
-					"fontSize": "clamp(17px, 1.0625rem, 19px)",
 					"lineHeight": "1.55"
 				}
 			}
