@@ -250,11 +250,11 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
 	background-color: currentColor;
 	content: "";
 	display: inline-block;
-	height: .875em;
-	margin-inline-end: .35em;
-	mask: url(assets/icons/bookmark.svg) center / contain no-repeat;
-	vertical-align: -.075em;
-	width: .875em;
+	height: 1em;
+	margin-inline-end: .3em;
+	mask: url(assets/icons/star.svg) center / contain no-repeat;
+	vertical-align: -.12em;
+	width: 1em;
 }
 
 @media (max-width: 599px) {
