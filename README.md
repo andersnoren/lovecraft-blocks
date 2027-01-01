@@ -42,3 +42,5 @@ The fonts, images and icons bundled with the theme are credited, with their lice
 ## Resources
 - [About Lovecraft Blocks](https://andersnoren.se/teman/lovecraft-blocks-wordpress-theme/)
 - [Lovecraft Blocks demo site](https://lovecraft-blocks.andersnoren.se/)
+
+The demo content for Playground is in `blueprints/content`. All photos are CC0, with the photographer and source in each photo's description.

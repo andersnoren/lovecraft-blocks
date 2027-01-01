@@ -1,0 +1,2174 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+
+<channel>
+	<title>Lovecraft Blocks</title>
+	<link>https://lovecraft-blocks.andersnoren.se</link>
+	<description>Best read by daylight</description>
+	<pubDate>Fri, 01 Jan 2027 11:22:02 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://lovecraft-blocks.andersnoren.se</wp:base_site_url>
+	<wp:base_blog_url>https://lovecraft-blocks.andersnoren.se</wp:base_blog_url>
+
+		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[admin]]></wp:author_login><wp:author_email><![CDATA[hello@example.com]]></wp:author_email><wp:author_display_name><![CDATA[Anders Norén]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+
+		<wp:category>
+		<wp:term_id>5</wp:term_id>
+		<wp:category_nicename><![CDATA[design]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Design]]></wp:cat_name>
+<wp:category_description><![CDATA[Type, layout and other small things that make a page easier to read.]]></wp:category_description>
+	</wp:category>
+		<wp:category>
+		<wp:term_id>4</wp:term_id>
+		<wp:category_nicename><![CDATA[photography]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Photography]]></wp:cat_name>
+<wp:category_description><![CDATA[Photos, and notes on how they were taken.]]></wp:category_description>
+	</wp:category>
+		<wp:category>
+		<wp:term_id>6</wp:term_id>
+		<wp:category_nicename><![CDATA[reading]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Reading]]></wp:cat_name>
+<wp:category_description><![CDATA[Books and stories worth your evening.]]></wp:category_description>
+	</wp:category>
+		<wp:category>
+		<wp:term_id>3</wp:term_id>
+		<wp:category_nicename><![CDATA[travel]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Travel]]></wp:cat_name>
+<wp:category_description><![CDATA[Trips by train and on foot, never in a hurry.]]></wp:category_description>
+	</wp:category>
+		<wp:category>
+		<wp:term_id>1</wp:term_id>
+		<wp:category_nicename><![CDATA[uncategorized]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Uncategorized]]></wp:cat_name>
+	</wp:category>
+		<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename><![CDATA[writing]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Writing]]></wp:cat_name>
+<wp:category_description><![CDATA[Drafts, habits and tools for getting words on paper.]]></wp:category_description>
+	</wp:category>
+			<wp:tag>
+		<wp:term_id>13</wp:term_id>
+		<wp:tag_slug><![CDATA[autumn]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[autumn]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>18</wp:term_id>
+		<wp:tag_slug><![CDATA[black-and-white]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[black and white]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>12</wp:term_id>
+		<wp:tag_slug><![CDATA[books]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[books]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>20</wp:term_id>
+		<wp:tag_slug><![CDATA[coffee]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[coffee]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>9</wp:term_id>
+		<wp:tag_slug><![CDATA[drafts]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[drafts]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>21</wp:term_id>
+		<wp:tag_slug><![CDATA[film]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[film]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>28</wp:term_id>
+		<wp:tag_slug><![CDATA[fog]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[fog]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>30</wp:term_id>
+		<wp:tag_slug><![CDATA[ghosts]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[ghosts]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>10</wp:term_id>
+		<wp:tag_slug><![CDATA[habits]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[habits]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>22</wp:term_id>
+		<wp:tag_slug><![CDATA[islands]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[islands]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>23</wp:term_id>
+		<wp:tag_slug><![CDATA[layout]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[layout]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>25</wp:term_id>
+		<wp:tag_slug><![CDATA[libraries]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[libraries]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>19</wp:term_id>
+		<wp:tag_slug><![CDATA[lisbon]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Lisbon]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>27</wp:term_id>
+		<wp:tag_slug><![CDATA[lovecraft]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Lovecraft]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>16</wp:term_id>
+		<wp:tag_slug><![CDATA[notebooks]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[notebooks]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>26</wp:term_id>
+		<wp:tag_slug><![CDATA[short-stories]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[short stories]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>17</wp:term_id>
+		<wp:tag_slug><![CDATA[trains]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[trains]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>24</wp:term_id>
+		<wp:tag_slug><![CDATA[typography]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[typography]]></wp:tag_name>
+	</wp:tag>
+		<wp:tag>
+		<wp:term_id>29</wp:term_id>
+		<wp:tag_slug><![CDATA[walks]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[walks]]></wp:tag_name>
+	</wp:tag>
+		
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+	<item>
+		<title><![CDATA[Wood typewriter]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/wood-typewriter/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:08 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/wood-typewriter.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Wood Typewriter” by Dustin Lee, CC0 1.0, via Openverse (https://stocksnap.io/photo/wood-typewriter-VV0697QWMS).]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>51</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:08]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:08]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:08]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:08]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wood-typewriter]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/wood-typewriter.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A vintage typewriter on a wooden desk, with a notepad, glasses and a pinecone.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[An old typewriter]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/an-old-typewriter/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:08 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/an-old-typewriter.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“An old typewriter” by Ivan Tsoma, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/526651a304/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>52</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:08]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:08]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:08]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:08]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[an-old-typewriter]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/an-old-typewriter.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A worn, green mechanical typewriter seen from above.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Lisbon yellow tram]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/lisbon-yellow-tram/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:09 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-yellow-tram.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Lisbon yellow tram – Eléctrico de Lisboa” by Marco Almeida | Webdados, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/164630c8cd/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>53</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:09]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:09]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[lisbon-yellow-tram]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-yellow-tram.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A yellow Lisbon tram on a narrow street.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Tiles in Lisbon]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/tiles-in-lisbon/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:09 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-tiles.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Tiles in Lisbon / Azulejos em Lisboa” by bruxonama, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/52162f6297/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>54</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:09]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:09]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tiles-in-lisbon]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-tiles.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Green and white patterned azulejo tiles on a Lisbon wall.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Lisbon rooftops from above]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/lisbon-rooftops-from-above/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:09 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-rooftops.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Aerial view St Anthony’s Church Castle And Lisbon Cathedral – Vista aérea Igreja de Santo António e Sé de Lisboa” by Fábio Nunes, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/3662f680a2/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>55</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:09]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:09]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[lisbon-rooftops-from-above]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-rooftops.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Red-tiled rooftops of Lisbon with the cathedral, seen from the air.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Torre de Belém]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/torre-de-belem/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:09 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/torre-de-belem.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Torre de Belém, Lisbon, Portugal” by Michael Burridge, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/12861f403e/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>56</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:09]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:09]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:09]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[torre-de-belem]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/torre-de-belem.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[The Belém Tower in Lisbon by the water, under a clear sky.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Castelo de São Jorge]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/castelo-de-sao-jorge/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:10 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/castelo-sao-jorge.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Aerial view Castle of Saint George Lisbon – Vista aérea Castelo São Jorge Lisboa” by Fábio Nunes, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/17762f6801/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>57</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[castelo-de-sao-jorge]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/castelo-sao-jorge.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[The castle walls of São Jorge above Lisbon, seen from the air.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Train seats]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/train-seats/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:10 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/train-seats.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Train seats. Looking out at the platform.” by Paal Joachim Romdahl, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/47063503d6/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>58</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[train-seats]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/train-seats.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Empty train seats by a window, looking out at a platform.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Rock arch island]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/rock-arch-island/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:10 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/rock-arch-island.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Nusa Banah, a rugged limestone island off the coast of Nusa Penida, featuring a natural rock arch above the ocean, covered in lush green vegetation.” by Hardeep Asrani, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/3767d3599a/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>59</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[rock-arch-island]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/rock-arch-island.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A rugged limestone island with a natural rock arch, covered in green, in a blue sea.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Two islands]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/two-islands/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:10 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/two-islands.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Two islands and water in the middle.” by Paal Joachim Romdahl, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/5136356fab/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>60</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:10]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:10]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:10]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[two-islands]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/two-islands.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Two wooded islands with calm water between them.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Coast from the sky]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/coast-from-the-sky/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:11 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/coast-from-the-sky.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“The coast of Scotland from the sky” by wise1uk, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/483620025b/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>61</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:11]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:11]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[coast-from-the-sky]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/coast-from-the-sky.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A coastline with cliffs and a long beach, seen from a plane.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Grassy island]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/grassy-island/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:11 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/grassy-island.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“A picturesque view of the ocean featuring gentle waves under a partly cloudy sky. In the distance, a grassy island is visible, surrounded by calm blue waters. The clouds are varied in shape and size, creating a dynamic and serene atmosphere.” by Nick Krastev, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/78363e027c/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>62</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:11]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:11]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[grassy-island]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/grassy-island.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Gentle waves under a cloudy sky, with a grassy island in the distance.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Narrow street]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/narrow-street/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:11 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/narrow-street.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“A narrow, wet street lined with traditional white buildings featuring black-and-white patterned walls in a Japanese setting.” by Imoto Hiroki, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/66669d0b36/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>63</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:11]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:11]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[narrow-street]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/narrow-street.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A narrow, wet street between white buildings with black-and-white patterned walls.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Large format camera]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/large-format-camera/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:11 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/large-format-camera.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“A wooden large format camera with bellows and a brass lens that belonged to Santiago Ramón y Cajal is displayed in an indoor setting. The background includes wooden drawers and various small objects.” by Nilo Velez, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/911665fabb/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>64</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:11]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:11]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:11]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[large-format-camera]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/large-format-camera.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[An old wooden large format camera with bellows and a brass lens.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Books on display]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/books-on-display/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:12 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/books-on-display.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“A large outdoor display of books organized in several wooden boxes, with some books standing upright and others leaning diagonally.” by Nilo Velez, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/5666786bf5/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>65</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[books-on-display]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/books-on-display.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Books in wooden boxes at an outdoor book stall.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Old typewriter]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/old-typewriter/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:12 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/painted-typewriter.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Old Discarded Typewriter With A Painted Keyboard” by Jennifer Bourn, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/84063120b8/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>66</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[old-typewriter]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/painted-typewriter.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[An old, discarded typewriter with a painted keyboard.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Stack of books]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/stack-of-books/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:12 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/stack-of-books.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“A stack of four Bengali books on a wooden desk, with yellow, black and white covers. A red basket and floral curtain are visible in the background against a pink wall.” by Faisal Ahammad, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/667aedd41a/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>67</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[stack-of-books]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/stack-of-books.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A stack of four books on a wooden desk against a pink wall.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Windows in Milan]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/windows-in-milan/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:12 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/window-covering-milan.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Window covering, Milan, Italy” by Topher, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/66663a0cba/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>68</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[windows-in-milan]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/window-covering-milan.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A building facade in Milan with rows of window shutters.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Bare tree in fog]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/bare-tree-in-fog/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:12 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/bare-tree-in-fog.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“A leafless tree stands in a frosty landscape” by gnude, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/9516ac831c/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>69</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:12]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:12]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:12]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bare-tree-in-fog]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/bare-tree-in-fog.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A tall, bare tree in a dark field, with fog behind it.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Standing stone in fog]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/standing-stone-in-fog/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:13 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/standing-stone-in-fog.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Standing stone situated amongst the grass with trees” by Rick Curran, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/85646e2c0c/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>70</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:13]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:13]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:13]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:13]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[standing-stone-in-fog]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/standing-stone-in-fog.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[A standing stone in the grass on a foggy hill, with bare trees in the background.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Black cat]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/black-cat/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:13 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/black-cat.jpg</guid>
+		<description></description>
+		<content:encoded><![CDATA[“Close-up profile of a black cat gazing left” by vanessartavia, CC0 1.0, via the WordPress.org Photo Directory: https://wordpress.org/photos/photo/1676ae9764/]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>71</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:13]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:13]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:13]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:13]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[black-cat]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/black-cat.jpg]]></wp:attachment_url>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_wp_attachment_image_alt]]></wp:meta_key>
+		<wp:meta_value><![CDATA[Close-up of a black cat in profile, with one golden eye and white whiskers.]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[A new ribbon]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/a-new-ribbon/</link>
+		<pubDate>Tue, 01 Dec 2026 07:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/a-new-ribbon/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Put a new ribbon in the typewriter this morning. The letter “e” still jumps a little, and I’ve decided to call it character.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>72</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-01 08:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-01 07:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-01 08:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-01 07:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-new-ribbon]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_format" nicename="post-format-aside"><![CDATA[Aside]]></category>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[Tiles, trams and rooftops]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/tiles-trams-and-rooftops/</link>
+		<pubDate>Sat, 28 Nov 2026 16:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/tiles-trams-and-rooftops/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A few more photos from Lisbon that didn’t fit in the last post.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"columns":2,"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-2 is-cropped"><!-- wp:image {"id":54,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-tiles.jpg" alt="Green and white patterned azulejo tiles on a Lisbon wall." class="wp-image-54"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":53,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-yellow-tram.jpg" alt="A yellow Lisbon tram on a narrow street." class="wp-image-53"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":55,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-rooftops.jpg" alt="Red-tiled rooftops of Lisbon with the cathedral, seen from the air." class="wp-image-55"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":56,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/torre-de-belem.jpg" alt="The Belém Tower in Lisbon by the water, under a clear sky." class="wp-image-56"/></figure>
+<!-- /wp:image --></figure>
+<!-- /wp:gallery -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>73</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-28 17:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-28 16:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-28 17:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-28 16:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[tiles-trams-and-rooftops]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="photography"><![CDATA[Photography]]></category>
+		<category domain="post_format" nicename="post-format-gallery"><![CDATA[Gallery]]></category>
+		<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[The case for writing standing up]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/the-case-for-writing-standing-up/</link>
+		<pubDate>Thu, 26 Nov 2026 07:40:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/the-case-for-writing-standing-up/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>For most of the last year, I’ve written my first drafts standing at a shelf in the kitchen. It started as a way to get away from the desk where I answer email, and it stuck because it changed how the sentences came out.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Standing makes you impatient in a useful way. You don’t settle in. You write the paragraph you came to write, and then you sit down somewhere else to read it. The draft gets shorter, and the verbs get stronger, because there’s no comfortable chair to lean back in while you hunt for an adjective.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:more -->
+<!--more-->
+<!-- /wp:more -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Where the habit comes from</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Hemingway famously wrote standing up, mostly in pencil, with a typewriter on top of a bookcase for the days when the dialogue came fast. I don’t think the posture made the prose. But I do think a writer’s setup quietly decides how long they stay with a sentence, and that’s worth choosing on purpose.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":51,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/wood-typewriter.jpg" alt="A vintage typewriter on a wooden desk, with a notepad, glasses and a pinecone." class="wp-image-51"/><figcaption class="wp-element-caption">The shelf is just about the right height for a laptop, or a typewriter if you’re feeling romantic.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What changed</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>My drafts got about a third shorter, without me trying to cut anything.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>I stopped rereading the previous paragraph before writing the next one.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>I started ending each session in the middle of a sentence, so the next one starts easily.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>I sit down to edit, and that separation makes editing feel like a different job.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:pullquote -->
+<figure class="wp-block-pullquote"><blockquote><p>Stand to keep going. Sit down to decide whether it was any good.</p></blockquote></figure>
+<!-- /wp:pullquote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What didn’t</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>It didn’t make me write more. On the days the words don’t come, they don’t come standing up either. And longer pieces still need a chair, a window and an afternoon. Standing is for momentum; sitting is for judgment.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If you want to try it, you don’t need a special desk. A kitchen counter, a shelf, or a stack of books on a table will do for a week. Pay attention to how long your paragraphs get, and whether you like them better the next morning.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>74</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-26 08:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-26 07:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-26 08:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-26 07:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-case-for-writing-standing-up]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="drafts"><![CDATA[drafts]]></category>
+		<category domain="post_tag" nicename="habits"><![CDATA[habits]]></category>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[52]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:comment>
+			<wp:comment_id>9</wp:comment_id>
+			<wp:comment_author><![CDATA[Maja Lindqvist]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[maja@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-11-26 12:14:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-11-26 11:14:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[I tried this after reading your post and you’re right about the paragraphs getting shorter. My back is less sure about it, though.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+							</wp:comment>
+					<wp:comment>
+			<wp:comment_id>10</wp:comment_id>
+			<wp:comment_author><![CDATA[Anders Norén]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[admin@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-11-26 13:02:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-11-26 12:02:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Ha, I hear you. I stand for the first half hour, then sit down. Even that changes the pace a lot.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>9</wp:comment_parent>
+			<wp:comment_user_id>1</wp:comment_user_id>
+							</wp:comment>
+					<wp:comment>
+			<wp:comment_id>11</wp:comment_id>
+			<wp:comment_author><![CDATA[Maja Lindqvist]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[maja@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-11-26 13:40:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-11-26 12:40:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Half an hour sounds doable. I’ll report back next week.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>10</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+							</wp:comment>
+					<wp:comment>
+			<wp:comment_id>12</wp:comment_id>
+			<wp:comment_author><![CDATA[Tom Archer]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[tom.archer@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-11-27 08:55:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-11-27 07:55:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Ending in the middle of a sentence is the best tip here. It feels like cheating, but it works every time.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+							</wp:comment>
+					</item>
+
+	<item>
+		<title><![CDATA[Thoreau on writing]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/thoreau-on-writing/</link>
+		<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/thoreau-on-writing/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:pullquote -->
+<figure class="wp-block-pullquote"><blockquote><p>How vain it is to sit down to write when you have not stood up to live.</p><cite>Henry David Thoreau</cite></blockquote></figure>
+<!-- /wp:pullquote -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>75</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-24 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-24 08:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-24 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-24 08:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[thoreau-on-writing]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_format" nicename="post-format-quote"><![CDATA[Quote]]></category>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[Books I read this autumn]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/books-i-read-this-autumn/</link>
+		<pubDate>Fri, 20 Nov 2026 18:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/books-i-read-this-autumn/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The evenings got longer, the reading pile got shorter. Here’s what I read between September and November, with a few words on each.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Title</th><th>Author</th><th>Year</th><th>Rating</th></tr></thead><tbody><tr><td>The Old Man and the Sea</td><td>Ernest Hemingway</td><td>1952</td><td>5/5</td></tr><tr><td>A Moveable Feast</td><td>Ernest Hemingway</td><td>1964</td><td>4/5</td></tr><tr><td>The Elements of Typographic Style</td><td>Robert Bringhurst</td><td>1992</td><td>5/5</td></tr><tr><td>Bird by Bird</td><td>Anne Lamott</td><td>1994</td><td>4/5</td></tr></tbody><tfoot><tr><td>Average</td><td></td><td></td><td>4.5/5</td></tr></tfoot></table><figcaption class="wp-element-caption">My autumn reading, oldest first.</figcaption></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The Old Man and the Sea was a reread, and better than I remembered. A Moveable Feast made me want to go back to Paris. Bringhurst is the book I keep returning to whenever I design anything with text in it. And Bird by Bird is the kindest book about writing I know.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Next up: something long, for the winter.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>76</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 19:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-20 18:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-20 19:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-20 18:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[books-i-read-this-autumn]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="autumn"><![CDATA[autumn]]></category>
+		<category domain="post_tag" nicename="books"><![CDATA[books]]></category>
+		<category domain="category" nicename="reading"><![CDATA[Reading]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[67]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:comment>
+			<wp:comment_id>13</wp:comment_id>
+			<wp:comment_author><![CDATA[Sam Okafor]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[sam@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-11-21 10:30:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-11-21 09:30:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Bird by Bird is the one I give to everyone who says they want to write. Great list.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+							</wp:comment>
+					</item>
+
+	<item>
+		<title><![CDATA[Shutters in Milan]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/shutters-in-milan/</link>
+		<pubDate>Wed, 18 Nov 2026 15:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/shutters-in-milan/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:image {"id":68,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/window-covering-milan.jpg" alt="A building facade in Milan with rows of window shutters." class="wp-image-68"/><figcaption class="wp-element-caption">Milan, a little after noon.</figcaption></figure>
+<!-- /wp:image -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>77</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-18 16:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-18 15:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-18 16:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-18 15:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[shutters-in-milan]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="photography"><![CDATA[Photography]]></category>
+		<category domain="post_format" nicename="post-format-image"><![CDATA[Image]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[Third cup of coffee]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/third-cup-of-coffee/</link>
+		<pubDate>Mon, 16 Nov 2026 09:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/third-cup-of-coffee/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Third cup of coffee, first paragraph.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>78</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-16 10:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-16 09:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-16 10:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-16 09:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[third-cup-of-coffee]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_format" nicename="post-format-status"><![CDATA[Status]]></category>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[Notes on a first draft]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/notes-on-a-first-draft/</link>
+		<pubDate>Thu, 19 Nov 2026 06:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/notes-on-a-first-draft/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A first draft has one job: to exist. Everything else, the rhythm, the structure, the clever title, can wait for the second pass.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I keep a paper notebook for first drafts of anything longer than a few paragraphs. Paper is slower than a keyboard, and that’s the point. It’s harder to fiddle with a sentence you’ve already written in ink, so you keep going.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Three rules I try to follow</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Write the ending early, even if it changes.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Leave a bracket like [check this] instead of stopping to look something up.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Don’t reread more than the last paragraph until the draft is done.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>The second draft is where the work happens. But you can’t edit a blank page, and a messy first draft is a much better place to start than a perfect plan.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>79</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-19 07:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-19 06:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-19 07:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-19 06:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[notes-on-a-first-draft]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+										<category domain="post_tag" nicename="drafts"><![CDATA[drafts]]></category>
+		<category domain="post_tag" nicename="notebooks"><![CDATA[notebooks]]></category>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[The night train north]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/the-night-train-north/</link>
+		<pubDate>Tue, 03 Nov 2026 20:10:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/the-night-train-north/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>There’s a particular quiet on a night train once the conductor has checked the tickets and the corridor lights go dim. You can hear the rails, and not much else.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>We took the train north in early November, leaving the city in the rain and waking up to snow. Twelve hours, two cups of bad coffee and one very good book.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>A train is the only way to travel that still feels like going somewhere, rather than just arriving.</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>It isn’t the fastest way to travel, or the cheapest. But you arrive rested, in the middle of town, and with the feeling that you actually went somewhere.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>80</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-03 21:10:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-03 20:10:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-03 21:10:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-03 20:10:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-night-train-north]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="trains"><![CDATA[trains]]></category>
+		<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[58]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Learning to see in black and white]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/learning-to-see-in-black-and-white/</link>
+		<pubDate>Tue, 27 Oct 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/learning-to-see-in-black-and-white/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>For one month, I set my camera to black and white and left it there. No color, not even in the files. It was the best photography lesson I’ve had in years.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Without color, you start to see in light and shape. A red door stops being interesting on its own, and you notice the shadow it casts instead. Wet streets become mirrors. Patterns, like the checkered walls in this old street, suddenly carry the whole picture.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What I learned</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Look for contrast first: light against dark, texture against smooth.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Overcast days are great for black and white. Harsh sun is great too, for different reasons.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Squint at the scene. If it still works as a blurry pattern, it’ll probably work as a photo.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>I’m back to color now, but I see differently. That was the point.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>81</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-27 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-27 11:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-10-27 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-10-27 11:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[learning-to-see-in-black-and-white]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="black-and-white"><![CDATA[black and white]]></category>
+		<category domain="category" nicename="photography"><![CDATA[Photography]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[63]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[A note on pens]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/a-note-on-pens/</link>
+		<pubDate>Thu, 22 Oct 2026 06:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/a-note-on-pens/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>I’ve given up on expensive pens. The one I write with most is a cheap gel pen that glides, doesn’t smudge and costs less than a coffee. When it runs out, I buy another one exactly like it. Fewer decisions, more writing.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>82</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-22 08:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-22 06:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-10-22 08:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-10-22 06:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-note-on-pens]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="notebooks"><![CDATA[notebooks]]></category>
+		<category domain="category" nicename="writing"><![CDATA[Writing]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[Three days in Lisbon on foot]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/three-days-in-lisbon-on-foot/</link>
+		<pubDate>Sun, 18 Oct 2026 08:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/three-days-in-lisbon-on-foot/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Lisbon is a city built on seven hills, and you feel every one of them in your calves by the end of the first day. We walked almost everywhere, took the tram when our legs gave up, and ate far too many pastéis de nata.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Day one: Alfama and the castle</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>We started early in Alfama, the old Moorish quarter, before the tour groups arrived. The streets here are too narrow and steep for cars, so you hear footsteps, radios through open windows, and the occasional tram grinding around a corner.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The climb to the Castelo de São Jorge is worth it for the view alone: the whole city in terracotta and white, the river wide enough to look like the sea.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":55,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-rooftops.jpg" alt="Red-tiled rooftops of Lisbon with the cathedral, seen from the air." class="wp-image-55"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":57,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/castelo-sao-jorge.jpg" alt="The castle walls of São Jorge above Lisbon, seen from the air." class="wp-image-57"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":54,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/lisbon-tiles.jpg" alt="Blue and white patterned azulejo tiles on a Lisbon wall." class="wp-image-54"/></figure>
+<!-- /wp:image --><figcaption class="blocks-gallery-caption wp-element-caption">Rooftops, the castle walls and the tiles that cover half the city.</figcaption></figure>
+<!-- /wp:gallery -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Day two: Belém by the river</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Belém is a short tram ride west, along the water. The Torre de Belém is smaller than you expect from the photos, and more beautiful. We spent the afternoon walking the riverfront and the evening in a tiny place where the owner chose our dinner for us.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":56,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/torre-de-belem.jpg" alt="The Belém Tower in Lisbon by the water, under a clear sky." class="wp-image-56"/><figcaption class="wp-element-caption">The Torre de Belém, built in the 1500s to guard the mouth of the Tagus.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Day three: no plan at all</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>On the last day, we didn’t plan anything. We followed the yellow trams, got off where it looked interesting, and found a bookshop older than the country I live in. Some of the best travel days are the ones you don’t schedule.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">A few practical notes</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Wear shoes with grip. The limestone pavement is polished smooth and slippery when wet.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ride Tram 28 early in the morning or late in the evening, when it isn’t packed.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The viewpoints, or <em>miradouros</em>, are free and best around sunset.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Lunch is the big meal. Many small restaurants have a daily menu at a fair price.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>Lisbon is the kind of city that makes you walk slower, even while it makes you climb.</p>
+<!-- /wp:paragraph --><cite>From my notebook, day two</cite></blockquote>
+<!-- /wp:quote -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>83</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-18 10:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-18 08:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-10-18 10:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-10-18 08:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[three-days-in-lisbon-on-foot]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="coffee"><![CDATA[coffee]]></category>
+		<category domain="post_tag" nicename="lisbon"><![CDATA[Lisbon]]></category>
+		<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[53]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:comment>
+			<wp:comment_id>14</wp:comment_id>
+			<wp:comment_author><![CDATA[Inês Duarte]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[ines@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-10-19 19:21:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-10-19 17:21:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[Lovely to read about my city from a visitor! Next time, take the ferry across to Cacilhas for the view back at Lisbon at sunset.]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>0</wp:comment_parent>
+			<wp:comment_user_id>0</wp:comment_user_id>
+							</wp:comment>
+					<wp:comment>
+			<wp:comment_id>15</wp:comment_id>
+			<wp:comment_author><![CDATA[Anders Norén]]></wp:comment_author>
+			<wp:comment_author_email><![CDATA[admin@example.com]]></wp:comment_author_email>
+			<wp:comment_author_url></wp:comment_author_url>
+			<wp:comment_author_IP><![CDATA[]]></wp:comment_author_IP>
+			<wp:comment_date><![CDATA[2026-10-20 07:48:00]]></wp:comment_date>
+			<wp:comment_date_gmt><![CDATA[2026-10-20 05:48:00]]></wp:comment_date_gmt>
+			<wp:comment_content><![CDATA[That’s going straight on the list for next time. Obrigado!]]></wp:comment_content>
+			<wp:comment_approved><![CDATA[1]]></wp:comment_approved>
+			<wp:comment_type><![CDATA[comment]]></wp:comment_type>
+			<wp:comment_parent>14</wp:comment_parent>
+			<wp:comment_user_id>1</wp:comment_user_id>
+							</wp:comment>
+					</item>
+
+	<item>
+		<title><![CDATA[Film is slow, and that’s the point]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/film-is-slow-and-thats-the-point/</link>
+		<pubDate>Mon, 05 Oct 2026 13:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/film-is-slow-and-thats-the-point/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>I bought a secondhand film camera last spring, mostly out of curiosity. Thirty-six exposures, no screen, and a week’s wait before you see anything. It turns out that’s exactly what I needed.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>With film, every frame costs something, so you think before you press the shutter. You walk around a subject. You wait for the person to leave the frame. And when the scans come back, you’ve forgotten half of what you shot, so it feels like opening a letter from a few weeks ago.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I still use my phone for most things. But for the photos I want to keep, I’ve started reaching for the slow camera.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>84</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-05 15:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-05 13:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-10-05 15:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-10-05 13:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[film-is-slow-and-thats-the-point]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="film"><![CDATA[film]]></category>
+		<category domain="category" nicename="photography"><![CDATA[Photography]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[64]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Islands in late September]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/islands-in-late-september/</link>
+		<pubDate>Tue, 29 Sep 2026 16:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/islands-in-late-september/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A few photos from the end of the season, when the boats run less often and the light starts to go golden earlier in the afternoon.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:gallery {"linkTo":"none"} -->
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><!-- wp:image {"id":60,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/two-islands.jpg" alt="Two wooded islands with calm water between them." class="wp-image-60"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":61,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/coast-from-the-sky.jpg" alt="A coastline with cliffs and a long beach, seen from a plane." class="wp-image-61"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"id":62,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/grassy-island.jpg" alt="Gentle waves under a cloudy sky, with a grassy island in the distance." class="wp-image-62"/></figure>
+<!-- /wp:image --></figure>
+<!-- /wp:gallery -->
+
+<!-- wp:paragraph -->
+<p>I didn’t plan to photograph islands. But after a while, every walk seemed to end at the water, looking at the next one over.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>85</wp:post_id>
+		<wp:post_date><![CDATA[2026-09-29 18:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-09-29 16:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-09-29 18:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-09-29 16:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[islands-in-late-september]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="islands"><![CDATA[islands]]></category>
+		<category domain="category" nicename="photography"><![CDATA[Photography]]></category>
+		<category domain="category" nicename="travel"><![CDATA[Travel]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[59]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[What makes a good reading width]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/what-makes-a-good-reading-width/</link>
+		<pubDate>Mon, 21 Sep 2026 07:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/what-makes-a-good-reading-width/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Every few months, I end up in a discussion about how wide a column of text should be. The short answer is: narrower than you think. The longer answer depends on the typeface, the size and the reader.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Characters, not pixels</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The classic advice is 45 to 75 characters per line, with around 66 as a comfortable ideal for a single column of body text. Measuring in characters rather than pixels keeps the rule honest when the font size changes, which is why the <code>ch</code> unit in CSS is so handy.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>Line length</th><th>How it reads</th><th>Good for</th></tr></thead><tbody><tr><td>Under 45 characters</td><td>Choppy. The eye jumps back too often.</td><td>Captions, sidebars</td></tr><tr><td>45 to 75 characters</td><td>Comfortable for long reading.</td><td>Articles, books</td></tr><tr><td>Over 90 characters</td><td>Tiring. It’s easy to lose your place.</td><td>Short notes, if at all</td></tr></tbody></table><figcaption class="wp-element-caption">Rough guidelines. The typeface and line height shift them a little.</figcaption></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Line height follows width</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wider columns need more line height, so the eye can find the start of the next line on the way back. Narrow columns can be tighter. This is one reason why the same paragraph feels cramped on a wide screen and airy on a phone.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":65,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/books-on-display.jpg" alt="Books in wooden boxes at an outdoor book stall." class="wp-image-65"/><figcaption class="wp-element-caption">Books get this right by default. Most novels set around 60 characters per line.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">On the web</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Set a maximum width on the text, not on the whole page.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Let images and wide blocks break out of the text column when they need to.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Check your measure at the default font size, and again at 200% zoom.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:pullquote -->
+<figure class="wp-block-pullquote"><blockquote><p>The reader should never notice the width of a column, only that reading feels easy.</p></blockquote></figure>
+<!-- /wp:pullquote -->
+
+<!-- wp:paragraph -->
+<p>None of this is new. Typesetters worked it out centuries ago, and the web keeps rediscovering it. The good news is that it’s one of the cheapest improvements you can make to a site.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>86</wp:post_id>
+		<wp:post_date><![CDATA[2026-09-21 09:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-09-21 07:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-09-21 09:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-09-21 07:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[what-makes-a-good-reading-width]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="layout"><![CDATA[layout]]></category>
+		<category domain="post_tag" nicename="typography"><![CDATA[typography]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[68]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[A small defense of serifs]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/a-small-defense-of-serifs/</link>
+		<pubDate>Mon, 14 Sep 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/a-small-defense-of-serifs/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>For a long time, the advice was that serif typefaces belong on paper and sans-serifs on screens. That made sense on low-resolution displays in the early 2000s. On today’s screens, it doesn’t hold up.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Serifs give letters a little more character and a clearer baseline, which helps in long passages. They also set a tone: a serif reads as considered and a bit literary, which is exactly what a writer’s blog often wants.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The real rule is simpler: pick a typeface that was designed for the size you’ll use it at, give it enough line height, and keep the lines a comfortable length. Serif or not matters less than all of that.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>87</wp:post_id>
+		<wp:post_date><![CDATA[2026-09-14 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-09-14 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-09-14 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-09-14 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-small-defense-of-serifs]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="category" nicename="design"><![CDATA[Design]]></category>
+		<category domain="post_tag" nicename="typography"><![CDATA[typography]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[66]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[A library card]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/a-library-card/</link>
+		<pubDate>Tue, 08 Sep 2026 15:40:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/a-library-card/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Got a new library card today, after years of buying every book I wanted to read. Twelve books on the first visit. The shelves at home are relieved.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>88</wp:post_id>
+		<wp:post_date><![CDATA[2026-09-08 17:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-09-08 15:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-09-08 17:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-09-08 15:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-library-card]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="libraries"><![CDATA[libraries]]></category>
+		<category domain="category" nicename="reading"><![CDATA[Reading]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[The Cats of Ulthar]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/the-cats-of-ulthar/</link>
+		<pubDate>Fri, 27 Nov 2026 19:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/the-cats-of-ulthar/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>H. P. Lovecraft wrote this one in June 1920, and a small magazine called <em>The Tryout</em> printed it that November. It’s short, it has more cats than monsters, and it’s in the public domain. So here’s the whole story.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:more -->
+<!--more-->
+<!-- /wp:more -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:paragraph {"dropCap":true} -->
+<p class="has-drop-cap">It is said that in Ulthar, which lies beyond the river Skai, no man may kill a cat; and this I can verily believe as I gaze upon him who sitteth purring before the fire. For the cat is cryptic, and close to strange things which men can not see. He is the soul of antique Aegyptus, and bearer of tales from forgotten cities in Meroë and Ophir. He is the kin of the jungle’s lords, and heir to the secrets of hoary and sinister Africa. The Sphinx is his cousin, and he speaks her language; but he is more ancient than the Sphinx, and remembers that which she hath forgotten.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In Ulthar, before ever the burgesses forbade the killing of cats, there dwelt an old cotter and his wife who delighted to trap and slay the cats of their neighbors. Why they did this I know not; save that many hate the voice of the cat in the night, and take it ill that cats should run stealthily about yards and gardens at twilight. But whatever the reason, this old man and woman took pleasure in trapping and slaying every cat which came near to their hovel; and from some of the sounds heard after dark, many villagers fancied that the manner of slaying was exceedingly peculiar. But the villagers did not discuss such things with the old man and his wife; because of the habitual expression on the withered faces of the two, and because their cottage was so small and so darkly hidden under spreading oaks at the back of a neglected yard. In truth, much as the owners of cats hated these odd folk, they feared them more; and instead of berating them as brutal assassins, merely took care that no cherished pet or mouser should stray toward the remote hovel under the dark trees. When through some unavoidable oversight a cat was missed, and sounds heard after dark, the loser would lament impotently; or console himself by thanking Fate that it was not one of his children who had thus vanished. For the people of Ulthar were simple, and knew not whence it is that all cats first came.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>One day a caravan of strange wanderers from the South entered the narrow cobbled streets of Ulthar. Dark wanderers they were, and unlike the other roving folk who passed through the village twice every year. In the marketplace they told fortunes for silver, and bought gay beads from the merchants. What was the land of these wanderers none could tell; but it was seen that they were given to strange prayers, and that they had painted on the sides of their wagons strange figures with human bodies and the heads of cats, hawks, rams, and lions. And the leader of the caravan wore a headdress with two horns and a curious disk betwixt the horns.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There was in this singular caravan a little boy with no father or mother, but only a tiny black kitten to cherish. The plague had not been kind to him, yet had left him this small furry thing to mitigate his sorrow; and when one is very young, one can find great relief in the lively antics of a black kitten. So the boy whom the dark people called Menes smiled more often than he wept as he sat playing with his graceful kitten on the steps of an oddly painted wagon.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>On the third morning of the wanderers’ stay in Ulthar, Menes could not find his kitten; and as he sobbed aloud in the marketplace certain villagers told him of the old man and his wife, and of sounds heard in the night. And when he heard these things his sobbing gave place to meditation, and finally to prayer. He stretched out his arms toward the sun and prayed in a tongue no villager could understand; though indeed the villagers did not try very hard to understand, since their attention was mostly taken up by the sky and the odd shapes the clouds were assuming. It was very peculiar, but as the little boy uttered his petition there seemed to form overhead the shadowy, nebulous figures of exotic things; of hybrid creatures crowned with horn-flanked disks. Nature is full of such illusions to impress the imaginative.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>That night the wanderers left Ulthar, and were never seen again. And the householders were troubled when they noticed that in all the village there was not a cat to be found. From each hearth the familiar cat had vanished; cats large and small, black, gray, striped, yellow and white. Old Kranon, the burgomaster, swore that the dark folk had taken the cats away in revenge for the killing of Menes’ kitten; and cursed the caravan and the little boy. But Nith, the lean notary, declared that the old cotter and his wife were more likely persons to suspect; for their hatred of cats was notorious and increasingly bold. Still, no one durst complain to the sinister couple; even when little Atal, the innkeeper’s son, vowed that he had at twilight seen all the cats of Ulthar in that accursed yard under the trees, pacing very slowly and solemnly in a circle around the cottage, two abreast, as if in performance of some unheard-of rite of beasts. The villagers did not know how much to believe from so small a boy; and though they feared that the evil pair had charmed the cats to their death, they preferred not to chide the old cotter till they met him outside his dark and repellent yard.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>So Ulthar went to sleep in vain anger; and when the people awaked at dawn⁠—behold! every cat was back at his accustomed hearth! Large and small, black, gray, striped, yellow and white, none was missing. Very sleek and fat did the cats appear, and sonorous with purring content. The citizens talked with one another of the affair, and marveled not a little. Old Kranon again insisted that it was the dark folk who had taken them, since cats did not return alive from the cottage of the ancient man and his wife. But all agreed on one thing; that the refusal of all the cats to eat their portions of meat or drink their saucers of milk was exceedingly curious. And for two whole days the sleek, lazy cats of Ulthar would touch no food, but only doze by the fire or in the sun.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It was fully a week before the villagers noticed that no lights were appearing at dusk in the windows of the cottage under the trees. Then the lean Nith remarked that no one had seen the old man or his wife since the night the cats were away. In another week the burgomaster decided to overcome his fears and call at the strangely silent dwelling as a matter of duty, though in doing so he was careful to take with him Shang the blacksmith and Thul the cutter of stone as witnesses. And when they had broken down the frail door they found only this: two cleanly picked human skeletons on the earthen floor, and a number of singular beetles crawling in the shadowy corners.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>There was subsequently much talk amongst the burgesses of Ulthar. Zath, the coroner, disputed at length with Nith, the lean notary; and Kranon and Shang and Thul were overwhelmed with questions. Even little Atal, the innkeeper’s son, was closely questioned and given a sweetmeat as reward. They talked of the old cotter and his wife, of the caravan of dark wanderers, of small Menes and his black kitten, of the prayer of Menes and of the sky during that prayer, of the doings of the cats on the night the caravan left, and of what was later found in the cottage under the dark trees in the repellent yard.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>And in the end the burgesses passed that remarkable law which is told of by traders in Hatheg and discussed by travelers in Nir; namely, that in Ulthar no man may kill a cat.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>The text comes from <a href="https://standardebooks.org/ebooks/h-p-lovecraft/short-fiction">Standard Ebooks</a>, which makes careful, free editions of old books.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A short story by H. P. Lovecraft, from 1920. It has more cats than monsters.]]></excerpt:encoded>
+		<wp:post_id>89</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-27 20:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-27 19:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-27 20:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-27 19:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-cats-of-ulthar]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="lovecraft"><![CDATA[Lovecraft]]></category>
+		<category domain="category" nicename="reading"><![CDATA[Reading]]></category>
+		<category domain="post_tag" nicename="short-stories"><![CDATA[short stories]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[71]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[A walk in heavy fog]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/a-walk-in-heavy-fog/</link>
+		<pubDate>Sat, 05 Dec 2026 12:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/a-walk-in-heavy-fog/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The fog came in on Thursday evening and was still here on Saturday morning. I put on my boots and went for a walk anyway, mostly to see how far I’d get.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>In fog like that, you can see about twenty steps ahead. After that, there’s a gray wall, and it moves when you do. Trees turn up one at a time, stand by the path for a while, and are gone when you look back.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Sounds get strange too. A dog that barked far away turned out to be sitting behind the next gate. The church bells seemed to come from the lake, where there is no church.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":70,"sizeSlug":"large","linkDestination":"none"} -->
+<figure class="wp-block-image size-large"><img src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/standing-stone-in-fog.jpg" alt="A standing stone in the grass on a foggy hill, with bare trees in the background." class="wp-image-70"/><figcaption class="wp-element-caption">I walked past it once before I saw it.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>On a clear day, the stone on the hill is a stone on a hill. In the fog, I stopped when I saw it, and said good morning before I’d thought about it.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">If you go</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Pick a path you already know. This isn’t the day for a new one.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Wear something bright if any part of it is along a road.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Focus by hand. The camera has nothing to hold on to, and neither do you.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>I was home by noon, with wet sleeves and eleven photos of the same tree.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[You can see about twenty steps ahead. After that, it’s mostly guessing.]]></excerpt:encoded>
+		<wp:post_id>90</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-05 13:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-05 12:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-05 13:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-05 12:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-walk-in-heavy-fog]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="fog"><![CDATA[fog]]></category>
+		<category domain="category" nicename="photography"><![CDATA[Photography]]></category>
+		<category domain="post_tag" nicename="walks"><![CDATA[walks]]></category>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[69]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+
+	<item>
+		<title><![CDATA[Six ghost stories for a dark evening]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/six-ghost-stories-for-a-dark-evening/</link>
+		<pubDate>Sat, 21 Nov 2026 17:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/six-ghost-stories-for-a-dark-evening/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p><a href="https://www.gutenberg.org/">Project Gutenberg</a> has tens of thousands of old books that are free to download, and a good number of them are about ghosts. These are the six stories I go back to. Each one fits in an evening.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li><strong><a href="https://www.gutenberg.org/ebooks/1289">The Signal-Man</a></strong> by Charles Dickens (1866). A railway cutting, a red light, and a man who knows that something is about to happen. Start here.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://www.gutenberg.org/ebooks/1952">The Yellow Wallpaper</a></strong> by Charlotte Perkins Gilman (1892). There may not be a ghost in this one. A woman is told to rest in a room with ugly wallpaper, and she looks at it for too long.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://www.gutenberg.org/ebooks/12122">The Monkey’s Paw</a></strong> by W. W. Jacobs (1902). Three wishes. You probably know how it ends, and the knock on the door still works.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://www.gutenberg.org/ebooks/8486">“Oh, Whistle, and I’ll Come to You, My Lad”</a></strong> by M. R. James (1904). A professor on vacation finds an old whistle on the beach and, being a professor, blows it. You may never like a hotel room with two beds again.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://www.gutenberg.org/ebooks/11438">The Willows</a></strong> by Algernon Blackwood (1907). Two friends camp on a small island in the Danube, and the island keeps getting smaller. H. P. Lovecraft thought it was the best of its kind.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://www.gutenberg.org/ebooks/4514">Afterward</a></strong> by Edith Wharton (1910). An American couple wants an old English house with a ghost. They get one, but nobody knows it’s the ghost until long afterward.</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Read them in any order, with a lamp on. If you’d like to sleep afterward, read them before lunch.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[All of them are old, free and short enough to finish before bed.]]></excerpt:encoded>
+		<wp:post_id>91</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-21 18:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-21 17:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-21 18:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-21 17:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[six-ghost-stories-for-a-dark-evening]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+										<category domain="post_tag" nicename="ghosts"><![CDATA[ghosts]]></category>
+		<category domain="category" nicename="reading"><![CDATA[Reading]]></category>
+		<category domain="post_tag" nicename="short-stories"><![CDATA[short stories]]></category>
+							</item>
+
+	<item>
+		<title><![CDATA[About the Author]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/about/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:14 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/about/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"About"},"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+
+	<!-- wp:columns -->
+	<div class="wp-block-columns">
+		<!-- wp:column {"width":"8em"} -->
+		<div class="wp-block-column" style="flex-basis:8em">
+			<!-- wp:avatar {"size":128} /-->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column -->
+		<div class="wp-block-column">
+			<!-- wp:paragraph {"fontSize":"large"} -->
+			<p class="has-large-font-size">Hi, I’m the person behind this blog. I write about writing, reading and slow travel, and I take photos along the way.</p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph -->
+			<p>Most posts start in a notebook, as a bad first draft written standing up in the kitchen. Some of them get better. The rest stay in the notebook.</p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph -->
+			<p>When I’m not writing, I’m on a train, out with an old film camera, or reading a ghost story with all the lights on.</p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:social-links {"iconColor":"contrast","className":"is-style-logos-only","style":{"spacing":{"margin":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
+			<ul class="wp-block-social-links has-icon-color is-style-logos-only" style="margin-top:var(--wp--preset--spacing--60);margin-bottom:var(--wp--preset--spacing--60)">
+				<!-- wp:social-link {"url":"mailto:hello@example.com","service":"mail"} /-->
+
+				<!-- wp:social-link {"url":"https://bsky.app/profile/example.com","service":"bluesky"} /-->
+
+				<!-- wp:social-link {"url":"https://www.instagram.com/example/","service":"instagram"} /-->
+			</ul>
+			<!-- /wp:social-links -->
+		</div>
+		<!-- /wp:column -->
+	</div>
+	<!-- /wp:columns -->
+
+	<!-- wp:heading -->
+	<h2 class="wp-block-heading">What I Write About</h2>
+	<!-- /wp:heading -->
+
+	<!-- wp:paragraph -->
+	<p>There’s a longer post every week or so, and short notes in between. If you’re new here, start with <a href="https://lovecraft-blocks.andersnoren.se/the-case-for-writing-standing-up/">the case for writing standing up</a>, <a href="https://lovecraft-blocks.andersnoren.se/three-days-in-lisbon-on-foot/">three days in Lisbon</a> or <a href="https://lovecraft-blocks.andersnoren.se/six-ghost-stories-for-a-dark-evening/">six ghost stories for a dark evening</a>.</p>
+	<!-- /wp:paragraph -->
+
+	<!-- wp:buttons -->
+	<div class="wp-block-buttons">
+		<!-- wp:button -->
+		<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://lovecraft-blocks.andersnoren.se/">Read the Blog</a></div>
+		<!-- /wp:button -->
+
+		<!-- wp:button {"textColor":"contrast","className":"is-style-outline"} -->
+		<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-contrast-color has-text-color wp-element-button" href="https://lovecraft-blocks.andersnoren.se/contact/">Get in Touch</a></div>
+		<!-- /wp:button -->
+	</div>
+	<!-- /wp:buttons -->
+
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>92</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:14]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:14]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:14]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+
+	<item>
+		<title><![CDATA[Contact]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/contact/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:14 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/contact/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"metadata":{"name":"Contact"},"layout":{"type":"default"}} -->
+<div class="wp-block-group">
+	<!-- wp:paragraph {"fontSize":"large"} -->
+	<p class="has-large-font-size">I’d love to hear from you, whether it’s a question about a post, a tip for something to write about, or just to say hello.</p>
+	<!-- /wp:paragraph -->
+
+	<!-- wp:paragraph -->
+	<p>Email works best. I read everything and answer most of it, usually on Sundays. Book tips go straight to the top of the pile.</p>
+	<!-- /wp:paragraph -->
+
+	<!-- wp:columns {"className":"is-style-lovecraft-blocks-columns-stack-tablets","metadata":{"name":"Contact details"},"style":{"spacing":{"blockGap":{"top":"0","left":"0"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}},"border":{"radius":"var:preset|border-radius|medium"},"css":"overflow: hidden;"},"fontSize":"small","fontFamily":"accent"} -->
+	<div class="wp-block-columns is-style-lovecraft-blocks-columns-stack-tablets has-custom-css has-accent-font-family has-small-font-size" style="border-radius:var(--wp--preset--border-radius--medium);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70)">
+		<!-- wp:column {"width":"33.33%","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|60"},"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"flex","orientation":"vertical","verticalAlignment":"space-between","justifyContent":"stretch","flexWrap":"nowrap"}} -->
+		<div class="wp-block-column has-base-color has-contrast-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60);flex-basis:33.33%">
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"style":{"spacing":{"margin":{"bottom":"0"}}},"fontSize":"heading-5"} -->
+				<h2 class="wp-block-heading has-heading-5-font-size" style="margin-bottom:0">Contact Details</h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:group {"style":{"spacing":{"blockGap":"0px"}},"layout":{"type":"default"}} -->
+				<div class="wp-block-group">
+					<!-- wp:paragraph -->
+					<p><a href="mailto:hello@example.com">hello@example.com</a></p>
+					<!-- /wp:paragraph -->
+
+					<!-- wp:paragraph -->
+					<p><a href="tel:+15555550100">+1 555 555 0100</a></p>
+					<!-- /wp:paragraph -->
+				</div>
+				<!-- /wp:group -->
+
+				<!-- wp:paragraph -->
+				<p>123 Example Street<br>Springfield, Oregon</p>
+				<!-- /wp:paragraph -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- wp:social-links {"iconColor":"base","showLabels":true,"className":"is-style-logos-only","layout":{"type":"flex","orientation":"vertical"}} -->
+			<ul class="wp-block-social-links has-visible-labels is-style-logos-only">
+				<!-- wp:social-link {"url":"mailto:hello@example.com","service":"mail"} /-->
+
+				<!-- wp:social-link {"url":"https://bsky.app/profile/example.com","service":"bluesky"} /-->
+
+				<!-- wp:social-link {"url":"https://www.instagram.com/example/","service":"instagram"} /-->
+			</ul>
+			<!-- /wp:social-links -->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column {"width":"","backgroundColor":"contrast-2"} -->
+		<div class="wp-block-column has-contrast-2-background-color has-background">
+			<!-- wp:cover {"url":"https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/painted-typewriter.jpg","id":66,"dimRatio":0,"overlayColor":"contrast-2","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/4"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}},"@tablet":{"css":"aspect-ratio: 1 !important;"},"@mobile":{"css":"aspect-ratio: 1 !important;"}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-cover has-custom-css" style="padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><img class="wp-block-cover__image-background wp-image-66" alt="" src="https://raw.githubusercontent.com/andersnoren/lovecraft-blocks/main/blueprints/content/images/painted-typewriter.jpg" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-contrast-2-background-color has-background-dim-0 has-background-dim"></span><div class="wp-block-cover__inner-container"></div></div>
+			<!-- /wp:cover -->
+		</div>
+		<!-- /wp:column -->
+	</div>
+	<!-- /wp:columns -->
+
+	<!-- wp:group {"metadata":{"name":"Contact form"},"style":{"border":{"color":"var(\u002d\u002dlovecraft-blocks-line-color, var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dcontrast-4))","width":"1px","style":"solid","radius":"var:preset|border-radius|medium"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"},"margin":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group has-border-color" style="border-color:var(--lovecraft-blocks-line-color, var(--wp--preset--color--contrast-4));border-style:solid;border-width:1px;border-radius:var(--wp--preset--border-radius--medium);margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)">
+		<!-- wp:heading {"style":{"spacing":{"margin":{"top":"0"}}},"fontSize":"heading-5"} -->
+		<h2 class="wp-block-heading has-heading-5-font-size" style="margin-top:0">Send a Message</h2>
+		<!-- /wp:heading -->
+
+		<!-- wp:paragraph -->
+		<p>There’s no form here, only an address. If your message is about a post, tell me which one.</p>
+		<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="mailto:hello@example.com">Send me an email</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+	</div>
+	<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>93</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:14]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:14]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:14]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+
+	<item>
+		<title><![CDATA[Menu]]></title>
+		<link>https://lovecraft-blocks.andersnoren.se/menu/</link>
+		<pubDate>Fri, 01 Jan 2027 11:04:14 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://lovecraft-blocks.andersnoren.se/menu/</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:home-link {"label":"Home"} /--><!-- wp:navigation-link {"label":"About the Author","type":"page","id":92,"url":"https://lovecraft-blocks.andersnoren.se/about/","kind":"post-type","isTopLevelLink":true} /--><!-- wp:navigation-submenu {"label":"Topics","url":"#","kind":"custom"} --><!-- wp:navigation-link {"label":"Writing","type":"category","url":"https://lovecraft-blocks.andersnoren.se/category/writing/","kind":"taxonomy"} /--><!-- wp:navigation-link {"label":"Travel","type":"category","url":"https://lovecraft-blocks.andersnoren.se/category/travel/","kind":"taxonomy"} /--><!-- wp:navigation-link {"label":"Photography","type":"category","url":"https://lovecraft-blocks.andersnoren.se/category/photography/","kind":"taxonomy"} /--><!-- wp:navigation-link {"label":"Design","type":"category","url":"https://lovecraft-blocks.andersnoren.se/category/design/","kind":"taxonomy"} /--><!-- wp:navigation-link {"label":"Reading","type":"category","url":"https://lovecraft-blocks.andersnoren.se/category/reading/","kind":"taxonomy"} /--><!-- /wp:navigation-submenu --><!-- wp:navigation-link {"label":"Contact","type":"page","id":93,"url":"https://lovecraft-blocks.andersnoren.se/contact/","kind":"post-type","isTopLevelLink":true} /-->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>94</wp:post_id>
+		<wp:post_date><![CDATA[2027-01-01 12:04:14]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2027-01-01 11:04:14]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2027-01-01 12:04:14]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2027-01-01 11:04:14]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[menu]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[wp_navigation]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														</item>
+</channel>
+</rss>
