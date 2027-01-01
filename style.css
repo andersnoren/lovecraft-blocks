@@ -245,6 +245,34 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
 	display: none;
 }
 
+/* The Featured label on sticky posts: an icon before the text, and only the icon on phones. The text is still there for screen readers. */
+.lovecraft-blocks-featured-label::before {
+	background-color: currentColor;
+	content: "";
+	display: inline-block;
+	height: .875em;
+	margin-inline-end: .35em;
+	mask: url(assets/icons/bookmark.svg) center / contain no-repeat;
+	vertical-align: -.075em;
+	width: .875em;
+}
+
+@media (max-width: 599px) {
+	.lovecraft-blocks-featured-label {
+		overflow: hidden;
+		position: relative;
+		text-indent: 100%;
+		white-space: nowrap;
+		width: 1.85em; /* As wide as it's high. */
+	}
+
+	.lovecraft-blocks-featured-label::before {
+		inset: 0;
+		margin: auto;
+		position: absolute;
+	}
+}
+
 /* Post types without categories have no labels, and the comments button is hidden when there are no comments. */
 .lovecraft-blocks-post-top:not(:has(p, a)) {
 	display: none;
