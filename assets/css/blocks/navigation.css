@@ -177,3 +177,8 @@
 	--wp--style--root--padding-right: calc( var(--wp--preset--spacing--20) + var(--wp--preset--spacing--body-margin) );
 	--wp--style--root--padding-top: calc( var(--wp--preset--spacing--10) + var(--wp--preset--spacing--40) );
 }
+
+/* The header card starts below the top of the page. */
+.lovecraft-blocks-header-card .is-style-lovecraft-blocks-navigation-slash-separator .is-menu-open {
+	--wp--style--root--padding-top: calc( var(--wp--preset--spacing--10) + var(--wp--preset--spacing--20) + var(--wp--preset--spacing--40) );
+}

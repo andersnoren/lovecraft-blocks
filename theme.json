@@ -812,6 +812,13 @@
 					"fontWeight": "500"
 				}
 			},
+			"core/navigation-link": {
+				"-current": {
+					"color": {
+						"text": "var(--wp--preset--color--accent-1)"
+					}
+				}
+			},
 			"core/page-list": {
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--accent)",

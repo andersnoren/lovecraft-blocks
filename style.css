@@ -72,12 +72,34 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 @media (min-width: 600px) {
 	:root {
-		--lovecraft-blocks-header-height: 78px;
+		--lovecraft-blocks-header-height: 82px;
 	}
 }
 
 /* Keeps the header above other sticky blocks, which all have the same z-index. */
-.is-position-sticky.lovecraft-blocks-header-bar {
+.is-position-sticky:is(.lovecraft-blocks-header-card, .lovecraft-blocks-header-bar) {
+	z-index: 11;
+}
+
+/* Simple header: a card on top of the image that follows it. Without an image, it takes up space like any other block.
+   The group around the card keeps the card's margins inside it, and sticks that much higher, so the card reaches the top. */
+.lovecraft-blocks-header-card {
+	display: flow-root;
+}
+
+.lovecraft-blocks-header-card > * {
+	position: relative;
+	z-index: 11;
+}
+
+body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + figure, + .wp-block-cover) > .lovecraft-blocks-header-card {
+	height: 0;
+}
+
+/* In the editor, clicks go to the template part, so it needs to have the same size as the card. */
+.editor-styles-wrapper .wp-block-template-part:has(> .lovecraft-blocks-header-card):has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + figure, + .wp-block-cover) {
+	inset: 0 0 auto;
+	position: absolute;
 	z-index: 11;
 }
 
@@ -127,6 +149,13 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 			animation-timeline: scroll();
 		}
 
+		/* The card loses its top corners when it reaches the top, after the 24px above it. */
+		.is-position-sticky.lovecraft-blocks-header-card > * {
+			animation: lovecraft-blocks-header-corners linear both, lovecraft-blocks-header-shadow linear both;
+			animation-range: 8px 24px, 24px 144px;
+			animation-timeline: scroll();
+		}
+
 		/* With something above it in the header, the bar isn't sticky until that has scrolled out of view. */
 		body:has(* + .is-position-sticky.lovecraft-blocks-header-bar) {
 			timeline-scope: --lovecraft-blocks-above-header-bar;
@@ -140,6 +169,13 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 		* + .is-position-sticky.lovecraft-blocks-header-bar {
 			animation-range: exit 100% exit calc(100% + 120px);
 			animation-timeline: --lovecraft-blocks-above-header-bar;
+		}
+	}
+
+	@keyframes lovecraft-blocks-header-corners {
+		to {
+			border-top-left-radius: 0;
+			border-top-right-radius: 0;
 		}
 	}
 
