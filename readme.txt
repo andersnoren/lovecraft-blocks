@@ -234,11 +234,12 @@ https://wordpress.org/photos/photo/667aedd41a/
 
 == Changelog ==
 
-Version 1.0.0 (XXXX-XX-XX)
+Version 0.9.0 (2027-01-01)
 -------------------------
 - Initial release.
+- Pre-release on GitHub, ahead of 1.0.0 on WordPress.org.
 
 == Upgrade Notice ==
 
-= 1.0.0 =
+= 0.9.0 =
 Initial release.
