@@ -92,7 +92,8 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	z-index: 11;
 }
 
-body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + figure, + .wp-block-cover) > .lovecraft-blocks-header-card {
+/* The part in the part is the site's header image, on posts without a featured image (see functions.php). */
+body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + .wp-block-template-part > .wp-block-template-part > figure:first-child, + figure, + .wp-block-cover) > .lovecraft-blocks-header-card {
 	height: 0;
 }
 
