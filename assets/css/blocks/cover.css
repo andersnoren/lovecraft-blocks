@@ -1,5 +1,6 @@
 
-/* Block style: Parallax. The image scrolls at 75% of the page's speed. Covers with a fixed background are left as they are. */
+/* Block style: Parallax. The image scrolls at 75% of the page's speed, or a little faster in low covers. Covers with a fixed
+   background are left as they are. */
 @supports (animation-timeline: view()) {
 	@media (prefers-reduced-motion: no-preference) {
 		.is-style-lovecraft-blocks-cover-parallax {
@@ -7,23 +8,57 @@
 			view-timeline-inset: 0; /* Or it starts below the sticky header, which has scroll padding. */
 		}
 
-		/* When the top of the cover is y pixels below the top of the window, the image is moved by -25% of y. It's as much
-		   taller than the cover as it takes to fill it all the way. */
+		/* The image has to be taller than the cover to fill it all the way up through the window, but not by more than 30%, or too
+		   little of it shows in low covers on phones. The variable is the difference, calculated from the height of the image. */
 		.is-style-lovecraft-blocks-cover-parallax > :is(.wp-block-cover__image-background, .wp-block-cover__video-background):not(.has-parallax) {
-			animation: lovecraft-blocks-cover-parallax linear both;
+			--lovecraft-blocks-cover-extra: min((100vh - 100%) / 3, 100% * .3 / 1.3);
+
+			animation: lovecraft-blocks-cover-contain linear both, lovecraft-blocks-cover-entry linear backwards, lovecraft-blocks-cover-exit linear forwards;
+			animation-range: contain, entry, exit;
 			animation-timeline: --lovecraft-blocks-cover;
-			height: calc(75% + 25vh);
+			height: min(75% + 25vh, 130%);
+		}
+
+		/* Header images start at the top of the window, so they only move on the way out, and can show as much of the image as
+		   possible. */
+		.wp-block-template-part:not(footer) > .is-style-lovecraft-blocks-cover-parallax > :is(.wp-block-cover__image-background, .wp-block-cover__video-background):not(.has-parallax) {
+			--lovecraft-blocks-cover-extra: 0px;
+
+			height: 100%;
 		}
 	}
 }
 
-/* The end is 25% of the cover's height, calculated from the height of the image. */
-@keyframes lovecraft-blocks-cover-parallax {
+/* From below the window until all of the cover is in view. */
+@keyframes lovecraft-blocks-cover-entry {
 	from {
-		translate: 0 -25vh;
+		translate: 0 calc((100% + 3 * var(--lovecraft-blocks-cover-extra)) / -4);
 	}
 
 	to {
-		translate: 0 calc((100% - 25vh) / 3);
+		translate: 0 min(-1 * var(--lovecraft-blocks-cover-extra), 0px);
+	}
+}
+
+/* Until the top of the cover is at the top of the window. Covers taller than the window have a negative difference, and get
+   there before all of it is in view. */
+@keyframes lovecraft-blocks-cover-contain {
+	from {
+		translate: 0 min(-1 * var(--lovecraft-blocks-cover-extra), 0px);
+	}
+
+	to {
+		translate: 0 max(-1 * var(--lovecraft-blocks-cover-extra), 0px);
+	}
+}
+
+/* Until it has left the window. */
+@keyframes lovecraft-blocks-cover-exit {
+	from {
+		translate: 0 max(-1 * var(--lovecraft-blocks-cover-extra), 0px);
+	}
+
+	to {
+		translate: 0 calc((100% - var(--lovecraft-blocks-cover-extra)) / 4);
 	}
 }
