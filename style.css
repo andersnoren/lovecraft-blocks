@@ -67,7 +67,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 	--lovecraft-blocks-header-height: 0px;
 
 	/* Links to places on the page, like the comments, and focused elements shouldn't end up under the header. */
-	scroll-padding-top: calc(var(--lovecraft-blocks-header-height) + var(--wp-admin--admin-bar--position-offset, 0px) + 16px);
+	scroll-padding-top: calc(var(--lovecraft-blocks-header-height) + var(--wp-admin--admin-bar--height, 0px) + 16px);
 }
 
 @media (min-width: 600px) {
@@ -91,7 +91,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 		align-self: flex-end;
 		bottom: 32px;
 		box-sizing: content-box;
-		min-height: calc(100vh - var(--lovecraft-blocks-header-height) - var(--wp-admin--admin-bar--position-offset, 0px) - 64px);
+		min-height: calc(100vh - var(--lovecraft-blocks-header-height) - var(--wp-admin--admin-bar--height, 0px) - 64px);
 		position: sticky;
 	}
 
@@ -134,7 +134,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 
 		:has(+ .is-position-sticky.lovecraft-blocks-header-bar) {
 			view-timeline: --lovecraft-blocks-above-header-bar;
-			view-timeline-inset: var(--wp-admin--admin-bar--position-offset, 0px) auto;
+			view-timeline-inset: var(--wp-admin--admin-bar--height, 0px) auto;
 		}
 
 		* + .is-position-sticky.lovecraft-blocks-header-bar {
