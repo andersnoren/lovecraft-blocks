@@ -3,8 +3,9 @@
 }
 
 .wp-block-rss__item-title {
-	font-family: var( --wp--preset--font-family--heading );
-	font-size: var( --wp--preset--font-size--medium );
+	font-family: var( --wp--preset--font-family--accent );
+	font-size: var( --wp--preset--font-size--small );
+	font-weight: 500;
 	line-height: 1.3;
 }
 
