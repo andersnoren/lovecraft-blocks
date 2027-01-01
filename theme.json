@@ -90,6 +90,15 @@
 			"contentSize": "680px",
 			"wideSize": "1600px"
 		},
+		"shadow": {
+			"presets": [
+				{
+					"name": "Soft",
+					"shadow": "0 4px 24px lab(from var(--wp--preset--color--base) 0 0 0 / calc(.56 - l * .0042))",
+					"slug": "soft"
+				}
+			]
+		},
 		"spacing": {
 			"defaultSpacingSizes": false,
 			"spacingScale": {
