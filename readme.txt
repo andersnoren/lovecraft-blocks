@@ -83,7 +83,7 @@ Posts and pages show their featured image there instead, or the header image if 
 
 To have no image at the top of posts or pages, pick the No Image layout. See “Can I use another layout for posts and pages?”.
 
-The header image is up to 520 pixels high, and featured images up to 640. To change the height, select the image after choosing “Edit original”, and go to Advanced → Additional CSS in its settings. For an image that’s 300 pixels high, replace the CSS there with this: & img { max-height: 300px; }. If you want it to be taller, you may also need to pick another aspect ratio under Styles.
+The image at the top is up to 640 pixels high. To change the height, select the image after choosing “Edit original”, and go to Advanced → Additional CSS in its settings. For an image that’s 300 pixels high, replace the CSS there with this: & img { max-height: 300px; }. If you want it to be taller, you may also need to pick another aspect ratio under Styles.
 
 = How do I remove the author, date or categories? =
 Open the Site Editor (Appearance → Editor).
