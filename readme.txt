@@ -83,7 +83,9 @@ Posts and pages show their featured image there instead, or the header image if 
 
 To have no image at the top of posts or pages, pick the No Image layout. See “Can I use another layout for posts and pages?”.
 
-On computers, the image at the top is at most 70% of the window’s height. To change the height, select the image after choosing “Edit original”, and go to Advanced → Additional CSS in its settings. For an image that’s 300 pixels high, replace the CSS there with this: & img { max-height: 300px; }. If you want it to be taller, you may also need to pick another aspect ratio under Styles.
+On computers, the image at the top is at most 70% of the window’s height. To change the height, select the image after choosing “Edit original”, and go to Advanced → Additional CSS in its settings. For an image that’s 300 pixels high, replace the CSS there with this: & { max-height: 300px; min-width: 100%; }. If you want it to be taller, you may also need to pick another aspect ratio under Styles.
+
+The image scrolls a little slower than the page. To turn that off, select the image in the same way, and pick Default instead of Parallax under Styles. You can use the Parallax style for other Cover blocks as well.
 
 = How do I remove the author, date or categories? =
 Open the Site Editor (Appearance → Editor).

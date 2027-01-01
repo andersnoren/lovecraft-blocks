@@ -1,0 +1,29 @@
+
+/* Block style: Parallax. The image scrolls at 75% of the page's speed. Covers with a fixed background are left as they are. */
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.is-style-lovecraft-blocks-cover-parallax {
+			view-timeline: --lovecraft-blocks-cover;
+			view-timeline-inset: 0; /* Or it starts below the sticky header, which has scroll padding. */
+		}
+
+		/* When the top of the cover is y pixels below the top of the window, the image is moved by -25% of y. It's as much
+		   taller than the cover as it takes to fill it all the way. */
+		.is-style-lovecraft-blocks-cover-parallax > :is(.wp-block-cover__image-background, .wp-block-cover__video-background):not(.has-parallax) {
+			animation: lovecraft-blocks-cover-parallax linear both;
+			animation-timeline: --lovecraft-blocks-cover;
+			height: calc(75% + 25vh);
+		}
+	}
+}
+
+/* The end is 25% of the cover's height, calculated from the height of the image. */
+@keyframes lovecraft-blocks-cover-parallax {
+	from {
+		translate: 0 -25vh;
+	}
+
+	to {
+		translate: 0 calc((100% - 25vh) / 3);
+	}
+}

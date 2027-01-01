@@ -133,10 +133,10 @@ if ( ! function_exists( 'lovecraft_blocks_block_styles' ) ) :
 		);
 
 		register_block_style(
-			'core/post-featured-image',
+			'core/cover',
 			array(
-				'name'  => 'lovecraft-blocks-featured-image-header-image',
-				'label' => __( 'Header image when empty', 'lovecraft-blocks' ),
+				'name'  => 'lovecraft-blocks-cover-parallax',
+				'label' => __( 'Parallax', 'lovecraft-blocks' ),
 			)
 		);
 
@@ -199,11 +199,6 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 
 			$class_name = $attributes['className'] ?? '';
 
-			// Show the site's header image instead, from the template part, so it only has to be changed in one place.
-			if ( ! $output && str_contains( $class_name, 'is-style-lovecraft-blocks-featured-image-header-image' ) ) {
-				return do_blocks( '<!-- wp:template-part {"slug":"header-image"} /-->' );
-			}
-
 			if ( $output || ! isset( $block->context['postId'] ) || ! str_contains( $class_name, 'is-style-lovecraft-blocks-featured-image-placeholder' ) ) {
 				return $output;
 			}
@@ -257,6 +252,28 @@ if ( ! function_exists( 'lovecraft_blocks_featured_image_placeholder' ) ) :
 endif;
 
 add_filter( 'register_block_type_args', 'lovecraft_blocks_featured_image_placeholder', 10, 2 );
+
+
+/**
+ * Show the site's header image in Cover blocks with the class lovecraft-blocks-header-image-when-empty, when the post has no
+ * featured image.
+ *
+ * It comes from the template part, so it only has to be changed in one place.
+ *
+ * @since Lovecraft Blocks 1.0
+ *
+ * @param string $block_content The block content.
+ * @param array  $block         The full block, including name and attributes.
+ * @return string The block content, or the header image.
+ */
+function lovecraft_blocks_cover_header_image( $block_content, $block ) {
+	if ( ! str_contains( $block['attrs']['className'] ?? '', 'lovecraft-blocks-header-image-when-empty' ) || has_post_thumbnail() ) {
+		return $block_content;
+	}
+
+	return do_blocks( '<!-- wp:template-part {"slug":"header-image"} /-->' );
+}
+add_filter( 'render_block_core/cover', 'lovecraft_blocks_cover_header_image', 10, 2 );
 
 
 /**
@@ -424,6 +441,7 @@ if ( ! function_exists( 'lovecraft_blocks_block_stylesheets' ) ) :
 			'core/columns'              => 'columns',
 			'core/comments'             => 'comments',
 			'core/comments-pagination'  => 'comments-pagination',
+			'core/cover'                => 'cover',
 			'core/details'              => 'details',
 			'core/file'                 => 'file',
 			'core/latest-comments'      => 'latest-comments',

@@ -93,7 +93,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(> .is-position-stic
 }
 
 /* The part in the part is the site's header image, on posts without a featured image (see functions.php). */
-body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + .wp-block-template-part > .wp-block-template-part > figure:first-child, + figure, + .wp-block-cover) > .lovecraft-blocks-header-card {
+body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image, .wp-block-cover):first-child, + .wp-block-template-part > .wp-block-template-part > :is(figure, .wp-block-cover):first-child, + figure, + .wp-block-cover) > .lovecraft-blocks-header-card {
 	height: 0;
 }
 
@@ -104,7 +104,7 @@ body:not(.editor-styles-wrapper) .wp-block-template-part:has(+ .wp-block-templat
 }
 
 /* In the editor, clicks go to the template part, so it needs to have the same size as the card. */
-.editor-styles-wrapper .wp-block-template-part:has(> .lovecraft-blocks-header-card):has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image):first-child, + figure, + .wp-block-cover) {
+.editor-styles-wrapper .wp-block-template-part:has(> .lovecraft-blocks-header-card):has(+ .wp-block-template-part > :is(figure, .wp-block-post-featured-image, .wp-block-cover):first-child, + figure, + .wp-block-cover) {
 	inset: 0 0 auto;
 	position: absolute;
 	z-index: 11;
