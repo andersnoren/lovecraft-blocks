@@ -12,7 +12,7 @@ A blog theme, rebuilt from the classic Lovecraft theme as a block theme.
 
 == Description ==
 
-Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, two of them dark, and five font pairings to choose from. It’s built with accessibility in mind.
+Lovecraft Blocks is a blog theme with a sidebar and a large header image, rebuilt from the classic Lovecraft theme as a block theme. You can edit every part of it in the Site Editor. It includes more than 30 patterns for headers, footers, sidebar and footer widgets, and About, Archives and Contact pages. Posts and pages have layouts with and without the sidebar, and asides, images, quotes and status updates have their own look on the blog. There are six color schemes, two of them dark, and five font pairings to choose from. It’s built with accessibility in mind. Demo: https://lovecraft-blocks.andersnoren.se
 
 == Accessibility ==
 
