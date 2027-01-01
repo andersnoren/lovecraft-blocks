@@ -1527,7 +1527,7 @@
 					"fontFamily": "var(--wp--preset--font-family--accent)",
 					"fontSize": "var(--wp--preset--font-size--heading-6)",
 					"fontWeight": "600",
-					"letterSpacing": "0",
+					"letterSpacing": "0em",
 					"textTransform": "none"
 				}
 			},
